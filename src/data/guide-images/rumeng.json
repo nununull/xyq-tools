@@ -1,0 +1,2662 @@
+{
+  "scope": "rumeng",
+  "archivedAt": "2026-11-09T12:15:53.646Z",
+  "guides": {
+    "yi-hu-zhu": {
+      "title": "一斛珠",
+      "images": [
+        {
+          "file": "originals/874cc5bb16e17dfbb588.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670486991_520915.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 662,
+          "height": 464,
+          "hash": "874cc5bb16e17dfbb58820d2744ae8d510f9f5d57655a6a1e4fa40cf3f6193b3",
+          "thumbnail": {
+            "file": "thumbnails/603deffce8a13186792e.webp",
+            "width": 457,
+            "height": 320,
+            "hash": "603deffce8a13186792e4efc76d62e53a0193f1a2a86cdef06d1ac313f69ef31"
+          }
+        },
+        {
+          "file": "originals/ae2123c2b9dd662d197b.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670486997_993101.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 653,
+          "height": 458,
+          "hash": "ae2123c2b9dd662d197b95812e7b54fe999324686069adef4f47617b528dfe2d",
+          "thumbnail": {
+            "file": "thumbnails/b93de3780aa0a1f198a0.webp",
+            "width": 456,
+            "height": 320,
+            "hash": "b93de3780aa0a1f198a05669bb24681c6c7b723a8a632261131fea6053f4ea6a"
+          }
+        },
+        {
+          "file": "originals/c71bef9b4611e0e87168.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487005_669634.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 657,
+          "height": 454,
+          "hash": "c71bef9b4611e0e87168c0f7da4bd7d6588c8fcc00b5871d819898e6ec25daba",
+          "thumbnail": {
+            "file": "thumbnails/09fcf260d9614eb167ea.webp",
+            "width": 463,
+            "height": 320,
+            "hash": "09fcf260d9614eb167ea3897580a3a4c409878c3fe7eb700dbcfb312967c670a"
+          }
+        },
+        {
+          "file": "originals/595c5c2343ce0732bb1c.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487011_998402.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 655,
+          "height": 447,
+          "hash": "595c5c2343ce0732bb1c81e6378c512fd80862fcd03d89e2ca8704866337bf39",
+          "thumbnail": {
+            "file": "thumbnails/548d4ddaf985eed964b7.webp",
+            "width": 469,
+            "height": 320,
+            "hash": "548d4ddaf985eed964b7455640b2bf94f18057a0718dc24bc108c84f923f4777"
+          }
+        },
+        {
+          "file": "originals/08d698200553020476e5.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487018_602653.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 645,
+          "height": 444,
+          "hash": "08d698200553020476e5e84edea5a4e0db88acff44efa00f53279a2caf498698",
+          "thumbnail": {
+            "file": "thumbnails/6d57f7651ca980fe07c5.webp",
+            "width": 465,
+            "height": 320,
+            "hash": "6d57f7651ca980fe07c501e9cf40df80d439b1e11510fb7a491d9a36083129d0"
+          }
+        },
+        {
+          "file": "originals/6f594ae072137c41a6ef.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487024_394531.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 661,
+          "height": 451,
+          "hash": "6f594ae072137c41a6efdf87625df9d5780066e369977f6aec76ef5a0d2f6065",
+          "thumbnail": {
+            "file": "thumbnails/21b30eb0d231ba48785f.webp",
+            "width": 469,
+            "height": 320,
+            "hash": "21b30eb0d231ba48785f44f8a097f8fba4d7c20ce94240627a1f2498d04e2630"
+          }
+        },
+        {
+          "file": "originals/fe05fa3357dfb3a670f1.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487031_218863.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 659,
+          "height": 452,
+          "hash": "fe05fa3357dfb3a670f129abf2a5728a539d3efef5b9e88b316c8f1637e95195",
+          "thumbnail": {
+            "file": "thumbnails/2802810baf7fc327399e.webp",
+            "width": 467,
+            "height": 320,
+            "hash": "2802810baf7fc327399e050af5b3a4eedf6121cfc62ff9029edac25d0b052e05"
+          }
+        },
+        {
+          "file": "originals/6553ccfdf29720ef1823.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487036_415017.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 662,
+          "height": 455,
+          "hash": "6553ccfdf29720ef1823dd62e9662ac5c62a92716e3568a36960aeaaa6ba6241",
+          "thumbnail": {
+            "file": "thumbnails/cd4101fbf74cc44d21bd.webp",
+            "width": 466,
+            "height": 320,
+            "hash": "cd4101fbf74cc44d21bd29aa2f2b484d8a6d93e2b1f8490cef34bdded0adf9ac"
+          }
+        },
+        {
+          "file": "originals/42d376f0ebbcb7aba096.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487042_952977.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 663,
+          "height": 455,
+          "hash": "42d376f0ebbcb7aba0969ce416aa39e3852218620059915609c67f96b436a874",
+          "thumbnail": {
+            "file": "thumbnails/b89ae6659c9ac823fd4d.webp",
+            "width": 466,
+            "height": 320,
+            "hash": "b89ae6659c9ac823fd4dff048680780d93ba1090948e751a4a12b254f818eb21"
+          }
+        },
+        {
+          "file": "originals/c61736e2edaba84fae59.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487047_298058.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 657,
+          "height": 452,
+          "hash": "c61736e2edaba84fae59a2c041179840722cd88bfce7a2cc253f50e80ce1f5e0",
+          "thumbnail": {
+            "file": "thumbnails/0ec4489b772d3497ff7c.webp",
+            "width": 465,
+            "height": 320,
+            "hash": "0ec4489b772d3497ff7c74e610ba2a3dfed81c136ed5fa82b8a351a104949133"
+          }
+        },
+        {
+          "file": "originals/34c0984f628e678afa47.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487055_878565.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 661,
+          "height": 451,
+          "hash": "34c0984f628e678afa47bbd18064492f17bb9113f3b3ed07eb4a21eea7529362",
+          "thumbnail": {
+            "file": "thumbnails/02ac630b25941a377232.webp",
+            "width": 469,
+            "height": 320,
+            "hash": "02ac630b25941a377232c4569adbce721215983e79291082d63d19333c426c27"
+          }
+        },
+        {
+          "file": "originals/ad265b2e2200af94e794.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487061_778039.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 661,
+          "height": 454,
+          "hash": "ad265b2e2200af94e794ccd1205723f4f01e02615dab03bb90a90631cc721c9c",
+          "thumbnail": {
+            "file": "thumbnails/30eddd47d3ce5842560a.webp",
+            "width": 466,
+            "height": 320,
+            "hash": "30eddd47d3ce5842560aa9ce8e274ba03fe7d3240ced729f9ec1cb701b24de18"
+          }
+        },
+        {
+          "file": "originals/dafae9e96ab19da0e978.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487067_831744.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 666,
+          "height": 455,
+          "hash": "dafae9e96ab19da0e978b89cfba493ea7620be58ccf674a34ff87c6b0c5cce9d",
+          "thumbnail": {
+            "file": "thumbnails/16b2128185a9f5566205.webp",
+            "width": 468,
+            "height": 320,
+            "hash": "16b2128185a9f556620531e746f1cb3e4671297ea47df2d146ec7bccf431c319"
+          }
+        },
+        {
+          "file": "originals/dba7834eff299a909c0e.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487072_483941.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 667,
+          "height": 448,
+          "hash": "dba7834eff299a909c0e125ba222c0e2280d152668393dbe7a60a3356ab435cc",
+          "thumbnail": {
+            "file": "thumbnails/0df4af5157db8a1733f4.webp",
+            "width": 476,
+            "height": 320,
+            "hash": "0df4af5157db8a1733f48d013242483a34ecf8d39a5396ad86860f0287085f70"
+          }
+        },
+        {
+          "file": "originals/47c2593abd9326b6ecd5.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487077_989218.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 662,
+          "height": 452,
+          "hash": "47c2593abd9326b6ecd56a158c20c303b12db8c4a460a6dc0b24b8fb48205241",
+          "thumbnail": {
+            "file": "thumbnails/12ce2fe3b222531dd783.webp",
+            "width": 469,
+            "height": 320,
+            "hash": "12ce2fe3b222531dd783f4ffa027423e74238e48971be9f4d0c26f6dd1762362"
+          }
+        },
+        {
+          "file": "originals/df62a6ab843444b002ea.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487084_492328.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 658,
+          "height": 455,
+          "hash": "df62a6ab843444b002ea657f30cfef8c0e350cef1f2bc8675655eb503c9fa955",
+          "thumbnail": {
+            "file": "thumbnails/04d174470a50d275beac.webp",
+            "width": 463,
+            "height": 320,
+            "hash": "04d174470a50d275beac84bb1c7c2a37ef20f92825830ffef7e6b23ec3af5ac8"
+          }
+        },
+        {
+          "file": "originals/efa748aef0883c00ff3d.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487091_608827.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 660,
+          "height": 457,
+          "hash": "efa748aef0883c00ff3d4c2013e0a5cea73aff0f281194f2e6142d5b9d00c5dd",
+          "thumbnail": {
+            "file": "thumbnails/084facfcda43618557d8.webp",
+            "width": 462,
+            "height": 320,
+            "hash": "084facfcda43618557d83950747f90219a333339d02a6ed9f6a0727cf984d93a"
+          }
+        },
+        {
+          "file": "originals/6201bf40f4970436c0dd.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487096_657700.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 663,
+          "height": 452,
+          "hash": "6201bf40f4970436c0dddf4e26542eab8aa3ce32ba4a2e1e79fee27dc8f61d13",
+          "thumbnail": {
+            "file": "thumbnails/b58eae69212ce00fd9d9.webp",
+            "width": 469,
+            "height": 320,
+            "hash": "b58eae69212ce00fd9d9f7764ea791550a48d4c3dea6d5d3bb7d9d246aab4a3b"
+          }
+        },
+        {
+          "file": "originals/332d09d5e1f687193d26.webp",
+          "caption": "梦幻西游如梦奇谭一斛珠攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670487104_640317.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212797.html",
+          "width": 655,
+          "height": 451,
+          "hash": "332d09d5e1f687193d268236d0cb9eb7a23a0b9bbf2ae75c474591729b38a5f7",
+          "thumbnail": {
+            "file": "thumbnails/180d3d34ae25c20b1e5a.webp",
+            "width": 465,
+            "height": 320,
+            "hash": "180d3d34ae25c20b1e5a768b3901a557072f9410c1d8f3ec0937990e49dae287"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/212797.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 19,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "shuang-cheng-ji": {
+      "title": "双城记",
+      "images": [
+        {
+          "file": "originals/70c6c3861479863c747e.webp",
+          "caption": "梦幻西游如梦奇谭双城记攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094220_298319.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213737.html",
+          "width": 634,
+          "height": 477,
+          "hash": "70c6c3861479863c747e8e80b43fe3c1ac476074a69222b7ed464dcbb5165256",
+          "thumbnail": {
+            "file": "thumbnails/d2edc0f8253633d7aa73.webp",
+            "width": 425,
+            "height": 320,
+            "hash": "d2edc0f8253633d7aa73ca15fa65487be7a76b64c82aee9fd21968b45d7873f9"
+          }
+        },
+        {
+          "file": "originals/4bda8e578405b7d79158.webp",
+          "caption": "梦幻西游如梦奇谭双城记攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094226_567217.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213737.html",
+          "width": 638,
+          "height": 478,
+          "hash": "4bda8e578405b7d791583ed0c19ab97ef52be9e12f4dd9cb7dfae53ad06b5d86",
+          "thumbnail": {
+            "file": "thumbnails/f1040b331e7cee64a83a.webp",
+            "width": 427,
+            "height": 320,
+            "hash": "f1040b331e7cee64a83a93fd2f1a8cb0db24eb8a9dc6ecd3816c3bf896e27625"
+          }
+        },
+        {
+          "file": "originals/158482a18a7dc819ccbe.webp",
+          "caption": "梦幻西游如梦奇谭双城记攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094244_527600.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213737.html",
+          "width": 637,
+          "height": 920,
+          "hash": "158482a18a7dc819ccbec0cab485bf3284d63b0821651c6735f0e86ff6761a56",
+          "thumbnail": {
+            "file": "thumbnails/207fadb74da805a92014.webp",
+            "width": 222,
+            "height": 320,
+            "hash": "207fadb74da805a92014381d5afe36f486ded4bfee3ea1ce709fecdf8849dccc"
+          }
+        },
+        {
+          "file": "originals/e17817569bba182b2a10.webp",
+          "caption": "梦幻西游如梦奇谭双城记攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094253_391564.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213737.html",
+          "width": 583,
+          "height": 934,
+          "hash": "e17817569bba182b2a1072cb585733c7d22693ea244dd9d5afb3f462425ab1ee",
+          "thumbnail": {
+            "file": "thumbnails/16c92d2c95818b6422d5.webp",
+            "width": 200,
+            "height": 320,
+            "hash": "16c92d2c95818b6422d5c8b1a260778544877f087db1fad0e8b054c759d1da4f"
+          }
+        },
+        {
+          "file": "originals/8919f63338ef62278d4e.webp",
+          "caption": "梦幻西游如梦奇谭双城记攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094261_159673.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213737.html",
+          "width": 639,
+          "height": 773,
+          "hash": "8919f63338ef62278d4ec142135b9020c9fdf81b88da77e293900afcae0f5d8c",
+          "thumbnail": {
+            "file": "thumbnails/56c77e5323ea926f0ef5.webp",
+            "width": 265,
+            "height": 320,
+            "hash": "56c77e5323ea926f0ef500d733bbe0504479e457ff7a617957dc94e31ae80409"
+          }
+        },
+        {
+          "file": "originals/2cfe956c3fa13e32da90.webp",
+          "caption": "梦幻西游如梦奇谭双城记攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094267_910806.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213737.html",
+          "width": 610,
+          "height": 930,
+          "hash": "2cfe956c3fa13e32da907033e27d27303b65a55e232fe6f13053d49a010bbe58",
+          "thumbnail": {
+            "file": "thumbnails/05a006a98520e0d73e2d.webp",
+            "width": 210,
+            "height": 320,
+            "hash": "05a006a98520e0d73e2d01c2073711727fbef1dc89495e471bfcf135f8bfa269"
+          }
+        },
+        {
+          "file": "originals/13316d30cb51255456e9.webp",
+          "caption": "梦幻西游如梦奇谭双城记攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094273_523163.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213737.html",
+          "width": 351,
+          "height": 369,
+          "hash": "13316d30cb51255456e9d033cf91022fb007067103a4a0ccd80469fa42bedd1b",
+          "thumbnail": {
+            "file": "thumbnails/3cee368b7c9094e280bf.webp",
+            "width": 304,
+            "height": 320,
+            "hash": "3cee368b7c9094e280bf9aea70f2b4f039c78f71575194c5af3a01ce1aad4dae"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213737.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 7,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "san-sheng-shi": {
+      "title": "三生石",
+      "images": [
+        {
+          "file": "originals/85c3448149c89e5da673.webp",
+          "caption": "梦幻西游如梦奇谭三生石攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670471874_514525.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212710.html",
+          "width": 653,
+          "height": 577,
+          "hash": "85c3448149c89e5da6733b8ee833a94b8969b8b1e031995a75cb57b0f664c39d",
+          "thumbnail": {
+            "file": "thumbnails/92a9b2a16b0e71f5db79.webp",
+            "width": 362,
+            "height": 320,
+            "hash": "92a9b2a16b0e71f5db79f525166337c1ee1bf92c1e44e396b6ce99c49725434a"
+          }
+        },
+        {
+          "file": "originals/514b56e404bb454005e5.webp",
+          "caption": "梦幻西游如梦奇谭三生石攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670471880_597507.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212710.html",
+          "width": 662,
+          "height": 416,
+          "hash": "514b56e404bb454005e56b68d3eb1e983d8b7f26ea8396889cbbb20806e64159",
+          "thumbnail": {
+            "file": "thumbnails/e95bd37a009737b20be2.webp",
+            "width": 480,
+            "height": 302,
+            "hash": "e95bd37a009737b20be27839899b9a1aeaa05ff9b0e144f7cfda712abdeffeef"
+          }
+        },
+        {
+          "file": "originals/8980375e16ac061c5c46.webp",
+          "caption": "梦幻西游如梦奇谭三生石攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670471886_304959.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212710.html",
+          "width": 660,
+          "height": 388,
+          "hash": "8980375e16ac061c5c46841c7555dc3b73cee1ec3c0f2973eeb9f92ce917be4a",
+          "thumbnail": {
+            "file": "thumbnails/79e876a134154e47a328.webp",
+            "width": 480,
+            "height": 282,
+            "hash": "79e876a134154e47a328626e43d17abcc0b55f071315673e24f3e9419a587788"
+          }
+        },
+        {
+          "file": "originals/8f1605528c8328193198.webp",
+          "caption": "梦幻西游如梦奇谭三生石攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670471891_738523.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212710.html",
+          "width": 667,
+          "height": 432,
+          "hash": "8f1605528c8328193198544490c6a4b621db4f1d61862407b00ec9dc6e614207",
+          "thumbnail": {
+            "file": "thumbnails/8b17edfd66be3f6d7902.webp",
+            "width": 480,
+            "height": 311,
+            "hash": "8b17edfd66be3f6d7902a436ab43d5cef084d0ecc0510fc9fa968819e3720ab1"
+          }
+        },
+        {
+          "file": "originals/bb5c015dab406b912ddd.webp",
+          "caption": "梦幻西游如梦奇谭三生石攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221208/1670471896_262214.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212710.html",
+          "width": 653,
+          "height": 414,
+          "hash": "bb5c015dab406b912ddd091ebd50914bbda18a3ab7ec8bb1e41da57d064e1151",
+          "thumbnail": {
+            "file": "thumbnails/f9609216acb915dd6128.webp",
+            "width": 480,
+            "height": 304,
+            "hash": "f9609216acb915dd6128d9c2e82b72956563ba41a1b6bf8b6d0fb0823cf1e455"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/212710.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 5,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "si-ling-yin": {
+      "title": "四灵印",
+      "images": [
+        {
+          "file": "originals/b24313db8f15e3fe5244.webp",
+          "caption": "梦幻西游如梦奇谭四灵印详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094527_966487.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213740.html",
+          "width": 632,
+          "height": 452,
+          "hash": "b24313db8f15e3fe524424b83aaf10b81982814d01c592df834a25d3a229a139",
+          "thumbnail": {
+            "file": "thumbnails/121928d618bd5b11e609.webp",
+            "width": 447,
+            "height": 320,
+            "hash": "121928d618bd5b11e609bfeba9d45d2783ef5e811a8576a15a49c19badb37de1"
+          }
+        },
+        {
+          "file": "originals/535c94e1a60fc4ed606e.webp",
+          "caption": "梦幻西游如梦奇谭四灵印详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094533_550166.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213740.html",
+          "width": 635,
+          "height": 769,
+          "hash": "535c94e1a60fc4ed606e642e30a7688b567c8ea569573dce3a925f5582a602b9",
+          "thumbnail": {
+            "file": "thumbnails/53c92f36919e5f1d32c7.webp",
+            "width": 264,
+            "height": 320,
+            "hash": "53c92f36919e5f1d32c77156c54eb7dfa4a524b9ec75d0aae385f5fef7ad7711"
+          }
+        },
+        {
+          "file": "originals/e1fd1ce6980063da94d4.webp",
+          "caption": "梦幻西游如梦奇谭四灵印详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094541_964233.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213740.html",
+          "width": 637,
+          "height": 753,
+          "hash": "e1fd1ce6980063da94d4f8144ada251714dc19bb54dafd6b84c2f76ecb9f2866",
+          "thumbnail": {
+            "file": "thumbnails/a8ba2467b0c9eb0226d5.webp",
+            "width": 271,
+            "height": 320,
+            "hash": "a8ba2467b0c9eb0226d5e739661cbf35ed184cbe8af0656966107ce64f1d3135"
+          }
+        },
+        {
+          "file": "originals/16ab78cdda91f2d9c1e7.webp",
+          "caption": "梦幻西游如梦奇谭四灵印详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094550_867519.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213740.html",
+          "width": 637,
+          "height": 833,
+          "hash": "16ab78cdda91f2d9c1e7b16f61ac94499d4fccf8a99605611bbe825d377adb2e",
+          "thumbnail": {
+            "file": "thumbnails/0eb601f9324e38395926.webp",
+            "width": 245,
+            "height": 320,
+            "hash": "0eb601f9324e38395926ca56378d17399355d5548ba380f66cf7a54723cb6a07"
+          }
+        },
+        {
+          "file": "originals/8ed41028c78068312e6e.webp",
+          "caption": "梦幻西游如梦奇谭四灵印详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094557_825616.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213740.html",
+          "width": 571,
+          "height": 935,
+          "hash": "8ed41028c78068312e6efefe073671733326844a54ab3485bf036fa58bfa9d0d",
+          "thumbnail": {
+            "file": "thumbnails/3ea5831bdfed7c775c63.webp",
+            "width": 195,
+            "height": 320,
+            "hash": "3ea5831bdfed7c775c63aa1e2a7684d5b8105cb06a5f42a37385f90938bd7dec"
+          }
+        },
+        {
+          "file": "originals/ea1795f34b18096e62c4.webp",
+          "caption": "梦幻西游如梦奇谭四灵印详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094564_849426.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213740.html",
+          "width": 641,
+          "height": 439,
+          "hash": "ea1795f34b18096e62c4e29fdd657cbcaa242ee558f8d10147b64aa8e2708096",
+          "thumbnail": {
+            "file": "thumbnails/232d11788fe119ecdb17.webp",
+            "width": 467,
+            "height": 320,
+            "hash": "232d11788fe119ecdb170e7c84aa1b8d90f4faad42d7c519c074ae531778edfb"
+          }
+        },
+        {
+          "file": "originals/270edeb9c094738d3341.webp",
+          "caption": "梦幻西游如梦奇谭四灵印详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094570_207195.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213740.html",
+          "width": 350,
+          "height": 349,
+          "hash": "270edeb9c094738d3341df67aaee532736d1b9388f86ea3ba9a8ac99d4c3dd81",
+          "thumbnail": {
+            "file": "thumbnails/bc9cb61275bf42208546.webp",
+            "width": 321,
+            "height": 320,
+            "hash": "bc9cb61275bf42208546fb837d0d0dd18bf9f82f11459dbe2713e63036ec42b0"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213740.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 7,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "wu-geng-han": {
+      "title": "五更寒",
+      "images": [
+        {
+          "file": "originals/e4bddd331ca96da35f60.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403008_164017.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 668,
+          "height": 459,
+          "hash": "e4bddd331ca96da35f602da87487f84c8f66b25fab94de06314969f58aa8ecae",
+          "thumbnail": {
+            "file": "thumbnails/65ad6257ed97d50327ec.webp",
+            "width": 466,
+            "height": 320,
+            "hash": "65ad6257ed97d50327ec024be75b3f60ec05093a53adbb5feef3ee1ee3cd03f7"
+          }
+        },
+        {
+          "file": "originals/daff311620bd40a8f2f1.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403015_739900.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 671,
+          "height": 465,
+          "hash": "daff311620bd40a8f2f10ef37cadfc373fe8c2a988f4d001cf19c4b2a8ff9c4e",
+          "thumbnail": {
+            "file": "thumbnails/14073bd13e7b4c895b38.webp",
+            "width": 462,
+            "height": 320,
+            "hash": "14073bd13e7b4c895b38e3c4493ee5b3446e78dc1c2a56b0f8a927176423ae7c"
+          }
+        },
+        {
+          "file": "originals/f9b0f70378d5a9c60271.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403021_573629.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 667,
+          "height": 455,
+          "hash": "f9b0f70378d5a9c602714fe8b330880f6d656da425bfd7ff0d7d65cbd9b1de6c",
+          "thumbnail": {
+            "file": "thumbnails/729116b9d40e6273985f.webp",
+            "width": 469,
+            "height": 320,
+            "hash": "729116b9d40e6273985f00a747aaedc255e487a4b9370503504fdec6efddae9f"
+          }
+        },
+        {
+          "file": "originals/fc5edcaf4bdadc2df4ef.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403026_950720.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 670,
+          "height": 462,
+          "hash": "fc5edcaf4bdadc2df4efd0099d9d7747b752b4176af09af5276121926a455568",
+          "thumbnail": {
+            "file": "thumbnails/3b2c9bb6a3041edab736.webp",
+            "width": 464,
+            "height": 320,
+            "hash": "3b2c9bb6a3041edab7365ac351dae6eab30427ccc0f7ab0ea659dc90ab0cb84e"
+          }
+        },
+        {
+          "file": "originals/c6b208ec0c333afe54a3.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403032_132125.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 664,
+          "height": 463,
+          "hash": "c6b208ec0c333afe54a3ddef328c613d803614872c178a578c97b5fbe308a8ff",
+          "thumbnail": {
+            "file": "thumbnails/46147c88af534725d4a6.webp",
+            "width": 459,
+            "height": 320,
+            "hash": "46147c88af534725d4a60484bd747c41d568f532f63f2a11a52d8fbdfdac292f"
+          }
+        },
+        {
+          "file": "originals/b56557740659bf94d0af.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403038_299744.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 669,
+          "height": 460,
+          "hash": "b56557740659bf94d0af3d8c6cbac8089194d7dba71f4e5108a8d092ce437972",
+          "thumbnail": {
+            "file": "thumbnails/76545d6182f954776b87.webp",
+            "width": 465,
+            "height": 320,
+            "hash": "76545d6182f954776b87bc95b2886ae439b50d723b9960f5e1b487ca34fcd549"
+          }
+        },
+        {
+          "file": "originals/0f6c922a4211478a946b.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403043_254903.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 666,
+          "height": 458,
+          "hash": "0f6c922a4211478a946b96cc7213ab89f13e91d54a237805d1a8bcc8ffc500fa",
+          "thumbnail": {
+            "file": "thumbnails/42770d351abaad65f635.webp",
+            "width": 465,
+            "height": 320,
+            "hash": "42770d351abaad65f63597a5eea597f1dbaa108a1d3f6769b7500797ed211188"
+          }
+        },
+        {
+          "file": "originals/92a9f5cd438fee1900b3.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403049_607479.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 669,
+          "height": 452,
+          "hash": "92a9f5cd438fee1900b39e33367fe888f67ac7e9b8ec245c38dcff937a5a5545",
+          "thumbnail": {
+            "file": "thumbnails/035989f2e159f40af672.webp",
+            "width": 474,
+            "height": 320,
+            "hash": "035989f2e159f40af672ef9e9453a4dda232ea577f161b537ef0c784c9d5cc44"
+          }
+        },
+        {
+          "file": "originals/3f777b948faf3bbf5f56.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403054_105630.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 670,
+          "height": 459,
+          "hash": "3f777b948faf3bbf5f56c528ef1eb23afdcb97655bb61192084abfe8555373cd",
+          "thumbnail": {
+            "file": "thumbnails/7fa3c7cbfe59878fedca.webp",
+            "width": 467,
+            "height": 320,
+            "hash": "7fa3c7cbfe59878fedcac979625af408d31ac4b4ceb1a1d62a3e68eb4667f750"
+          }
+        },
+        {
+          "file": "originals/06dc10de3a4024d38032.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403059_711512.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 668,
+          "height": 451,
+          "hash": "06dc10de3a4024d38032567ffe426707351d90243eac7925abc466b682ab2121",
+          "thumbnail": {
+            "file": "thumbnails/df8989be618b4a21f5c8.webp",
+            "width": 474,
+            "height": 320,
+            "hash": "df8989be618b4a21f5c811fbc7c86ddc56d129590d3150f1012700d0789897a1"
+          }
+        },
+        {
+          "file": "originals/f19f31f41b4c6db387ab.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403066_428080.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 671,
+          "height": 455,
+          "hash": "f19f31f41b4c6db387abd2b0a2ec6224180e6b788f94e9ec24332a17e3799b33",
+          "thumbnail": {
+            "file": "thumbnails/7a80220301c518ccc60a.webp",
+            "width": 472,
+            "height": 320,
+            "hash": "7a80220301c518ccc60a37ce23c8f1c5dc51b270a8893334ad754579f465ea70"
+          }
+        },
+        {
+          "file": "originals/1039202bea6cfe358536.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403072_896816.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 671,
+          "height": 449,
+          "hash": "1039202bea6cfe358536a09786d3c55f7bb8c09f49a744a681a6b768433055bb",
+          "thumbnail": {
+            "file": "thumbnails/a3de676ffa00c0f3c53d.webp",
+            "width": 478,
+            "height": 320,
+            "hash": "a3de676ffa00c0f3c53db135c1c4c64150791e6421a4bd396c3e8d80ab7cc62f"
+          }
+        },
+        {
+          "file": "originals/23a303164994e2b90a42.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403078_161793.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 671,
+          "height": 446,
+          "hash": "23a303164994e2b90a42fcec2868ada1fe990308f529500218c72dd8beee7ef0",
+          "thumbnail": {
+            "file": "thumbnails/c398e9c1fda772261f0f.webp",
+            "width": 480,
+            "height": 319,
+            "hash": "c398e9c1fda772261f0fa220a47e8c13551abc8c19da6103ea545b40faf99588"
+          }
+        },
+        {
+          "file": "originals/831a39c98b453a10b828.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403084_661110.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 673,
+          "height": 456,
+          "hash": "831a39c98b453a10b828dbf53f0f9cf0fc1d555a690056aa2740955163a70853",
+          "thumbnail": {
+            "file": "thumbnails/aadbcd0eb28b097898c4.webp",
+            "width": 472,
+            "height": 320,
+            "hash": "aadbcd0eb28b097898c440f699ac2ec875e9092d0bef2ca9319b22f27a8fca01"
+          }
+        },
+        {
+          "file": "originals/70bbdce948b3879d9f87.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403090_385869.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 669,
+          "height": 460,
+          "hash": "70bbdce948b3879d9f87cde8754f0923866a1e09e8d2cdbcf29404dec811bd5e",
+          "thumbnail": {
+            "file": "thumbnails/07cf37ae0fdb37c085e6.webp",
+            "width": 465,
+            "height": 320,
+            "hash": "07cf37ae0fdb37c085e661d5da721b70aee87860b8275469731db1e3b99c7552"
+          }
+        },
+        {
+          "file": "originals/05a30cfc199e8a7a95bb.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403096_638020.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 674,
+          "height": 456,
+          "hash": "05a30cfc199e8a7a95bbe6f5085f3eacfa1a257c48facfc63128b934c859ee82",
+          "thumbnail": {
+            "file": "thumbnails/8fdf23065c1d71cf857a.webp",
+            "width": 473,
+            "height": 320,
+            "hash": "8fdf23065c1d71cf857af310f3441bb64f0135c593518d3e229ad9b28777128c"
+          }
+        },
+        {
+          "file": "originals/992b4fa6a9e766755e1d.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403102_957074.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 668,
+          "height": 458,
+          "hash": "992b4fa6a9e766755e1d2794091c7a01e16e13a759be4578b38f47960d152128",
+          "thumbnail": {
+            "file": "thumbnails/b6f1a482c5fa679df753.webp",
+            "width": 467,
+            "height": 320,
+            "hash": "b6f1a482c5fa679df753a2ef68919bab1c8e31750f83c94e1560db4f6424af5a"
+          }
+        },
+        {
+          "file": "originals/ef6f9e0df3a5d1d9f552.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403107_961901.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 671,
+          "height": 461,
+          "hash": "ef6f9e0df3a5d1d9f552a6edc72fd66d63540c7ebdb6802be23b9d8e58f3ebab",
+          "thumbnail": {
+            "file": "thumbnails/1baf2d36c9a7578d633c.webp",
+            "width": 466,
+            "height": 320,
+            "hash": "1baf2d36c9a7578d633cc0b55954d569653c7b323da0f359861f8b4b01c9500d"
+          }
+        },
+        {
+          "file": "originals/e0ef254069a2d55754b4.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403113_466144.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 670,
+          "height": 458,
+          "hash": "e0ef254069a2d55754b4ad850cef351ca9a2e5fc807059ef20582c870ea973b3",
+          "thumbnail": {
+            "file": "thumbnails/2fb2b9faef5103989142.webp",
+            "width": 468,
+            "height": 320,
+            "hash": "2fb2b9faef51039891426ab2a8e98caa301a0b543ceefa7dc3e5a5475be3e3e8"
+          }
+        },
+        {
+          "file": "originals/79545029fa669977ee21.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403120_177729.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 672,
+          "height": 457,
+          "hash": "79545029fa669977ee21dfecd5839e3d4020d70c1688c6787b91489618ba2f56",
+          "thumbnail": {
+            "file": "thumbnails/a3352b9ce98e32fa340b.webp",
+            "width": 471,
+            "height": 320,
+            "hash": "a3352b9ce98e32fa340b56523ead40ae4141de6e911d53d876e4c700d148f1b9"
+          }
+        },
+        {
+          "file": "originals/8f26eb8b1803240359bd.webp",
+          "caption": "梦幻西游如梦奇谭五更寒详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221207/1670403126_712276.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/212615.html",
+          "width": 670,
+          "height": 465,
+          "hash": "8f26eb8b1803240359bdba4d9fc2391f02ba2151e0382491eccad61d217bbfc4",
+          "thumbnail": {
+            "file": "thumbnails/6f50978ef9b8afa5eb0e.webp",
+            "width": 461,
+            "height": 320,
+            "hash": "6f50978ef9b8afa5eb0efa95a66f766740d51012ad767733572ee2c6c0992a8c"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/212615.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 21,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "liu-leng-xue": {
+      "title": "六棱雪",
+      "images": [
+        {
+          "file": "originals/c85a4d3a2a232e4d0762.webp",
+          "caption": "梦幻西游如梦奇谭六棱雪攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094952_133235.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213746.html",
+          "width": 634,
+          "height": 437,
+          "hash": "c85a4d3a2a232e4d0762d54dd0d5b9d6579a2ea254178d2120a614e3685003bd",
+          "thumbnail": {
+            "file": "thumbnails/5125592e3616cc1ded7f.webp",
+            "width": 464,
+            "height": 320,
+            "hash": "5125592e3616cc1ded7ff0bac27e297df35129d613dd37fe4ba936621394300e"
+          }
+        },
+        {
+          "file": "originals/fceeb6e0f416675ff32e.webp",
+          "caption": "梦幻西游如梦奇谭六棱雪攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094958_195602.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213746.html",
+          "width": 638,
+          "height": 853,
+          "hash": "fceeb6e0f416675ff32e6d1cd152d8ad52c7db0f2b0ad45a594a50fbe465db6a",
+          "thumbnail": {
+            "file": "thumbnails/b3a77648c6caca87fc0b.webp",
+            "width": 239,
+            "height": 320,
+            "hash": "b3a77648c6caca87fc0bdfd6029b2c94dec8ad6f18979f11aee4b29cd1229cb6"
+          }
+        },
+        {
+          "file": "originals/6168779f15a8f39f81a6.webp",
+          "caption": "梦幻西游如梦奇谭六棱雪攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094965_848360.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213746.html",
+          "width": 594,
+          "height": 930,
+          "hash": "6168779f15a8f39f81a6bbaffb5b68872178139f3231985266cd1ce0a84487ae",
+          "thumbnail": {
+            "file": "thumbnails/45503195dacfd1efc2ba.webp",
+            "width": 204,
+            "height": 320,
+            "hash": "45503195dacfd1efc2bae5ac9a7cb4d339fc15d58826d98224600594b9853a08"
+          }
+        },
+        {
+          "file": "originals/90e4c4243fc13313f870.webp",
+          "caption": "梦幻西游如梦奇谭六棱雪攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094972_429190.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213746.html",
+          "width": 620,
+          "height": 934,
+          "hash": "90e4c4243fc13313f8708db26aa68bae741fcf6ff869c8e7eb2fac54f9c9fbed",
+          "thumbnail": {
+            "file": "thumbnails/3ed0e1601c744494dc23.webp",
+            "width": 212,
+            "height": 320,
+            "hash": "3ed0e1601c744494dc23043b3be6cbf67014264643d769c5d130f481b54a15e9"
+          }
+        },
+        {
+          "file": "originals/619aecbf7256a26cb890.webp",
+          "caption": "梦幻西游如梦奇谭六棱雪攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094979_884960.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213746.html",
+          "width": 633,
+          "height": 375,
+          "hash": "619aecbf7256a26cb890dcdaaa25891afd76e8c2d1726673e72e513fb55988d3",
+          "thumbnail": {
+            "file": "thumbnails/26b02c8a399035886753.webp",
+            "width": 480,
+            "height": 284,
+            "hash": "26b02c8a399035886753a211761c4df4dafc8abd6403ab8df334c4097f14845b"
+          }
+        },
+        {
+          "file": "originals/c99def17321eab9877bf.webp",
+          "caption": "梦幻西游如梦奇谭六棱雪攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671094984_760058.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213746.html",
+          "width": 392,
+          "height": 257,
+          "hash": "c99def17321eab9877bfc4e5b5735d0c2bcf90edd8e71605db869794e744b593",
+          "thumbnail": {
+            "file": "thumbnails/b17166ff640a0a236b6f.webp",
+            "width": 392,
+            "height": 257,
+            "hash": "b17166ff640a0a236b6f95c590bf255018e6b20bec935a8d3edb4ce95ade9e92"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213746.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 6,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "qi-xing-zhong": {
+      "title": "七星冢",
+      "images": [
+        {
+          "file": "originals/2b75dcca2889cc91d2f3.webp",
+          "caption": "梦幻西游如梦奇谭七星冢攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095261_506506.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213750.html",
+          "width": 634,
+          "height": 497,
+          "hash": "2b75dcca2889cc91d2f3a8442b1fa855e78e511ccac058350b5712105939d7e7",
+          "thumbnail": {
+            "file": "thumbnails/c4979fb2678b279e09b2.webp",
+            "width": 408,
+            "height": 320,
+            "hash": "c4979fb2678b279e09b2a757e9c0e3cb9905a6f8f3b5087aa64bce0aa27ff3b4"
+          }
+        },
+        {
+          "file": "originals/278e59d68e5a3591d1c0.webp",
+          "caption": "梦幻西游如梦奇谭七星冢攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095266_563440.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213750.html",
+          "width": 639,
+          "height": 525,
+          "hash": "278e59d68e5a3591d1c0e900c61ff891d690f90970837c4b82fbbdede3e5ee74",
+          "thumbnail": {
+            "file": "thumbnails/0398485470a95ec8c947.webp",
+            "width": 389,
+            "height": 320,
+            "hash": "0398485470a95ec8c947e4e4131a392c5dea38fce2437abc26f99b55277a1b36"
+          }
+        },
+        {
+          "file": "originals/a56f20f1ef5df62291c2.webp",
+          "caption": "梦幻西游如梦奇谭七星冢攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095272_306763.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213750.html",
+          "width": 573,
+          "height": 932,
+          "hash": "a56f20f1ef5df62291c226a071fe39f29f4e0f5bfefc4289e51c50b51bf8036d",
+          "thumbnail": {
+            "file": "thumbnails/99af245d16d7cdc30bd9.webp",
+            "width": 197,
+            "height": 320,
+            "hash": "99af245d16d7cdc30bd9d648b96168f409bc5af3c5c264ddda9eb27fec338318"
+          }
+        },
+        {
+          "file": "originals/dbe2ff4d9d142398b84c.webp",
+          "caption": "梦幻西游如梦奇谭七星冢攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095279_864416.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213750.html",
+          "width": 639,
+          "height": 812,
+          "hash": "dbe2ff4d9d142398b84c13e97bda91dfa4488e5ff904a697ec6ccd9f95ccfcbb",
+          "thumbnail": {
+            "file": "thumbnails/89d9532e017c091e1e0a.webp",
+            "width": 252,
+            "height": 320,
+            "hash": "89d9532e017c091e1e0aec668d5de8a8276ece37695e637f289b715bc0d1fc9d"
+          }
+        },
+        {
+          "file": "originals/f697970dd7668d6a3eaf.webp",
+          "caption": "梦幻西游如梦奇谭七星冢攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095286_624448.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213750.html",
+          "width": 581,
+          "height": 931,
+          "hash": "f697970dd7668d6a3eaff9e56cc91f1e39defc9763ce19aafc6d73ecc9fa231b",
+          "thumbnail": {
+            "file": "thumbnails/c0918dbc739dc278d3fd.webp",
+            "width": 200,
+            "height": 320,
+            "hash": "c0918dbc739dc278d3fd3d15838b60ead648e92ebb0c2b7fb2533e4a88503d14"
+          }
+        },
+        {
+          "file": "originals/6eab060bb5e30793eb6b.webp",
+          "caption": "梦幻西游如梦奇谭七星冢攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095293_110438.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213750.html",
+          "width": 640,
+          "height": 353,
+          "hash": "6eab060bb5e30793eb6b2b402a3589ec313a98beb0b3779e18b37d2ed5f15747",
+          "thumbnail": {
+            "file": "thumbnails/ec5291d2d1b6dfeab5bd.webp",
+            "width": 480,
+            "height": 265,
+            "hash": "ec5291d2d1b6dfeab5bd210c187753be0686c4364e1002a45d911e668f3f7b9f"
+          }
+        },
+        {
+          "file": "originals/453d2047a90ac64599c7.webp",
+          "caption": "梦幻西游如梦奇谭七星冢攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095299_205035.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213750.html",
+          "width": 639,
+          "height": 525,
+          "hash": "453d2047a90ac64599c7c246f9cb1bd0de6dc15136ffdd494bbd816b789b4fee",
+          "thumbnail": {
+            "file": "thumbnails/4ac773c0093ee11cb7b0.webp",
+            "width": 389,
+            "height": 320,
+            "hash": "4ac773c0093ee11cb7b01212a3443a2cec281404507741006d7876c87da35020"
+          }
+        },
+        {
+          "file": "originals/065ad6053bcdc6a4e523.webp",
+          "caption": "梦幻西游如梦奇谭七星冢攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095304_677853.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213750.html",
+          "width": 334,
+          "height": 258,
+          "hash": "065ad6053bcdc6a4e5230fe31de7cc14faf99145e46e43d756cfe130f1b492e2",
+          "thumbnail": {
+            "file": "thumbnails/1d3196d6414a02524429.webp",
+            "width": 334,
+            "height": 258,
+            "hash": "1d3196d6414a02524429ca271e4a15f36f8f22ded80b1a68291fa9f72fe126e6"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213750.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 8,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "ba-hang-shu": {
+      "title": "八行书",
+      "images": [
+        {
+          "file": "originals/a94fbcfc7fe27c4491bc.webp",
+          "caption": "梦幻西游如梦奇谭八行书详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095616_124340.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213751.html",
+          "width": 633,
+          "height": 455,
+          "hash": "a94fbcfc7fe27c4491bc1fb215360b5aa1297e11bfa668107f90e3422d21703a",
+          "thumbnail": {
+            "file": "thumbnails/b70517af79d84fcd8ff5.webp",
+            "width": 445,
+            "height": 320,
+            "hash": "b70517af79d84fcd8ff5f146926a68be0622a6a34f0aa61d4be9b7bef1c9437d"
+          }
+        },
+        {
+          "file": "originals/3cafcb1f2406eb35b86a.webp",
+          "caption": "梦幻西游如梦奇谭八行书详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095621_500752.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213751.html",
+          "width": 637,
+          "height": 459,
+          "hash": "3cafcb1f2406eb35b86ad0685e463a373a59450b8fde942f6d962acfb72c8b44",
+          "thumbnail": {
+            "file": "thumbnails/d22bbe34a1db33f59fbd.webp",
+            "width": 444,
+            "height": 320,
+            "hash": "d22bbe34a1db33f59fbd92f6da6dc6040a85c86aaea177e8c5c3c624c6a79cc9"
+          }
+        },
+        {
+          "file": "originals/a7f2408d32b109198f22.webp",
+          "caption": "梦幻西游如梦奇谭八行书详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095628_136726.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213751.html",
+          "width": 636,
+          "height": 562,
+          "hash": "a7f2408d32b109198f2285216e9bccd818bef073ee6cd16eafacd5931a0770c7",
+          "thumbnail": {
+            "file": "thumbnails/cccf7d9b9595dceae21a.webp",
+            "width": 362,
+            "height": 320,
+            "hash": "cccf7d9b9595dceae21a4aca58a6992e40a569024bcbee57158fbb44c7c14fbb"
+          }
+        },
+        {
+          "file": "originals/a246b22d4e787d1f0145.webp",
+          "caption": "梦幻西游如梦奇谭八行书详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095634_807808.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213751.html",
+          "width": 635,
+          "height": 355,
+          "hash": "a246b22d4e787d1f01458d3d7b6de419bce6ea8271f52a51e3b93d829368edd8",
+          "thumbnail": {
+            "file": "thumbnails/b05d622dac302c536a64.webp",
+            "width": 480,
+            "height": 268,
+            "hash": "b05d622dac302c536a6488ef90a0f85ed8830f81f682e1fad7a56c7e76430349"
+          }
+        },
+        {
+          "file": "originals/6f577965922ec47e0dba.webp",
+          "caption": "梦幻西游如梦奇谭八行书详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095641_159218.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213751.html",
+          "width": 638,
+          "height": 564,
+          "hash": "6f577965922ec47e0dba9b225cf46589ac51f922d232ab023d8952cae4ec898e",
+          "thumbnail": {
+            "file": "thumbnails/bc2bff7850d575fc9b98.webp",
+            "width": 362,
+            "height": 320,
+            "hash": "bc2bff7850d575fc9b98c0dad3ef0f654a9ca9b642bfa3bd0ca85d22d21e7cb3"
+          }
+        },
+        {
+          "file": "originals/6c6937f1bd8872889fbf.webp",
+          "caption": "梦幻西游如梦奇谭八行书详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095647_163400.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213751.html",
+          "width": 641,
+          "height": 689,
+          "hash": "6c6937f1bd8872889fbfffa8ca262c2b5e07c43851c8988203c53b8f5ee98ca1",
+          "thumbnail": {
+            "file": "thumbnails/47c7977c50b5fc9b8571.webp",
+            "width": 298,
+            "height": 320,
+            "hash": "47c7977c50b5fc9b85711f4bd5484c1e2cd33dfb55e380e6a463eda636a36402"
+          }
+        },
+        {
+          "file": "originals/62f06b9f99c9e2161a66.webp",
+          "caption": "梦幻西游如梦奇谭八行书详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095685_318105.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213751.html",
+          "width": 621,
+          "height": 934,
+          "hash": "62f06b9f99c9e2161a663bb4b542abafea979343ce20261eec6710385b5a1920",
+          "thumbnail": {
+            "file": "thumbnails/313d1c695a927e240b8d.webp",
+            "width": 213,
+            "height": 320,
+            "hash": "313d1c695a927e240b8d14c322a8f1fda0318ba08d304fa250ef2dd68a46e9c6"
+          }
+        },
+        {
+          "file": "originals/c692ad6a2c7a6e375a27.webp",
+          "caption": "梦幻西游如梦奇谭八行书详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095680_363329.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213751.html",
+          "width": 638,
+          "height": 585,
+          "hash": "c692ad6a2c7a6e375a27c9e4ef2d33d1caf3d7abd6e7e8eb089e3349ee7aa87f",
+          "thumbnail": {
+            "file": "thumbnails/5b0646b3b1c5baf1a778.webp",
+            "width": 349,
+            "height": 320,
+            "hash": "5b0646b3b1c5baf1a77886376633cee0b479521b1fe210beda67d616ce0c7f6c"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213751.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 8,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "jiu-chong-ta": {
+      "title": "九重塔",
+      "images": [
+        {
+          "file": "originals/fc2de3233bbfab91f366.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095964_412471.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 634,
+          "height": 475,
+          "hash": "fc2de3233bbfab91f3661c6d2e18fc8d984d56e756c31e116078817bb78866e7",
+          "thumbnail": {
+            "file": "thumbnails/0e11829aadf5e2af966b.webp",
+            "width": 427,
+            "height": 320,
+            "hash": "0e11829aadf5e2af966b9442a93feefc52e5cde54bbd42e993955393cf2ca0ad"
+          }
+        },
+        {
+          "file": "originals/b8c0b3b7a92cf8aa6477.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095970_287809.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 636,
+          "height": 815,
+          "hash": "b8c0b3b7a92cf8aa64774e2d6824e1e4003684ad8c8571d9dcdb3f017bb8f4b6",
+          "thumbnail": {
+            "file": "thumbnails/262448045ecd2d148411.webp",
+            "width": 250,
+            "height": 320,
+            "hash": "262448045ecd2d148411e8d85af05572f78389f9031ccde370c7754c21a1f222"
+          }
+        },
+        {
+          "file": "originals/968dc0dd28e4e5386a31.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095979_201493.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 638,
+          "height": 396,
+          "hash": "968dc0dd28e4e5386a316479f90c9bac02b68f7f8dc383effdad99ae4e95847c",
+          "thumbnail": {
+            "file": "thumbnails/477cb026baa5b94a8878.webp",
+            "width": 480,
+            "height": 298,
+            "hash": "477cb026baa5b94a8878e2c119530b4400e50f34099565c520efc82b22b4a285"
+          }
+        },
+        {
+          "file": "originals/fe20cd6a47fe3adf51d2.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095985_313212.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 639,
+          "height": 440,
+          "hash": "fe20cd6a47fe3adf51d2666ca5e2bcd59afc4b777a313f62e29120d9d14e66e8",
+          "thumbnail": {
+            "file": "thumbnails/7d98c9b6df94f748d158.webp",
+            "width": 465,
+            "height": 320,
+            "hash": "7d98c9b6df94f748d158c13ef3006181e26ae4efe3c97aab38033a902c06ebbc"
+          }
+        },
+        {
+          "file": "originals/87e34853c36a6164266f.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095991_259674.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 634,
+          "height": 748,
+          "hash": "87e34853c36a6164266f769859dafe187b952fc4c43172fddfbd17b357840de2",
+          "thumbnail": {
+            "file": "thumbnails/eb686afd9e54d9cc4bf2.webp",
+            "width": 271,
+            "height": 320,
+            "hash": "eb686afd9e54d9cc4bf2245216c4b859e6ca289c36f31f6a58a036ebd90356a6"
+          }
+        },
+        {
+          "file": "originals/df925e63509bda6ffac2.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671095998_744411.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 634,
+          "height": 687,
+          "hash": "df925e63509bda6ffac21f721fff0ca4287879323aef00fde22cb62e603da5c2",
+          "thumbnail": {
+            "file": "thumbnails/d6fde9e72ba39bbc0eed.webp",
+            "width": 295,
+            "height": 320,
+            "hash": "d6fde9e72ba39bbc0eed157c2fa14bbb492262a568140bd31c986831a00d8958"
+          }
+        },
+        {
+          "file": "originals/26436ab1f5c4a54255d4.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671096004_612214.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 597,
+          "height": 934,
+          "hash": "26436ab1f5c4a54255d4d6727dd0fa089d9deca81c2a3886de407deeecfe293e",
+          "thumbnail": {
+            "file": "thumbnails/b4c7773c82a667f7a331.webp",
+            "width": 205,
+            "height": 320,
+            "hash": "b4c7773c82a667f7a33106900cc561019bd1505a1ed23408c78637d9dabf1eaa"
+          }
+        },
+        {
+          "file": "originals/94bb89a827bf2422a989.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671096011_960168.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 633,
+          "height": 856,
+          "hash": "94bb89a827bf2422a989a9f860f756f477a5af7a6830d5bcb03b1ac43e3b67f6",
+          "thumbnail": {
+            "file": "thumbnails/7cd4a532a5b0e9f81139.webp",
+            "width": 237,
+            "height": 320,
+            "hash": "7cd4a532a5b0e9f8113957021f8147ac8e39741a154a6c933f5019bc2681ca3a"
+          }
+        },
+        {
+          "file": "originals/809b44cbbcd8f6fdf5ea.webp",
+          "caption": "梦幻西游如梦奇谭九重塔详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221215/1671096017_317137.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213752.html",
+          "width": 395,
+          "height": 319,
+          "hash": "809b44cbbcd8f6fdf5eaa3fb0426788c08ba4221fe71e72e71748cf96f23298d",
+          "thumbnail": {
+            "file": "thumbnails/11d1feb0701b8517d63f.webp",
+            "width": 395,
+            "height": 319,
+            "hash": "11d1feb0701b8517d63fd2271d5e357fd2b1243c9a313a864928957c92b0c2c6"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213752.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 9,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "bing-xia-qiu": {
+      "title": "冰下囚",
+      "images": [
+        {
+          "file": "originals/46b12c6fbfddb247940a.webp",
+          "caption": "梦幻西游如梦奇谭冰下囚攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671156024_660399.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213788.html",
+          "width": 634,
+          "height": 518,
+          "hash": "46b12c6fbfddb247940aa1e8faff3a6226af9d9492b5186ebb7377362d1097df",
+          "thumbnail": {
+            "file": "thumbnails/a6e547cc8b411769adc2.webp",
+            "width": 392,
+            "height": 320,
+            "hash": "a6e547cc8b411769adc2aa95114f4a82ce161de637ead23aabd035b678c1b761"
+          }
+        },
+        {
+          "file": "originals/11f5c17619b1a7fe360c.webp",
+          "caption": "梦幻西游如梦奇谭冰下囚攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671156031_617625.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213788.html",
+          "width": 636,
+          "height": 501,
+          "hash": "11f5c17619b1a7fe360c40a8c3b7245d7bc8cb80262d74357b7cec7eb7633d4a",
+          "thumbnail": {
+            "file": "thumbnails/e295e55b1dff9f24a170.webp",
+            "width": 406,
+            "height": 320,
+            "hash": "e295e55b1dff9f24a1708ff4030784651a07b725c2d01e801510ea3a3f6e0334"
+          }
+        },
+        {
+          "file": "originals/7f3fa5d58b934b223989.webp",
+          "caption": "梦幻西游如梦奇谭冰下囚攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671156039_295899.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213788.html",
+          "width": 635,
+          "height": 750,
+          "hash": "7f3fa5d58b934b223989e4b501c4ddd6f58b4a9b0c401e46d9a8c34cf2e19881",
+          "thumbnail": {
+            "file": "thumbnails/a55dc224c952d5f31ee7.webp",
+            "width": 271,
+            "height": 320,
+            "hash": "a55dc224c952d5f31ee7b70c571277c87be1e2adb4489d33dc05de0b42558452"
+          }
+        },
+        {
+          "file": "originals/4d5ebd2427a0c5b13149.webp",
+          "caption": "梦幻西游如梦奇谭冰下囚攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671156045_395833.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213788.html",
+          "width": 608,
+          "height": 933,
+          "hash": "4d5ebd2427a0c5b13149dee88d6f3f561800205c705262804025c99e33746046",
+          "thumbnail": {
+            "file": "thumbnails/d3c27f6a15d353ca2b44.webp",
+            "width": 209,
+            "height": 320,
+            "hash": "d3c27f6a15d353ca2b4423db040522d963a18f64e6c6a2486980c9edd147273b"
+          }
+        },
+        {
+          "file": "originals/f82f6d215ff7b5b19d6f.webp",
+          "caption": "梦幻西游如梦奇谭冰下囚攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671156052_901273.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213788.html",
+          "width": 633,
+          "height": 609,
+          "hash": "f82f6d215ff7b5b19d6fb38640cb5d469af7aa6c825bca10a00abc1c202cadd1",
+          "thumbnail": {
+            "file": "thumbnails/cb2adfa538633a1c16d4.webp",
+            "width": 333,
+            "height": 320,
+            "hash": "cb2adfa538633a1c16d4eb09466adc5c3d8b6764db79e62823bc85e6ee7b16c1"
+          }
+        },
+        {
+          "file": "originals/2b699c87d007eb07f345.webp",
+          "caption": "梦幻西游如梦奇谭冰下囚攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671156059_748624.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213788.html",
+          "width": 633,
+          "height": 930,
+          "hash": "2b699c87d007eb07f345d1cd6258d97ce0932bef9217d9c3574835c43205e8fc",
+          "thumbnail": {
+            "file": "thumbnails/5fc1ff2f2e6e45326145.webp",
+            "width": 218,
+            "height": 320,
+            "hash": "5fc1ff2f2e6e453261457cd90713343f2ae6abb8587ef95281311b7bccdc2f1c"
+          }
+        },
+        {
+          "file": "originals/5900c5341fa1ba6addc7.webp",
+          "caption": "梦幻西游如梦奇谭冰下囚攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671156064_660847.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213788.html",
+          "width": 328,
+          "height": 317,
+          "hash": "5900c5341fa1ba6addc732e3d2ac8999e241581ba861e024bc00113cf979cd5d",
+          "thumbnail": {
+            "file": "thumbnails/6ab024e60c375ba41187.webp",
+            "width": 328,
+            "height": 317,
+            "hash": "6ab024e60c375ba4118712fbfc1664b496449f01beb6da093a71a6266067ee98"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213788.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 7,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "lin-zhong-qu": {
+      "title": "林中曲",
+      "images": [
+        {
+          "file": "originals/37e81ee97a6dd53cc9d1.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153067_325769.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 635,
+          "height": 575,
+          "hash": "37e81ee97a6dd53cc9d1842c5709551e5cb37d3d9648ebd4683247d5eb6e4b91",
+          "thumbnail": {
+            "file": "thumbnails/2dee77b085fc26561d4a.webp",
+            "width": 353,
+            "height": 320,
+            "hash": "2dee77b085fc26561d4ab30cc95f8cf5b6eb98b822850d5d0e1425b50e085c08"
+          }
+        },
+        {
+          "file": "originals/fbea56917e6e7a8be6a1.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153073_673418.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 634,
+          "height": 914,
+          "hash": "fbea56917e6e7a8be6a15f5c903ac980fa1a60967ca8abc3273ff2d432e0ec3a",
+          "thumbnail": {
+            "file": "thumbnails/cc1574726bfd0a019f6c.webp",
+            "width": 222,
+            "height": 320,
+            "hash": "cc1574726bfd0a019f6c56b21d8c9dc00840b19c5a97d4869b85b834882314e1"
+          }
+        },
+        {
+          "file": "originals/888d555a4b7b743be749.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153080_910493.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 641,
+          "height": 500,
+          "hash": "888d555a4b7b743be749c39f5da11beee6171b0e037ad56dbd4cb3aea5a48116",
+          "thumbnail": {
+            "file": "thumbnails/c7f7c4f79d2cb720844d.webp",
+            "width": 410,
+            "height": 320,
+            "hash": "c7f7c4f79d2cb720844decdc6db29e85667a543b3d54158aba2cc6c74f6e9345"
+          }
+        },
+        {
+          "file": "originals/364a55a3d0ee2855edf1.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153087_677528.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 634,
+          "height": 851,
+          "hash": "364a55a3d0ee2855edf124ec5067ac8422a2caa6652e6c4ed01ee27231bbaf03",
+          "thumbnail": {
+            "file": "thumbnails/2011dc74d7871e2963b1.webp",
+            "width": 238,
+            "height": 320,
+            "hash": "2011dc74d7871e2963b1022c0d265a137840525218c7361094e2616a076adea6"
+          }
+        },
+        {
+          "file": "originals/98c52632e7f74f688b85.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153095_164294.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 639,
+          "height": 585,
+          "hash": "98c52632e7f74f688b858509e67da362aefd0bd42b5075eb5896af788a10ab72",
+          "thumbnail": {
+            "file": "thumbnails/ee20d09e7820dc19e651.webp",
+            "width": 350,
+            "height": 320,
+            "hash": "ee20d09e7820dc19e651d831021117a557d91ea7137762a9e296a29a4ea3310e"
+          }
+        },
+        {
+          "file": "originals/5def878a8a0866b90f36.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153103_359186.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 635,
+          "height": 580,
+          "hash": "5def878a8a0866b90f36ed859d1c4bd2eebc61f16445daeed0103aab40eed240",
+          "thumbnail": {
+            "file": "thumbnails/237b95f4b1ecceebb9e0.webp",
+            "width": 350,
+            "height": 320,
+            "hash": "237b95f4b1ecceebb9e01cd2db808a1b3d755065b3ac66568394488a1eaabc47"
+          }
+        },
+        {
+          "file": "originals/108f65d812e5f81a6a2e.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153109_940456.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 636,
+          "height": 436,
+          "hash": "108f65d812e5f81a6a2ece0862c56805b0bb2462b534ef75b6c1b4c83519c7f4",
+          "thumbnail": {
+            "file": "thumbnails/a4794845655771ca60d1.webp",
+            "width": 467,
+            "height": 320,
+            "hash": "a4794845655771ca60d18a6901a22c20f074190f725bc2289b1061e4030f0175"
+          }
+        },
+        {
+          "file": "originals/91ce8ed511f944c7e0c8.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153115_785554.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 635,
+          "height": 706,
+          "hash": "91ce8ed511f944c7e0c866558c09e719d3f85b3677856dcec2113ff861310533",
+          "thumbnail": {
+            "file": "thumbnails/fddbccb7672cc64c2cae.webp",
+            "width": 288,
+            "height": 320,
+            "hash": "fddbccb7672cc64c2cae768f0931091888f8bc9d6b9a2a37541fb8b04a98aa3c"
+          }
+        },
+        {
+          "file": "originals/0b6903e2c562a3779ffc.webp",
+          "caption": "梦幻西游如梦奇谭林中曲攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153120_675549.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213764.html",
+          "width": 337,
+          "height": 425,
+          "hash": "0b6903e2c562a3779ffce48933652b4465aac00d4fa504a3fded2de896e1841e",
+          "thumbnail": {
+            "file": "thumbnails/709bf7068cdfc045e33c.webp",
+            "width": 254,
+            "height": 320,
+            "hash": "709bf7068cdfc045e33c2f1ed8890932849af5f3ce9bee15819efd5d20fab595"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213764.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 9,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "shen-hai-ying": {
+      "title": "蜃海影",
+      "images": [
+        {
+          "file": "originals/53915e7b9c9cc5444aa3.webp",
+          "caption": "梦幻西游如梦奇谭蜃海影攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153382_273000.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213769.html",
+          "width": 638,
+          "height": 543,
+          "hash": "53915e7b9c9cc5444aa3acf53164226f2f8242d0780ba0a4c32177b63fedd8b1",
+          "thumbnail": {
+            "file": "thumbnails/53839ed21913e35acd0c.webp",
+            "width": 376,
+            "height": 320,
+            "hash": "53839ed21913e35acd0c898b9844ef9845a2ede0c1a48d2e3435784ccd1af685"
+          }
+        },
+        {
+          "file": "originals/ab72d57b12577a3da2af.webp",
+          "caption": "梦幻西游如梦奇谭蜃海影攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153388_912883.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213769.html",
+          "width": 638,
+          "height": 855,
+          "hash": "ab72d57b12577a3da2afa0055e7f70132543a117097fed74bf8c326537f90cc6",
+          "thumbnail": {
+            "file": "thumbnails/21b412363b3250d693d4.webp",
+            "width": 239,
+            "height": 320,
+            "hash": "21b412363b3250d693d4613db6fbc11de6766d4d5345c97e076ba67a32d018d7"
+          }
+        },
+        {
+          "file": "originals/d81deffe7611bb366352.webp",
+          "caption": "梦幻西游如梦奇谭蜃海影攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153394_964306.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213769.html",
+          "width": 571,
+          "height": 935,
+          "hash": "d81deffe7611bb36635256a3664ff3a27b0d2f9e8ac42da68ad47133b1b5cf59",
+          "thumbnail": {
+            "file": "thumbnails/21be1a2f15a981a30366.webp",
+            "width": 195,
+            "height": 320,
+            "hash": "21be1a2f15a981a30366b7237040c4d536b59384c84ccd53f638899bbdb39c56"
+          }
+        },
+        {
+          "file": "originals/9a743caf25378d501c90.webp",
+          "caption": "梦幻西游如梦奇谭蜃海影攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153400_456282.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213769.html",
+          "width": 638,
+          "height": 669,
+          "hash": "9a743caf25378d501c902b855a9868cba5fa246e1b4eaf2dcb593ce8aeeb3065",
+          "thumbnail": {
+            "file": "thumbnails/414b3fd293cf54c394df.webp",
+            "width": 305,
+            "height": 320,
+            "hash": "414b3fd293cf54c394df706356d2236618ff5cfc5f912e2e66f1752663580fc5"
+          }
+        },
+        {
+          "file": "originals/f53e7d24cb2bc280ebc6.webp",
+          "caption": "梦幻西游如梦奇谭蜃海影攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153406_666006.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213769.html",
+          "width": 640,
+          "height": 377,
+          "hash": "f53e7d24cb2bc280ebc6ec21018eaebf094f3abeb01bc7879150c8488aa4f864",
+          "thumbnail": {
+            "file": "thumbnails/b315c30d79a2ae610802.webp",
+            "width": 480,
+            "height": 283,
+            "hash": "b315c30d79a2ae610802968fa608e08f9e2d0ec58a163e5c8a9c992c2fccbff5"
+          }
+        },
+        {
+          "file": "originals/6a98740ffa37bb3e609b.webp",
+          "caption": "梦幻西游如梦奇谭蜃海影攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153413_680940.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213769.html",
+          "width": 638,
+          "height": 600,
+          "hash": "6a98740ffa37bb3e609b726719f916cdc582f49a56bc3990f9bffede95ce20c8",
+          "thumbnail": {
+            "file": "thumbnails/f41904bb384e9b9646eb.webp",
+            "width": 340,
+            "height": 320,
+            "hash": "f41904bb384e9b9646ebe9d00d5f102ce979fec0fd81bb5a0392a672839f7b5b"
+          }
+        },
+        {
+          "file": "originals/0e7e77f72021f5bd56fe.webp",
+          "caption": "梦幻西游如梦奇谭蜃海影攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153419_235165.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213769.html",
+          "width": 338,
+          "height": 355,
+          "hash": "0e7e77f72021f5bd56fef07ae4125202a5d7de978479bb3c0f8dab37d927f5a3",
+          "thumbnail": {
+            "file": "thumbnails/0d17eda33aa9ae85ec45.webp",
+            "width": 305,
+            "height": 320,
+            "hash": "0d17eda33aa9ae85ec452f8674748cde06102ac572769f80ca7da4dcad55d25e"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213769.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 7,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "yue-ling-yun": {
+      "title": "跃凌云",
+      "images": [
+        {
+          "file": "originals/51b6055e59fcc5a75e74.webp",
+          "caption": "梦幻西游如梦奇谭跃凌云详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153687_705580.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213773.html",
+          "width": 637,
+          "height": 540,
+          "hash": "51b6055e59fcc5a75e74b0808968a3a2e73dd2cd96bb36e2d1602fef2d456b84",
+          "thumbnail": {
+            "file": "thumbnails/0b312c859a8af84fc40b.webp",
+            "width": 377,
+            "height": 320,
+            "hash": "0b312c859a8af84fc40bdef90947b2ecdc65d910ba37ef5b2913bf942b526f02"
+          }
+        },
+        {
+          "file": "originals/bc4729b14c0f166a1ade.webp",
+          "caption": "梦幻西游如梦奇谭跃凌云详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153692_130551.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213773.html",
+          "width": 639,
+          "height": 505,
+          "hash": "bc4729b14c0f166a1ade5aec4532b39a935aaabe948771a7e47c989252335cc5",
+          "thumbnail": {
+            "file": "thumbnails/3c300ba02ac6bf576321.webp",
+            "width": 405,
+            "height": 320,
+            "hash": "3c300ba02ac6bf5763212fbf1c9bb5b5b4a120d3c809a32674d61704d06ef210"
+          }
+        },
+        {
+          "file": "originals/e1fd3b6ef514fb50a2b9.webp",
+          "caption": "梦幻西游如梦奇谭跃凌云详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153699_218591.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213773.html",
+          "width": 635,
+          "height": 459,
+          "hash": "e1fd3b6ef514fb50a2b9c5aa594db5c99df8ed98d9740688b82d697d53da159b",
+          "thumbnail": {
+            "file": "thumbnails/249267a4cb6806e784e1.webp",
+            "width": 443,
+            "height": 320,
+            "hash": "249267a4cb6806e784e1b3d3e143cf6509655e111e625d591d3b0bfef21fd721"
+          }
+        },
+        {
+          "file": "originals/35c563cb2ef0b29e27a6.webp",
+          "caption": "梦幻西游如梦奇谭跃凌云详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153705_659234.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213773.html",
+          "width": 616,
+          "height": 931,
+          "hash": "35c563cb2ef0b29e27a60ce68cffaa6aaa7b58d7cbbe23692b10dadb3b0d62b0",
+          "thumbnail": {
+            "file": "thumbnails/524b76c526ee4469fe19.webp",
+            "width": 212,
+            "height": 320,
+            "hash": "524b76c526ee4469fe19c50e255ed82fdf73b868efd6b2f4e6f20803e6b308ac"
+          }
+        },
+        {
+          "file": "originals/b7714798377af9dc19ad.webp",
+          "caption": "梦幻西游如梦奇谭跃凌云详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153713_332966.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213773.html",
+          "width": 634,
+          "height": 790,
+          "hash": "b7714798377af9dc19ad44766dae98687fb4af9784d75513aad8cd67abf07ad8",
+          "thumbnail": {
+            "file": "thumbnails/0b7385c64f3f71c6173e.webp",
+            "width": 257,
+            "height": 320,
+            "hash": "0b7385c64f3f71c6173e5959f7beead2317558bb3716d19fd2c79733491acdb6"
+          }
+        },
+        {
+          "file": "originals/f5440073a683d5c325fb.webp",
+          "caption": "梦幻西游如梦奇谭跃凌云详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153720_454645.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213773.html",
+          "width": 638,
+          "height": 396,
+          "hash": "f5440073a683d5c325fb7ec5de7c225de42160b4dd1523de400cbc0cbc510c1c",
+          "thumbnail": {
+            "file": "thumbnails/0b87be29bcd0259975a9.webp",
+            "width": 480,
+            "height": 298,
+            "hash": "0b87be29bcd0259975a917520f4aee9c0e2217cd45a78c31d0822c698f3aa64b"
+          }
+        },
+        {
+          "file": "originals/da93798c91da429da9fd.webp",
+          "caption": "梦幻西游如梦奇谭跃凌云详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153725_425981.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213773.html",
+          "width": 635,
+          "height": 479,
+          "hash": "da93798c91da429da9fd874ab8d9cdd2e383a9c25e97ec0a65acb142ce7ecc46",
+          "thumbnail": {
+            "file": "thumbnails/0532867ba8aa54edb700.webp",
+            "width": 424,
+            "height": 320,
+            "hash": "0532867ba8aa54edb700c789750348448d317069f4d8e0895aa6587a832a3729"
+          }
+        },
+        {
+          "file": "originals/5b8f2b2d5bd5f6e9a8ed.webp",
+          "caption": "梦幻西游如梦奇谭跃凌云详细攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671153731_760505.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213773.html",
+          "width": 336,
+          "height": 324,
+          "hash": "5b8f2b2d5bd5f6e9a8edce110d8474955435cee2272c4ca42bb7224c3705bfb6",
+          "thumbnail": {
+            "file": "thumbnails/fd4dc39c6d383c9b7af9.webp",
+            "width": 332,
+            "height": 320,
+            "hash": "fd4dc39c6d383c9b7af9d6655f099b5001c23f88b8fe350e85a2d6288ac956d3"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213773.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 8,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "lei-zhi-ming": {
+      "title": "雷之鸣",
+      "images": [
+        {
+          "file": "originals/5210fa73f820342a34f0.webp",
+          "caption": "梦幻西游如梦奇谭雷之鸣攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154095_747885.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213777.html",
+          "width": 638,
+          "height": 603,
+          "hash": "5210fa73f820342a34f0609217fc6a7ca2d7b6f803c1bc151a349d72fb4e08d3",
+          "thumbnail": {
+            "file": "thumbnails/244bece33891c312d218.webp",
+            "width": 339,
+            "height": 320,
+            "hash": "244bece33891c312d218b6b30712e5c890e8fc900890bab7aeace03f13558511"
+          }
+        },
+        {
+          "file": "originals/fd650abcc844a8dafc05.webp",
+          "caption": "梦幻西游如梦奇谭雷之鸣攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154102_781738.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213777.html",
+          "width": 638,
+          "height": 274,
+          "hash": "fd650abcc844a8dafc05e61d509e743e7e114302b05cc55476703d49086f0198",
+          "thumbnail": {
+            "file": "thumbnails/7e04fd49488a27d807a1.webp",
+            "width": 480,
+            "height": 206,
+            "hash": "7e04fd49488a27d807a1a3061df0b991dd22301b6b37975c0990e491ee06d797"
+          }
+        },
+        {
+          "file": "originals/596a51391654497e5f99.webp",
+          "caption": "梦幻西游如梦奇谭雷之鸣攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154107_798856.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213777.html",
+          "width": 583,
+          "height": 934,
+          "hash": "596a51391654497e5f995823ba81e930346a449967b09a27301c18e1bd07bbfc",
+          "thumbnail": {
+            "file": "thumbnails/19cd7ed6fcae6d716ffb.webp",
+            "width": 200,
+            "height": 320,
+            "hash": "19cd7ed6fcae6d716ffbce08a3684bea94f9058aee8ade9a1e2dfe0bd8413adb"
+          }
+        },
+        {
+          "file": "originals/8d7940430e70b574b39a.webp",
+          "caption": "梦幻西游如梦奇谭雷之鸣攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154114_584126.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213777.html",
+          "width": 636,
+          "height": 748,
+          "hash": "8d7940430e70b574b39afb0ddecf4a781e64a7ebe8ad7cfbd4d8900308b0bc1d",
+          "thumbnail": {
+            "file": "thumbnails/43701f9d4d2bd7d2b2c1.webp",
+            "width": 272,
+            "height": 320,
+            "hash": "43701f9d4d2bd7d2b2c1b2022fa85e020ab0544cf96b073a3d3ed10e4e5c625b"
+          }
+        },
+        {
+          "file": "originals/de1cce6f819bcda349e2.webp",
+          "caption": "梦幻西游如梦奇谭雷之鸣攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154121_375096.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213777.html",
+          "width": 639,
+          "height": 835,
+          "hash": "de1cce6f819bcda349e2b36f88f551fd5a47c6a393877081a890cf82cebcd751",
+          "thumbnail": {
+            "file": "thumbnails/0ebab0e05ae60bb0313c.webp",
+            "width": 245,
+            "height": 320,
+            "hash": "0ebab0e05ae60bb0313cdbc017455c02b5bf26de33301f1080ea3926b4c16f90"
+          }
+        },
+        {
+          "file": "originals/9ee491e88e1c051957b2.webp",
+          "caption": "梦幻西游如梦奇谭雷之鸣攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154127_294067.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213777.html",
+          "width": 639,
+          "height": 729,
+          "hash": "9ee491e88e1c051957b21539e2f8c8525397576d9347e692c7ec16b7af844517",
+          "thumbnail": {
+            "file": "thumbnails/1673e90a08792efe1892.webp",
+            "width": 280,
+            "height": 320,
+            "hash": "1673e90a08792efe1892814e9838704b62cde1e09a8aad94e86786e7209327ba"
+          }
+        },
+        {
+          "file": "originals/998caf2d65e140728d6e.webp",
+          "caption": "梦幻西游如梦奇谭雷之鸣攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154133_756700.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213777.html",
+          "width": 340,
+          "height": 362,
+          "hash": "998caf2d65e140728d6ee3f91ed1d0730dfdb53179fc938ea138edd57b58bfab",
+          "thumbnail": {
+            "file": "thumbnails/3da1d76d0472720b3be1.webp",
+            "width": 301,
+            "height": 320,
+            "hash": "3da1d76d0472720b3be1da779bc7d90769cbea8713b2d055917990df38d6533c"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213777.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 7,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "jin-yu-ye": {
+      "title": "金羽曳",
+      "images": [
+        {
+          "file": "originals/7a0dc3428ae46f2db69d.webp",
+          "caption": "梦幻西游如梦奇谭金羽曳攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154335_124167.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213781.html",
+          "width": 636,
+          "height": 603,
+          "hash": "7a0dc3428ae46f2db69d3da9b891117451329014433620ad255445b0224baf9a",
+          "thumbnail": {
+            "file": "thumbnails/743afbcda3c6c3b0f7db.webp",
+            "width": 338,
+            "height": 320,
+            "hash": "743afbcda3c6c3b0f7dbb53fc248e2057455e4123bcac1b92f4e4130858b4b1a"
+          }
+        },
+        {
+          "file": "originals/1e4ff6d5f04ef6eb570a.webp",
+          "caption": "梦幻西游如梦奇谭金羽曳攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154341_289549.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213781.html",
+          "width": 634,
+          "height": 437,
+          "hash": "1e4ff6d5f04ef6eb570a622ec716dd1e5a7f83d621350bc0758a845cfa555fc0",
+          "thumbnail": {
+            "file": "thumbnails/a3b60c96f7cbf5853628.webp",
+            "width": 464,
+            "height": 320,
+            "hash": "a3b60c96f7cbf58536283cf6ad81d2a1aa870988576576f1dc470fb122fc16a6"
+          }
+        },
+        {
+          "file": "originals/76ec7cb86d4f0a458693.webp",
+          "caption": "梦幻西游如梦奇谭金羽曳攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154349_430096.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213781.html",
+          "width": 636,
+          "height": 437,
+          "hash": "76ec7cb86d4f0a458693419ca375f8733a9ae5cc501d4254eec738b86705ec43",
+          "thumbnail": {
+            "file": "thumbnails/b15d84356750ffc12bd5.webp",
+            "width": 466,
+            "height": 320,
+            "hash": "b15d84356750ffc12bd52bb06af1f04b9631b46b84a1e4d2200d63e674f4463d"
+          }
+        },
+        {
+          "file": "originals/3af6bc9cc2bd1aa4fcee.webp",
+          "caption": "梦幻西游如梦奇谭金羽曳攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154359_653742.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213781.html",
+          "width": 635,
+          "height": 815,
+          "hash": "3af6bc9cc2bd1aa4fcee84ec79cba83c0f9cff878af940ce3c96ae48c29040a0",
+          "thumbnail": {
+            "file": "thumbnails/ab7755731f146856a979.webp",
+            "width": 249,
+            "height": 320,
+            "hash": "ab7755731f146856a979b9c51c1ccd34cc7d606fcc9319c4a3fcc167fc7d49bd"
+          }
+        },
+        {
+          "file": "originals/286ea658107c00dc77df.webp",
+          "caption": "梦幻西游如梦奇谭金羽曳攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154371_352406.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213781.html",
+          "width": 634,
+          "height": 792,
+          "hash": "286ea658107c00dc77df309504c4a994e92941f0196d9697a0ac3668a64f9719",
+          "thumbnail": {
+            "file": "thumbnails/d4e78e56c6210bf8b4a3.webp",
+            "width": 256,
+            "height": 320,
+            "hash": "d4e78e56c6210bf8b4a340389cd792189e0c57bcd478a771accbd4d51d555e09"
+          }
+        },
+        {
+          "file": "originals/1ba16a331dafcb3fc25b.webp",
+          "caption": "梦幻西游如梦奇谭金羽曳攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154377_230517.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213781.html",
+          "width": 583,
+          "height": 931,
+          "hash": "1ba16a331dafcb3fc25bab3e5af6aa1de377b86e3d6b9cc7277706e5987a6d2a",
+          "thumbnail": {
+            "file": "thumbnails/4471fecc033e9e2147d1.webp",
+            "width": 200,
+            "height": 320,
+            "hash": "4471fecc033e9e2147d18882abba891b02b99a265bef9957fe52c72623370216"
+          }
+        },
+        {
+          "file": "originals/167ab01ef049155c1801.webp",
+          "caption": "梦幻西游如梦奇谭金羽曳攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154383_787839.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213781.html",
+          "width": 334,
+          "height": 371,
+          "hash": "167ab01ef049155c1801df0b383c96bc624d038c393853da820760a633551169",
+          "thumbnail": {
+            "file": "thumbnails/5192c62c94379ef44f8b.webp",
+            "width": 288,
+            "height": 320,
+            "hash": "5192c62c94379ef44f8b640e0057b2fdcace25a9f9c190c2406b4030be463dcc"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213781.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 7,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "ye-yan-rong-jin": {
+      "title": "业焰熔金",
+      "images": [
+        {
+          "file": "originals/3ce6e5afe6a23ff8b8df.webp",
+          "caption": "梦幻西游业焰熔金攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221214/1671007257_529400.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213564.html",
+          "width": 631,
+          "height": 435,
+          "hash": "3ce6e5afe6a23ff8b8df1a2219dcfab15f2e0a7cf6415f2bdb8e41eac30296d9",
+          "thumbnail": {
+            "file": "thumbnails/64ff1bfbacc8033dbeed.webp",
+            "width": 464,
+            "height": 320,
+            "hash": "64ff1bfbacc8033dbeeda70af4895c4dc4677cd29081257713a74d7403415e5e"
+          }
+        },
+        {
+          "file": "originals/1f17f885eb355827de51.webp",
+          "caption": "梦幻西游业焰熔金攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221214/1671007262_106467.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213564.html",
+          "width": 608,
+          "height": 932,
+          "hash": "1f17f885eb355827de5105a28ec6273cb429da12e5274e0dadd1ada0f4c52a7c",
+          "thumbnail": {
+            "file": "thumbnails/9ae7dbec2f982f748db4.webp",
+            "width": 209,
+            "height": 320,
+            "hash": "9ae7dbec2f982f748db484735a0ab6aa3fc4f9d9b0e0a29d58cb2c432c6f68ce"
+          }
+        },
+        {
+          "file": "originals/9224a50eee711478d25c.webp",
+          "caption": "梦幻西游业焰熔金攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221214/1671007271_228957.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213564.html",
+          "width": 638,
+          "height": 794,
+          "hash": "9224a50eee711478d25c3e84b1b918c4178693a101364b971c75d8af7b6098e4",
+          "thumbnail": {
+            "file": "thumbnails/d3d26d4f91003f1c0547.webp",
+            "width": 257,
+            "height": 320,
+            "hash": "d3d26d4f91003f1c0547b86d3c09d71564457326a28af23c02d2c107d495ab89"
+          }
+        },
+        {
+          "file": "originals/3ee24ad4b13915a230e0.webp",
+          "caption": "梦幻西游业焰熔金攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221214/1671007277_446195.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213564.html",
+          "width": 635,
+          "height": 791,
+          "hash": "3ee24ad4b13915a230e0b67c8ba72740874fe1fa701fed4a3c870919cac0c3cb",
+          "thumbnail": {
+            "file": "thumbnails/d39e3213c9db0e9761e0.webp",
+            "width": 257,
+            "height": 320,
+            "hash": "d39e3213c9db0e9761e0f1ebf5c01e02e6c4ea0cd3e0f923e225d224005c850f"
+          }
+        },
+        {
+          "file": "originals/d3c46e486e6eb65e8522.webp",
+          "caption": "梦幻西游业焰熔金攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221214/1671007283_953057.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213564.html",
+          "width": 638,
+          "height": 813,
+          "hash": "d3c46e486e6eb65e852221188a827c270e20d5cdefdf94619b0d4ca85726e270",
+          "thumbnail": {
+            "file": "thumbnails/e56b75bedf03b2ffe278.webp",
+            "width": 251,
+            "height": 320,
+            "hash": "e56b75bedf03b2ffe278cc74eae885ab670bb5684abd1c08017b5d15ee337b26"
+          }
+        },
+        {
+          "file": "originals/972ce21df019be0f032c.webp",
+          "caption": "梦幻西游业焰熔金攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221214/1671007288_957070.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213564.html",
+          "width": 632,
+          "height": 933,
+          "hash": "972ce21df019be0f032cf8720fc444ea7bfaf7b0c480dbaa40ebda4ae08ece8a",
+          "thumbnail": {
+            "file": "thumbnails/0258abfacad545a7bf52.webp",
+            "width": 217,
+            "height": 320,
+            "hash": "0258abfacad545a7bf520a2fcab4112bd5942f7647f8b08726b63ef18021695b"
+          }
+        },
+        {
+          "file": "originals/63b0bf1157dc3bf2803e.webp",
+          "caption": "梦幻西游业焰熔金攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221214/1671007294_288899.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213564.html",
+          "width": 401,
+          "height": 423,
+          "hash": "63b0bf1157dc3bf2803ef98bf55eb87129e7e35c19a25f4237c11087d0db6f76",
+          "thumbnail": {
+            "file": "thumbnails/1b3a0cf9ebc6054a2f7e.webp",
+            "width": 303,
+            "height": 320,
+            "hash": "1b3a0cf9ebc6054a2f7eb44ef213bda720becd1937a61691e59b08cae9a5b153"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213564.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 7,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    },
+    "wu-xiang-pu-ti": {
+      "title": "无相菩提",
+      "images": [
+        {
+          "file": "originals/bad98b7d8391ec2e4865.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154705_993164.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 636,
+          "height": 437,
+          "hash": "bad98b7d8391ec2e486584952c0e82c991aad5f4da4ed8469b010585ac15d698",
+          "thumbnail": {
+            "file": "thumbnails/96896a5f3aff59de24aa.webp",
+            "width": 466,
+            "height": 320,
+            "hash": "96896a5f3aff59de24aa5c75ed33fc2371b22b012634c1b755ef8c4a063a5204"
+          }
+        },
+        {
+          "file": "originals/6070a025c46ce11e41e4.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154712_701625.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 639,
+          "height": 857,
+          "hash": "6070a025c46ce11e41e4022b07febeb0d9c8762f3755802e2321c8a82e35f2fa",
+          "thumbnail": {
+            "file": "thumbnails/e61832531a9483e696df.webp",
+            "width": 239,
+            "height": 320,
+            "hash": "e61832531a9483e696dfb5360e93f9d7d073abe25560b17af7148ebae62ecd69"
+          }
+        },
+        {
+          "file": "originals/e41eccb05160fc574af1.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154720_762453.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 638,
+          "height": 774,
+          "hash": "e41eccb05160fc574af146988597f8f844e530137e48c9c5cc31b2d30defbf83",
+          "thumbnail": {
+            "file": "thumbnails/88363949399f25be4805.webp",
+            "width": 264,
+            "height": 320,
+            "hash": "88363949399f25be4805cf33528ba10ae1089dba9067bd33648281ea9a220710"
+          }
+        },
+        {
+          "file": "originals/f3080b4e9ba6c27a99f1.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154729_931490.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 642,
+          "height": 546,
+          "hash": "f3080b4e9ba6c27a99f1e20a35a36c39bb3c1650300b0fba7e53955124292b41",
+          "thumbnail": {
+            "file": "thumbnails/295e471ce343ca3575d0.webp",
+            "width": 376,
+            "height": 320,
+            "hash": "295e471ce343ca3575d0b8261d27d33fd83812851a7ada9f213ed5b23025a3b7"
+          }
+        },
+        {
+          "file": "originals/61ad53486bdf409a33c8.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154736_165150.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 639,
+          "height": 896,
+          "hash": "61ad53486bdf409a33c8ec69a5af9270995b0134200bdac674b507a62c64a1ae",
+          "thumbnail": {
+            "file": "thumbnails/679ddf4fcf2766ed04a7.webp",
+            "width": 228,
+            "height": 320,
+            "hash": "679ddf4fcf2766ed04a7436eac7035b5760452e96faab73d8f9f8e2328b83a20"
+          }
+        },
+        {
+          "file": "originals/a627dce1af97cae28b9f.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154745_637224.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 637,
+          "height": 855,
+          "hash": "a627dce1af97cae28b9f83f3b5462c7ee24161d36b61b51caec7c3555e28a2a8",
+          "thumbnail": {
+            "file": "thumbnails/a4c22f883bb09f863991.webp",
+            "width": 238,
+            "height": 320,
+            "hash": "a4c22f883bb09f863991c1414bae9986e6e29a35a2984b15bfafc2affccf200f"
+          }
+        },
+        {
+          "file": "originals/d38f51d2f096883147b1.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154751_888718.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 638,
+          "height": 793,
+          "hash": "d38f51d2f096883147b1e9db4f2b53a85883dfe57d097b2b7c20612e34bbc0a1",
+          "thumbnail": {
+            "file": "thumbnails/d30d34f56f88205de704.webp",
+            "width": 257,
+            "height": 320,
+            "hash": "d30d34f56f88205de70495b02c28c1186187d4f11afc6bdf4f9514b3a00f8289"
+          }
+        },
+        {
+          "file": "originals/61a418e2bfd5e0b4ec3b.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154786_226849.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 632,
+          "height": 826,
+          "hash": "61a418e2bfd5e0b4ec3bd99dbba3cb1b60a71cf7ef8c3a96acad199e9faea727",
+          "thumbnail": {
+            "file": "thumbnails/4574318b4baf65339c0f.webp",
+            "width": 245,
+            "height": 320,
+            "hash": "4574318b4baf65339c0ff1aa09e214f762e1a268eade1b75a8477bd580d05842"
+          }
+        },
+        {
+          "file": "originals/46e2400a7aa6cd9cca4c.webp",
+          "caption": "梦幻西游如梦奇谭无相菩提攻略2023",
+          "sourceUrl": "https://olimg.3dmgame.com/uploads/images/raiders/20221216/1671154792_215507.png",
+          "sourcePage": "https://ol.3dmgame.com/gl/213784.html",
+          "width": 386,
+          "height": 358,
+          "hash": "46e2400a7aa6cd9cca4c533d5bca3a848de86dd1faea6b07557bcbca1933f09a",
+          "thumbnail": {
+            "file": "thumbnails/2a9cb3d7daacbbc3d2aa.webp",
+            "width": 345,
+            "height": 320,
+            "hash": "2a9cb3d7daacbbc3d2aaefe864c407cd4afbd7587b145b02d38ec8e72dc58889"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ol.3dmgame.com/gl/213784.html",
+          "label": "通关图文（3DM 转载）",
+          "status": "saved",
+          "pages": 1,
+          "imageCount": 9,
+          "failedImages": 0,
+          "extraction": {
+            "selector": {
+              "className": "warp_center"
+            },
+            "bodyEnd": "<a href=\"https://ol.3dmgame.com/gl/213790.html\"",
+            "followPages": true,
+            "minimumImageWidth": 300
+          }
+        }
+      ]
+    }
+  }
+}

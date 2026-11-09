@@ -1,7 +1,7 @@
-import { ArrowLeftRight, ClipboardClock, Flag, Gem, Leaf, Lightbulb, Map, PawPrint, ScrollText, Swords, Trophy } from 'lucide-vue-next'
+import { ArrowLeftRight, ClipboardClock, Drama, Flag, Gem, Leaf, Lightbulb, Map, PawPrint, ScrollText, Swords, Trophy } from 'lucide-vue-next'
 import type { Component } from 'vue'
 
-export type ToolRouteName = 'sect-mission' | 'adventure-guides' | 'artifact-helper' | 'currency-converter' | 'synthesis-calculator' | 'growth-calculator' | 'flag-guides' | 'dungeon-guides' | 'tips' | 'achievements' | 'summon-insights'
+export type ToolRouteName = 'sect-mission' | 'adventure-guides' | 'artifact-helper' | 'currency-converter' | 'synthesis-calculator' | 'growth-calculator' | 'flag-guides' | 'dungeon-guides' | 'tips' | 'achievements' | 'summon-insights' | 'rumeng-guides'
 
 export interface ToolCatalogItem {
   index: string
@@ -88,5 +88,12 @@ export const TOOL_CATALOG: readonly ToolCatalogItem[] = [
     label: '召唤兽心得',
     description: '山河社稷图双卷速查，查见闻条件、心得效果和解锁要求。',
     icon: PawPrint,
+  },
+  {
+    index: '12',
+    routeName: 'rumeng-guides',
+    label: '如梦奇谭',
+    description: '看戏流程、谜题与战斗速查，净化和终章前置一起查清。',
+    icon: Drama,
   },
 ]

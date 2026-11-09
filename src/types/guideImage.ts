@@ -1,4 +1,4 @@
-export type GuideImageScope = 'dungeons' | 'artifacts' | 'adventures'
+export type GuideImageScope = 'dungeons' | 'artifacts' | 'adventures' | 'rumeng'
 
 export interface GuideImageFile {
   file: string

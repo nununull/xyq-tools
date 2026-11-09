@@ -368,7 +368,7 @@ async function archiveGuide(scope, guide, previous, concurrency) {
 async function main() {
   const options = optionsFromArguments()
   const input = JSON.parse(await readFile(path.resolve(options.input), 'utf8'))
-  if (!['dungeons', 'artifacts', 'adventures'].includes(input.scope)) throw new Error('未知攻略分类')
+  if (!['dungeons', 'artifacts', 'adventures', 'rumeng'].includes(input.scope)) throw new Error('未知攻略分类')
   const output = path.resolve(ROOT, options.output)
   if (!output.startsWith(path.join(ROOT, 'src/data/guide-images') + path.sep)) throw new Error('输出必须位于 src/data/guide-images/')
   await mkdir(path.dirname(output), { recursive: true })

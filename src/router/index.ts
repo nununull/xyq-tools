@@ -49,6 +49,11 @@ export const router = createRouter({
       component: () => import('@/views/DungeonGuidesView.vue'),
     },
     {
+      path: '/rumeng-guides',
+      name: 'rumeng-guides',
+      component: () => import('@/views/RumengGuidesView.vue'),
+    },
+    {
       path: '/tips',
       name: 'tips',
       component: () => import('@/views/KnowledgeGuidesView.vue'),
