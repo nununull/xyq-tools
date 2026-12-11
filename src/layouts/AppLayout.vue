@@ -351,6 +351,7 @@ const navigationItems: readonly NavigationItem[] = [
 .app-layout__content {
   min-width: 0;
   margin-left: 15rem;
+  padding-inline: clamp(1.75rem, 3.5vw, 2.5rem);
   transition: margin-left 180ms ease;
 }
 
@@ -405,12 +406,10 @@ const navigationItems: readonly NavigationItem[] = [
     white-space: nowrap;
   }
 
-  .app-layout__content {
-    margin-left: 0;
-  }
-
+  .app-layout__content,
   .app-layout__content--sidebar-collapsed {
     margin-left: 0;
+    padding-inline: 1rem;
   }
 }
 

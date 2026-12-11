@@ -40,8 +40,8 @@ import { TOOL_CATALOG } from '@/config/toolCatalog'
 
 <style scoped>
 .home-view {
-  max-width: 68rem;
-  padding: 3.5rem clamp(1.25rem, 3.5vw, 2.5rem) 4rem;
+  max-width: 63rem;
+  padding-block: 3.5rem 4rem;
 }
 
 .home-view__header {

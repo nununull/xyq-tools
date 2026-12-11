@@ -2,10 +2,9 @@
   --calc-brass: #876536;
   --calc-brass-soft: #f3edde;
   --calc-number-font: "Bahnschrift", "DIN Alternate", "Consolas", monospace;
-  width: min(100%, 76rem);
+  max-width: 70.5rem;
   min-width: 0;
-  margin: 0 auto;
-  padding: clamp(1.5rem, 4vw, 3.5rem) clamp(1rem, 3.5vw, 2.75rem);
+  padding-block: clamp(1.5rem, 4vw, 3.5rem);
 }
 
 .calculator-header { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem; margin-bottom: 2rem; }

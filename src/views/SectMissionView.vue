@@ -480,9 +480,8 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
   grid-template-columns: minmax(0, 1fr);
   row-gap: 1rem;
   align-items: start;
-  width: min(100%, 96rem);
-  margin: 0 auto;
-  padding: clamp(1rem, 2vw, 1.75rem) clamp(1rem, 2.5vw, 2rem) 2rem;
+  max-width: 92rem;
+  padding-block: clamp(1rem, 2vw, 1.75rem) 2rem;
 }
 .sect-mission-view__workspace { display: contents; min-width: 0; margin: 0; padding: 0; border: 0; }
 .sect-mission-view__gate { padding: .75rem 1rem; color: var(--danger); background: var(--surface-soft); border: 1px solid var(--danger); border-radius: .6rem; }
@@ -718,7 +717,7 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 @media (max-width: 44.999rem) {
   .sect-mission-view {
     row-gap: 1rem;
-    padding: 1rem 0.75rem 2rem;
+    padding-block-start: 1rem;
   }
 
   .sect-mission-view__attention-groups {
