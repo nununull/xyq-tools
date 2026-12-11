@@ -1,16 +1,12 @@
 import type { DungeonStage } from '@/types/dungeonGuide'
 
-interface RumengStage extends DungeonStage {
-  figures?: Readonly<Record<string, string>>
-}
-
 export interface RumengGuide {
   id: string
   title: string
   series: '如梦前尘' | '凤啸龙吟' | '无相菩提'
   summary: string
   preparation: readonly string[]
-  stages: readonly RumengStage[]
+  stages: readonly DungeonStage[]
   sourceUrl: string
 }
 

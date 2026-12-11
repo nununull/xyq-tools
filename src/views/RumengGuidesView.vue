@@ -1,12 +1,12 @@
 <script setup lang="ts">
-/* global document */
 import { computed, ref } from 'vue'
-import { ArrowDown, ChevronDown, CircleAlert, Expand, ExternalLink, Search, Ticket } from 'lucide-vue-next'
+import { ChevronDown, ExternalLink, Search, Ticket } from 'lucide-vue-next'
 import GuideSelector from '@/components/guides/GuideSelector.vue'
 import GuideImageGallery from '@/components/guides/GuideImageGallery.vue'
-import { getLocalGuideImages } from '@/data/guideImages'
+import GuideContents from '@/components/guides/GuideContents.vue'
+import GuideStageList from '@/components/guides/GuideStageList.vue'
 import { RUMENG_GUIDES, RUMENG_RULES, RUMENG_SOURCE_URL } from '@/data/rumengGuides'
-import '@/styles/rumeng-guides.css'
+import '@/styles/guide-article.css'
 
 const query = ref('')
 const series = ref('全部')
@@ -29,29 +29,11 @@ const activeGuide = computed(() =>
   filteredGuides.value.find(({ id }) => id === selectedId.value) ?? filteredGuides.value[0] ?? null,
 )
 
-/** 由本地归档生成正文配图，阶段只维护配图对应的文件与图注。 */
+/** 为每段流程生成稳定的小节锚点。 */
 const articleStages = computed(() => {
   const guide = activeGuide.value
-  if (!guide) return []
-  const images = new Map(getLocalGuideImages('rumeng', guide.id).map((image) => [image.file, image]))
-  return guide.stages.map((stage, index) => ({
-    ...stage,
-    id: guide.id + '-stage-' + (index + 1),
-    paragraphs: stage.detail.split('\n').filter(Boolean),
-    figures: Object.entries(stage.figures ?? {}).flatMap(([file, caption]) => {
-      const image = images.get(file)
-      return image ? [{ image, caption }] : []
-    }),
-  }))
+  return guide?.stages.map((stage, index) => ({ ...stage, id: guide.id + '-stage-' + (index + 1) })) ?? []
 })
-
-/** 跳到对应小节并移动键盘焦点，保留站点当前路由。 */
-function jumpToHeading(id: string): void {
-  const heading = document.getElementById(id)
-  heading?.focus({ preventScroll: true })
-  heading?.scrollIntoView({ block: 'start' })
-}
-
 /** 清空条件并恢复默认剧目。 */
 function resetFilters(): void {
   query.value = ''
@@ -61,13 +43,13 @@ function resetFilters(): void {
 </script>
 
 <template>
-  <div class="rumeng">
-    <header class="rumeng-header">
+  <div class="guide-page">
+    <header class="guide-header">
       <h1>如梦奇谭</h1>
       <p>查剧目流程、谜题解法和战斗打法。</p>
     </header>
 
-    <details class="rumeng-rules">
+    <details class="guide-rules">
       <summary>
         <Ticket
           :size="18"
@@ -99,15 +81,15 @@ function resetFilters(): void {
       </a>
     </details>
 
-    <div class="rumeng-layout">
+    <div class="guide-layout">
       <section
-        class="rumeng-finder"
+        class="guide-finder"
         aria-labelledby="rumeng-finder-heading"
       >
         <h2 id="rumeng-finder-heading">
           剧目目录
         </h2>
-        <label class="rumeng-search">
+        <label class="guide-search">
           <Search
             :size="16"
             aria-hidden="true"
@@ -119,7 +101,7 @@ function resetFilters(): void {
             placeholder="搜剧目、材料或机制"
           >
         </label>
-        <label class="rumeng-select">
+        <label class="guide-select">
           <span>系列</span>
           <select v-model="series">
             <option
@@ -131,7 +113,7 @@ function resetFilters(): void {
         </label>
         <GuideSelector
           v-if="activeGuide"
-          class="rumeng-tabs"
+          class="guide-tabs"
           :model-value="activeGuide.id"
           :guides="filteredGuides"
           :use-buttons="true"
@@ -140,7 +122,7 @@ function resetFilters(): void {
         />
         <label
           v-if="activeGuide"
-          class="rumeng-select rumeng-mobile-picker"
+          class="guide-select guide-mobile-picker"
         >
           <span>剧目</span>
           <select
@@ -156,7 +138,7 @@ function resetFilters(): void {
         </label>
         <p
           v-if="query || series !== '全部'"
-          class="rumeng-result"
+          class="guide-result"
           role="status"
         >
           找到 {{ filteredGuides.length }} 个剧目
@@ -167,10 +149,10 @@ function resetFilters(): void {
         v-if="activeGuide"
         :id="'guide-panel-' + activeGuide.id"
         :key="activeGuide.id"
-        class="rumeng-article"
+        class="guide-article"
         aria-labelledby="rumeng-article-title"
       >
-        <header class="rumeng-article-header">
+        <header class="guide-article-header">
           <h2 id="rumeng-article-title">
             {{ activeGuide.title }}
           </h2>
@@ -179,7 +161,7 @@ function resetFilters(): void {
         </header>
 
         <section
-          class="rumeng-preparation"
+          class="guide-preparation"
           aria-labelledby="rumeng-preparation-heading"
         >
           <h3 id="rumeng-preparation-heading">
@@ -195,31 +177,7 @@ function resetFilters(): void {
           </ul>
         </section>
 
-        <nav
-          class="rumeng-toc"
-          aria-labelledby="rumeng-toc-heading"
-        >
-          <h3 id="rumeng-toc-heading">
-            本篇目录
-          </h3>
-          <ol>
-            <li
-              v-for="stage in articleStages"
-              :key="stage.id"
-            >
-              <button
-                type="button"
-                @click="jumpToHeading(stage.id)"
-              >
-                <span>{{ stage.title }}</span>
-                <ArrowDown
-                  :size="14"
-                  aria-hidden="true"
-                />
-              </button>
-            </li>
-          </ol>
-        </nav>
+        <GuideContents :entries="articleStages" />
 
         <GuideImageGallery
           scope="rumeng"
@@ -227,70 +185,16 @@ function resetFilters(): void {
           :title="activeGuide.title"
           gallery-label="完整配图"
         >
-          <template #article="{ openPreview }">
-            <ol
-              class="rumeng-stages"
-              aria-label="剧目流程"
-            >
-              <li
-                v-for="(stage, index) in articleStages"
-                :key="stage.id"
-              >
-                <h3
-                  :id="stage.id"
-                  tabindex="-1"
-                >
-                  <span
-                    class="rumeng-stage-number"
-                    aria-hidden="true"
-                  >{{ String(index + 1).padStart(2, '0') }}</span>
-                  {{ stage.title }}
-                </h3>
-                <p
-                  v-for="paragraph in stage.paragraphs"
-                  :key="paragraph"
-                >
-                  {{ paragraph }}
-                </p>
-                <p
-                  v-if="stage.warning"
-                  class="rumeng-warning"
-                >
-                  <CircleAlert
-                    :size="17"
-                    aria-hidden="true"
-                  />{{ stage.warning }}
-                </p>
-                <figure
-                  v-for="{ image, caption } in stage.figures"
-                  :key="image.file"
-                >
-                  <button
-                    type="button"
-                    :aria-label="'放大查看：' + caption"
-                    @click="openPreview(image.file)"
-                  >
-                    <img
-                      :src="image.src"
-                      :alt="caption"
-                      :width="image.width"
-                      :height="image.height"
-                      loading="lazy"
-                      decoding="async"
-                    >
-                    <span class="rumeng-expand"><Expand
-                      :size="15"
-                      aria-hidden="true"
-                    /></span>
-                  </button>
-                  <figcaption>{{ caption }}</figcaption>
-                </figure>
-              </li>
-            </ol>
+          <template #article="{ images, openPreview }">
+            <GuideStageList
+              :stages="articleStages"
+              :images="images"
+              @preview="openPreview"
+            />
           </template>
         </GuideImageGallery>
 
-        <footer class="rumeng-source">
+        <footer class="guide-source">
           <a
             :href="activeGuide.sourceUrl"
             target="_blank"
@@ -307,7 +211,7 @@ function resetFilters(): void {
 
       <section
         v-else
-        class="rumeng-empty"
+        class="guide-empty"
         aria-labelledby="rumeng-empty-title"
       >
         <h2 id="rumeng-empty-title">

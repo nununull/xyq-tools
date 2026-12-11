@@ -1,3 +1,5 @@
+import type { GuideFigures } from '@/types/guideImage'
+
 export type DungeonCategory = 'normal' | 'heroic' | 'legendary' | 'special' | 'beginner'
 
 export interface DungeonSource {
@@ -9,6 +11,7 @@ export interface DungeonStage {
   title: string
   detail: string
   warning?: string
+  figures?: GuideFigures
 }
 
 export interface DungeonGuide {

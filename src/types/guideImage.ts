@@ -1,5 +1,7 @@
 export type GuideImageScope = 'dungeons' | 'artifacts' | 'adventures' | 'rumeng'
 
+export type GuideFigures = Readonly<Record<string, string>>
+
 export interface GuideImageFile {
   file: string
   width: number

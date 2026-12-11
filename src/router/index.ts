@@ -2,6 +2,10 @@ import { createRouter, createWebHashHistory } from 'vue-router'
 
 export const router = createRouter({
   history: createWebHashHistory(),
+  /** 页面切换回到顶部，浏览器前进或后退时恢复原阅读位置。 */
+  scrollBehavior(to, from, savedPosition) {
+    return savedPosition ?? (to.path !== from.path ? { top: 0 } : undefined)
+  },
   routes: [
     {
       path: '/',

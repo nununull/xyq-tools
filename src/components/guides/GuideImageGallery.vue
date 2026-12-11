@@ -48,6 +48,7 @@ watch(() => [props.scope, props.guideId], () => {
 <template>
   <slot
     name="article"
+    :images="images"
     :open-preview="openPreview"
   />
   <details
