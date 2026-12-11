@@ -3,6 +3,7 @@ withDefaults(defineProps<{
   guides: readonly { id: string; title: string }[]
   modelValue: string
   label?: string
+  useButtons?: boolean
 }>(), { label: '选择奇遇攻略' })
 
 defineEmits<{
@@ -13,7 +14,7 @@ defineEmits<{
 <template>
   <div
     class="guide-selector"
-    role="tablist"
+    :role="useButtons ? 'group' : 'tablist'"
     :aria-label="label"
   >
     <button
@@ -23,9 +24,10 @@ defineEmits<{
       class="guide-selector__item"
       :class="{ 'guide-selector__item--active': guide.id === modelValue }"
       type="button"
-      role="tab"
-      :aria-selected="guide.id === modelValue"
-      :aria-controls="`guide-panel-${guide.id}`"
+      :role="useButtons ? undefined : 'tab'"
+      :aria-selected="useButtons ? undefined : guide.id === modelValue"
+      :aria-pressed="useButtons ? guide.id === modelValue : undefined"
+      :aria-controls="useButtons ? undefined : `guide-panel-${guide.id}`"
       @click="$emit('update:modelValue', guide.id)"
     >
       {{ guide.title }}

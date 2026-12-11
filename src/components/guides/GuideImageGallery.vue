@@ -6,7 +6,7 @@ import BaseModal from '@/components/common/BaseModal.vue'
 import { getGuideImageCollection, getLocalGuideImages } from '@/data/guideImages'
 import type { GuideImageScope } from '@/types/guideImage'
 
-const props = defineProps<{ scope: GuideImageScope; guideId: string; title: string }>()
+const props = defineProps<{ scope: GuideImageScope; guideId: string; title: string; galleryLabel?: string }>()
 const previewIndex = ref<number | null>(null)
 const galleryExpanded = ref(false)
 
@@ -16,6 +16,12 @@ const images = computed(() => getLocalGuideImages(props.scope, props.guideId))
 const collection = computed(() => getGuideImageCollection(props.scope, props.guideId))
 /** 预览内容始终根据当前攻略和索引派生，切换攻略后不会残留旧图。 */
 const preview = computed(() => previewIndex.value === null ? null : images.value[previewIndex.value] ?? null)
+
+/** 正文配图按归档文件打开，与图集使用同一套原图预览。 */
+function openPreview(file: string): void {
+  const index = images.value.findIndex((image) => image.file === file)
+  if (index >= 0) previewIndex.value = index
+}
 
 /** 切换预览图片，到达两端后停止，避免越界和不明确的循环跳转。 */
 function movePreview(direction: -1 | 1): void {
@@ -40,6 +46,10 @@ watch(() => [props.scope, props.guideId], () => {
 </script>
 
 <template>
+  <slot
+    name="article"
+    :open-preview="openPreview"
+  />
   <details
     v-if="images.length"
     :key="`${scope}/${guideId}`"
@@ -51,7 +61,7 @@ watch(() => [props.scope, props.guideId], () => {
         :size="18"
         aria-hidden="true"
       />
-      <strong>查看本地配图</strong>
+      <strong>{{ galleryLabel ?? '查看本地配图' }}</strong>
       <span>{{ images.length }} 张</span>
     </summary>
     <div

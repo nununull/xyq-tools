@@ -210,9 +210,7 @@ const navigationItems: readonly NavigationItem[] = [
   flex-direction: column;
   width: 15rem;
   padding: 1.5rem;
-  background:
-    linear-gradient(180deg, rgb(255 255 255 / 46%), transparent 16rem),
-    var(--surface-soft);
+  background: var(--surface-soft);
   border-right: 1px solid var(--border);
   transition: width 180ms ease, padding 180ms ease;
 }
@@ -241,7 +239,6 @@ const navigationItems: readonly NavigationItem[] = [
   background: var(--surface-raised);
   border-color: var(--border);
   border-radius: 50%;
-  box-shadow: 0 0.25rem 0.75rem rgb(37 54 48 / 10%);
 }
 
 .app-layout__sidebar-toggle:hover {
@@ -284,6 +281,13 @@ const navigationItems: readonly NavigationItem[] = [
   margin-top: 3rem;
 }
 
+.app-layout__sidebar .app-layout__navigation {
+  min-height: 0;
+  margin-inline: -0.25rem;
+  padding: 0.25rem;
+  overflow-y: auto;
+}
+
 .app-layout__navigation-link {
   display: flex;
   align-items: center;
@@ -311,14 +315,14 @@ const navigationItems: readonly NavigationItem[] = [
 }
 
 .app-layout__navigation-link--active {
-  color: var(--mint-700);
-  background: var(--surface-raised);
-  border-color: var(--border-strong);
-  box-shadow: inset 0.1875rem 0 var(--mint-700);
+  color: var(--mint-800);
+  background: var(--mint-100);
+  border-color: var(--mint-300);
 }
 
 .app-layout__storage-note {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   gap: 0.5rem;
   margin: auto 0 0;
@@ -370,9 +374,8 @@ const navigationItems: readonly NavigationItem[] = [
     gap: 1rem;
     min-height: 4.25rem;
     padding: 0.75rem 1rem;
-    background: color-mix(in srgb, var(--surface-soft) 96%, transparent);
+    background: var(--surface-soft);
     border-bottom: 1px solid var(--border);
-    backdrop-filter: blur(0.75rem);
   }
 
   .app-layout__navigation {
@@ -402,10 +405,6 @@ const navigationItems: readonly NavigationItem[] = [
     white-space: nowrap;
   }
 
-  .app-layout__navigation-link--active {
-    box-shadow: inset 0 -0.1875rem var(--mint-700);
-  }
-
   .app-layout__content {
     margin-left: 0;
   }
@@ -420,17 +419,8 @@ const navigationItems: readonly NavigationItem[] = [
     padding-inline: 0.75rem;
   }
 
-  .app-layout__brand span,
-  .app-layout__navigation-link span,
   .app-layout__mobile-account :deep(div) {
     display: none;
-  }
-
-  .app-layout__brand {
-    justify-content: center;
-    width: 2.5rem;
-    min-width: 2.5rem;
-    min-height: 2.5rem;
   }
 
   .app-layout__navigation-link {

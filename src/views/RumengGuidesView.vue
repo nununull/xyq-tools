@@ -1,43 +1,58 @@
 <script setup lang="ts">
+/* global document */
 import { computed, ref } from 'vue'
-import { CircleAlert, ExternalLink, Search, Ticket } from 'lucide-vue-next'
+import { ArrowDown, ChevronDown, CircleAlert, Expand, ExternalLink, Search, Ticket } from 'lucide-vue-next'
 import GuideSelector from '@/components/guides/GuideSelector.vue'
 import GuideImageGallery from '@/components/guides/GuideImageGallery.vue'
+import { getLocalGuideImages } from '@/data/guideImages'
 import { RUMENG_GUIDES, RUMENG_RULES, RUMENG_SOURCE_URL } from '@/data/rumengGuides'
-import '@/styles/dungeon-guides.css'
+import '@/styles/rumeng-guides.css'
 
 const query = ref('')
 const series = ref('全部')
 const selectedId = ref(RUMENG_GUIDES[0]?.id ?? '')
+const seriesOptions = ['全部', ...new Set(RUMENG_GUIDES.map((guide) => guide.series))]
 
-// 系列名称与数量由攻略库生成，新增剧目只维护数据。
-const seriesOptions = [
-  { label: '全部', count: RUMENG_GUIDES.length },
-  ...Array.from(new Set(RUMENG_GUIDES.map((guide) => guide.series))).map((label) => ({
-    label,
-    count: RUMENG_GUIDES.filter((guide) => guide.series === label).length,
-  })),
-]
-
-/** 本地搜索覆盖剧目、材料、谜题和战斗机制，不发送网络请求。 */
+/** 搜索正文、提醒和图注，方便按材料或战斗机制反查剧目。 */
 const filteredGuides = computed(() => {
   const keyword = query.value.trim().toLocaleLowerCase('zh-CN')
   return RUMENG_GUIDES.filter((guide) =>
     (series.value === '全部' || guide.series === series.value)
-    && [guide.title, guide.series, guide.summary, ...guide.preparation, ...guide.cautions,
-      ...guide.stages.flatMap((stage) => [stage.title, stage.detail, stage.warning ?? '']),
+    && [guide.title, guide.series, guide.summary, ...guide.preparation,
+      ...guide.stages.flatMap((stage) => [stage.title, stage.detail, stage.warning, ...Object.values(stage.figures ?? {})]),
     ].join(' ').toLocaleLowerCase('zh-CN').includes(keyword),
   )
 })
 
-/** 选中项从当前结果派生，空结果时不残留之前的攻略。 */
+/** 当前选择被筛掉时，显示首个匹配剧目。 */
 const activeGuide = computed(() =>
-  filteredGuides.value.find(({ id }) => id === selectedId.value)
-  ?? filteredGuides.value[0]
-  ?? null,
+  filteredGuides.value.find(({ id }) => id === selectedId.value) ?? filteredGuides.value[0] ?? null,
 )
 
-/** 清空搜索和系列条件，恢复默认剧目。 */
+/** 由本地归档生成正文配图，阶段只维护配图对应的文件与图注。 */
+const articleStages = computed(() => {
+  const guide = activeGuide.value
+  if (!guide) return []
+  const images = new Map(getLocalGuideImages('rumeng', guide.id).map((image) => [image.file, image]))
+  return guide.stages.map((stage, index) => ({
+    ...stage,
+    id: guide.id + '-stage-' + (index + 1),
+    paragraphs: stage.detail.split('\n').filter(Boolean),
+    figures: Object.entries(stage.figures ?? {}).flatMap(([file, caption]) => {
+      const image = images.get(file)
+      return image ? [{ image, caption }] : []
+    }),
+  }))
+})
+
+/** 跳到对应小节并移动键盘焦点，保留站点当前路由。 */
+function jumpToHeading(id: string): void {
+  const heading = document.getElementById(id)
+  heading?.focus({ preventScroll: true })
+  heading?.scrollIntoView({ block: 'start' })
+}
+
+/** 清空条件并恢复默认剧目。 */
 function resetFilters(): void {
   query.value = ''
   series.value = '全部'
@@ -46,207 +61,266 @@ function resetFilters(): void {
 </script>
 
 <template>
-  <div class="dungeon-guides-view rumeng-guides-view">
-    <header class="dungeon-hero">
+  <div class="rumeng">
+    <header class="rumeng-header">
       <h1>如梦奇谭</h1>
-      <p>看戏先选剧目。流程、谜题和关键战斗，都在这里查。</p>
+      <p>查剧目流程、谜题解法和战斗打法。</p>
     </header>
 
-    <details class="dungeon-edition">
+    <details class="rumeng-rules">
       <summary>
         <Ticket
           :size="18"
           aria-hidden="true"
         />
-        <span>看戏条件与刷新规则 <small>常规剧目适用；净化与终章请看各自前置</small></span>
+        <span>看戏条件与刷新规则</span>
+        <ChevronDown
+          :size="16"
+          aria-hidden="true"
+        />
       </summary>
-      <div class="dungeon-edition__content">
-        <p
+      <ul>
+        <li
           v-for="rule in RUMENG_RULES"
           :key="rule"
         >
           {{ rule }}
-        </p>
-        <a
-          :href="RUMENG_SOURCE_URL"
-          target="_blank"
-          rel="noopener noreferrer"
-        >叫我小金金吧 · 如梦奇谭汇总<ExternalLink
+        </li>
+      </ul>
+      <a
+        :href="RUMENG_SOURCE_URL"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        小金金 · 如梦奇谭汇总 <ExternalLink
           :size="13"
           aria-hidden="true"
-        /></a>
-      </div>
+        />
+      </a>
     </details>
 
-    <section
-      class="dungeon-browser"
-      aria-label="查找如梦奇谭攻略"
-    >
-      <label class="dungeon-search">
-        <Search
-          :size="18"
-          aria-hidden="true"
-        />
-        <span class="dungeon-sr-only">搜索剧目、材料或机制</span>
-        <input
-          v-model="query"
-          type="search"
-          placeholder="搜剧目、材料或机制，如：八行书、九转回魂丹"
-        >
-      </label>
-      <div
-        class="dungeon-categories"
-        role="group"
-        aria-label="奇谭系列"
+    <div class="rumeng-layout">
+      <section
+        class="rumeng-finder"
+        aria-labelledby="rumeng-finder-heading"
       >
-        <button
-          v-for="option in seriesOptions"
-          :key="option.label"
-          type="button"
-          :aria-pressed="series === option.label"
-          @click="series = option.label"
+        <h2 id="rumeng-finder-heading">
+          剧目目录
+        </h2>
+        <label class="rumeng-search">
+          <Search
+            :size="16"
+            aria-hidden="true"
+          />
+          <input
+            v-model="query"
+            type="search"
+            aria-label="搜索剧目、材料或机制"
+            placeholder="搜剧目、材料或机制"
+          >
+        </label>
+        <label class="rumeng-select">
+          <span>系列</span>
+          <select v-model="series">
+            <option
+              v-for="option in seriesOptions"
+              :key="option"
+              :value="option"
+            >{{ option }}</option>
+          </select>
+        </label>
+        <GuideSelector
+          v-if="activeGuide"
+          class="rumeng-tabs"
+          :model-value="activeGuide.id"
+          :guides="filteredGuides"
+          :use-buttons="true"
+          label="选择如梦奇谭剧目"
+          @update:model-value="selectedId = $event"
+        />
+        <label
+          v-if="activeGuide"
+          class="rumeng-select rumeng-mobile-picker"
         >
-          {{ option.label }}<span>{{ option.count }}</span>
-        </button>
-      </div>
-      <div class="dungeon-browser__result">
+          <span>剧目</span>
+          <select
+            :value="activeGuide.id"
+            @change="selectedId = ($event.target as HTMLSelectElement).value"
+          >
+            <option
+              v-for="guide in filteredGuides"
+              :key="guide.id"
+              :value="guide.id"
+            >{{ guide.title }}</option>
+          </select>
+        </label>
         <p
+          v-if="query || series !== '全部'"
+          class="rumeng-result"
           role="status"
-          aria-live="polite"
         >
-          找到 <strong>{{ filteredGuides.length }}</strong> 项攻略
+          找到 {{ filteredGuides.length }} 个剧目
         </p>
-        <small>图文在本站查看，开放与奖励以游戏内为准</small>
-      </div>
-      <GuideSelector
-        v-if="filteredGuides.length"
-        :model-value="activeGuide?.id ?? ''"
-        :guides="filteredGuides"
-        label="选择如梦奇谭攻略"
-        @update:model-value="selectedId = $event"
-      />
-    </section>
+      </section>
 
-    <section
-      v-if="activeGuide"
-      :id="`guide-panel-${activeGuide.id}`"
-      class="dungeon-detail"
-      role="tabpanel"
-      :aria-labelledby="`guide-tab-${activeGuide.id}`"
-    >
-      <header class="dungeon-detail__header">
-        <h2>{{ activeGuide.title }}</h2>
-        <span>{{ activeGuide.series }}</span>
-      </header>
-      <p class="dungeon-detail__summary">
-        {{ activeGuide.summary }}
-      </p>
-      <div class="dungeon-detail__body">
-        <aside
-          class="dungeon-notes"
-          aria-label="准备与提醒"
-        >
-          <section>
-            <h3>开始之前</h3>
-            <ul>
-              <li
-                v-for="item in activeGuide.preparation"
-                :key="item"
-              >
-                {{ item }}
-              </li>
-            </ul>
-          </section>
-          <section class="dungeon-notes__cautions">
-            <h3>
-              <CircleAlert
-                :size="17"
-                aria-hidden="true"
-              />别踩这些坑
-            </h3>
-            <ul>
-              <li
-                v-for="item in activeGuide.cautions"
-                :key="item"
-              >
-                {{ item }}
-              </li>
-            </ul>
-          </section>
-        </aside>
+      <article
+        v-if="activeGuide"
+        :id="'guide-panel-' + activeGuide.id"
+        :key="activeGuide.id"
+        class="rumeng-article"
+        aria-labelledby="rumeng-article-title"
+      >
+        <header class="rumeng-article-header">
+          <h2 id="rumeng-article-title">
+            {{ activeGuide.title }}
+          </h2>
+          <span>{{ activeGuide.series }}</span>
+          <p>{{ activeGuide.summary }}</p>
+        </header>
+
         <section
-          class="dungeon-stages"
-          aria-labelledby="rumeng-stages-heading"
+          class="rumeng-preparation"
+          aria-labelledby="rumeng-preparation-heading"
         >
-          <h3 id="rumeng-stages-heading">
-            流程与关键机制
+          <h3 id="rumeng-preparation-heading">
+            开场前准备
+          </h3>
+          <ul>
+            <li
+              v-for="item in activeGuide.preparation"
+              :key="item"
+            >
+              {{ item }}
+            </li>
+          </ul>
+        </section>
+
+        <nav
+          class="rumeng-toc"
+          aria-labelledby="rumeng-toc-heading"
+        >
+          <h3 id="rumeng-toc-heading">
+            本篇目录
           </h3>
           <ol>
             <li
-              v-for="(stage, index) in activeGuide.stages"
-              :key="stage.title"
+              v-for="stage in articleStages"
+              :key="stage.id"
             >
-              <span
-                class="dungeon-stages__number"
-                aria-hidden="true"
-              >{{ String(index + 1).padStart(2, '0') }}</span>
-              <div>
-                <h4>{{ stage.title }}</h4>
-                <p>{{ stage.detail }}</p>
-                <p
-                  v-if="stage.warning"
-                  class="dungeon-stages__warning"
-                >
-                  <strong>注意：</strong>{{ stage.warning }}
-                </p>
-              </div>
+              <button
+                type="button"
+                @click="jumpToHeading(stage.id)"
+              >
+                <span>{{ stage.title }}</span>
+                <ArrowDown
+                  :size="14"
+                  aria-hidden="true"
+                />
+              </button>
             </li>
           </ol>
-        </section>
-      </div>
-      <GuideImageGallery
-        scope="rumeng"
-        :guide-id="activeGuide.id"
-        :title="activeGuide.title"
-      />
-      <footer class="dungeon-sources">
-        <strong>原始资料</strong>
-        <a
-          :href="activeGuide.sourceUrl"
-          target="_blank"
-          rel="noopener noreferrer"
-        >{{ activeGuide.title }} · 原作者攻略<ExternalLink
-          :size="13"
-          aria-hidden="true"
-        /></a>
-        <p>文字整理了推进顺序与关键机制；路线、小游戏和战斗阵容可展开本地配图核对。旧图的奖励与数值仅供参考。</p>
-      </footer>
-    </section>
-    <section
-      v-else
-      class="dungeon-empty"
-      aria-labelledby="rumeng-empty-title"
-    >
-      <CircleAlert
-        :size="25"
-        aria-hidden="true"
-      />
-      <h2 id="rumeng-empty-title">
-        没找到这个剧目或机制
-      </h2>
-      <p>换个关键词，或者清空筛选。</p>
-      <button
-        type="button"
-        @click="resetFilters"
+        </nav>
+
+        <GuideImageGallery
+          scope="rumeng"
+          :guide-id="activeGuide.id"
+          :title="activeGuide.title"
+          gallery-label="完整配图"
+        >
+          <template #article="{ openPreview }">
+            <ol
+              class="rumeng-stages"
+              aria-label="剧目流程"
+            >
+              <li
+                v-for="(stage, index) in articleStages"
+                :key="stage.id"
+              >
+                <h3
+                  :id="stage.id"
+                  tabindex="-1"
+                >
+                  <span
+                    class="rumeng-stage-number"
+                    aria-hidden="true"
+                  >{{ String(index + 1).padStart(2, '0') }}</span>
+                  {{ stage.title }}
+                </h3>
+                <p
+                  v-for="paragraph in stage.paragraphs"
+                  :key="paragraph"
+                >
+                  {{ paragraph }}
+                </p>
+                <p
+                  v-if="stage.warning"
+                  class="rumeng-warning"
+                >
+                  <CircleAlert
+                    :size="17"
+                    aria-hidden="true"
+                  />{{ stage.warning }}
+                </p>
+                <figure
+                  v-for="{ image, caption } in stage.figures"
+                  :key="image.file"
+                >
+                  <button
+                    type="button"
+                    :aria-label="'放大查看：' + caption"
+                    @click="openPreview(image.file)"
+                  >
+                    <img
+                      :src="image.src"
+                      :alt="caption"
+                      :width="image.width"
+                      :height="image.height"
+                      loading="lazy"
+                      decoding="async"
+                    >
+                    <span class="rumeng-expand"><Expand
+                      :size="15"
+                      aria-hidden="true"
+                    /></span>
+                  </button>
+                  <figcaption>{{ caption }}</figcaption>
+                </figure>
+              </li>
+            </ol>
+          </template>
+        </GuideImageGallery>
+
+        <footer class="rumeng-source">
+          <a
+            :href="activeGuide.sourceUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            叫我小金金吧 · {{ activeGuide.title }} <ExternalLink
+              :size="13"
+              aria-hidden="true"
+            />
+          </a>
+          <p>图中阵容与奖励为当时记录，以游戏内实际情况为准。</p>
+        </footer>
+      </article>
+
+      <section
+        v-else
+        class="rumeng-empty"
+        aria-labelledby="rumeng-empty-title"
       >
-        清空筛选
-      </button>
-    </section>
+        <h2 id="rumeng-empty-title">
+          没找到符合条件的剧目
+        </h2>
+        <p>试试剧目全名、材料名，或切换系列。</p>
+        <button
+          type="button"
+          @click="resetFilters"
+        >
+          清空筛选
+        </button>
+      </section>
+    </div>
   </div>
 </template>
-
-<style scoped>
-.rumeng-guides-view .dungeon-stages p {
-  white-space: pre-line;
-}
-</style>

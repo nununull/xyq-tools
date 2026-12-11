@@ -5,25 +5,26 @@
 }
 
 :root {
-  --mint-50: #f4f9f5;
-  --mint-100: #e7f2ea;
-  --mint-300: #b8d7c6;
-  --mint-500: #70ad99;
-  --mint-700: #3f7565;
-  --mint-800: #2f5e51;
-  --surface: #fbfcf8;
-  --surface-soft: #edf4ee;
-  --surface-raised: #ffffff;
-  --text: #22342e;
-  --text-muted: #5e6e67;
-  --border: #cfdcd2;
-  --border-strong: #aebfb3;
-  --danger: #ad514d;
-  --warning: #81591f;
+  --mint-50: #f4f7f6;
+  --mint-100: #e8eeeb;
+  --mint-300: #ccdcd6;
+  --mint-500: #729487;
+  --mint-700: #3c655c;
+  --mint-800: #2c5149;
+  --surface: #faf9f6;
+  --surface-soft: #f1f0ec;
+  --surface-raised: #fffefa;
+  --text: #292e2b;
+  --text-muted: #5c625e;
+  --border: #deddd6;
+  --border-strong: #babcb2;
+  --danger: #a44743;
+  --warning: #78592f;
+  --warning-soft: #f5efe5;
   color: var(--text);
   background: var(--surface);
   color-scheme: light;
-  font-family: Inter, "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-family: "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
   font-synthesis: none;
   line-height: 1.5;
   text-rendering: optimizeLegibility;
@@ -45,9 +46,7 @@ body {
   min-height: 100vh;
   margin: 0;
   overflow-x: clip;
-  background:
-    linear-gradient(90deg, rgb(112 173 153 / 4%) 1px, transparent 1px) 0 0 / 4rem 4rem,
-    var(--surface);
+  background: var(--surface);
 }
 
 button,

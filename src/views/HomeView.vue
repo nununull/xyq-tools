@@ -1,223 +1,116 @@
 <script setup lang="ts">
+import { ArrowRight } from 'lucide-vue-next'
 import { TOOL_CATALOG } from '@/config/toolCatalog'
 </script>
 
 <template>
   <div class="home-view">
-    <section
-      class="home-view__welcome"
-      aria-labelledby="home-title"
-    >
-      <p class="home-view__eyebrow">
-        梦幻西游工具箱
-      </p>
-      <h1 id="home-title">
-        把每日琐事，理得明明白白
-      </h1>
-      <p class="home-view__intro">
-        从师门任务开始，逐步建立属于你的日常工具台。
-      </p>
-    </section>
+    <header class="home-view__header">
+      <h1>梦幻西游工具箱</h1>
+      <p>查攻略、算花费、记师门。</p>
+    </header>
 
-    <section
-      class="home-view__tools"
-      aria-labelledby="tools-title"
+    <nav
+      class="home-view__tool-list"
+      aria-label="工具入口"
     >
-      <div class="home-view__section-heading">
-        <p class="home-view__eyebrow">
-          工具入口
-        </p>
-        <h2 id="tools-title">
-          今天，从一件事开始
-        </h2>
-      </div>
-
-      <div class="home-view__tool-list">
-        <RouterLink
-          v-for="item in TOOL_CATALOG"
-          :key="item.routeName"
-          class="tool-card tool-card--available"
-          :to="{ name: item.routeName }"
-        >
-          <span class="tool-card__index">{{ item.index }}</span>
-          <span class="tool-card__content">
-            <strong>{{ item.label }}</strong>
-            <span>{{ item.description }}</span>
-          </span>
-          <span
-            class="tool-card__action"
-            aria-hidden="true"
-          >打开工具</span>
-        </RouterLink>
-      </div>
-    </section>
+      <RouterLink
+        v-for="item in TOOL_CATALOG"
+        :key="item.routeName"
+        class="home-tool"
+        :to="{ name: item.routeName }"
+      >
+        <component
+          :is="item.icon"
+          :size="21"
+          aria-hidden="true"
+        />
+        <span class="home-tool__content">
+          <strong>{{ item.label }}</strong>
+          <span>{{ item.description }}</span>
+        </span>
+        <ArrowRight
+          :size="17"
+          aria-hidden="true"
+        />
+      </RouterLink>
+    </nav>
   </div>
 </template>
 
 <style scoped>
 .home-view {
   width: min(100%, 62rem);
-  margin: 0 auto;
-  padding: clamp(2rem, 7vw, 5.5rem) clamp(1.25rem, 4vw, 2.5rem);
+  margin-inline: auto;
+  padding: 3.5rem clamp(1rem, 4.4vw, 3.75rem) 4rem;
 }
 
-.home-view__welcome {
-  position: relative;
-  max-width: 43rem;
-  padding-bottom: clamp(3rem, 8vw, 5.5rem);
+.home-view__header {
+  margin-bottom: 1.75rem;
 }
 
-.home-view__welcome::after {
-  position: absolute;
-  bottom: clamp(1.5rem, 4vw, 2.75rem);
-  left: 0;
-  width: 4rem;
-  height: 0.1875rem;
-  background: var(--mint-500);
-  border-radius: 999px;
-  content: "";
+.home-view__header h1 {
+  margin: 0 0 0.625rem;
+  font-size: 2.375rem;
+  line-height: 1.2;
 }
 
-.home-view__eyebrow {
-  margin: 0 0 0.75rem;
-  color: var(--mint-700);
-  font-size: 0.8125rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-}
-
-h1,
-h2,
-p {
-  margin-top: 0;
-}
-
-h1 {
-  max-width: 35rem;
-  margin-bottom: 1rem;
-  color: var(--text);
-  font-size: clamp(2.25rem, 6.5vw, 4.25rem);
-  line-height: 1.1;
-  letter-spacing: -0.05em;
-}
-
-.home-view__intro {
-  max-width: 30rem;
-  margin-bottom: 0;
+.home-view__header p {
+  margin: 0;
   color: var(--text-muted);
-  font-size: 1rem;
-  line-height: 1.75;
-}
-
-.home-view__section-heading {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: 1.5rem;
-  margin-bottom: 1.25rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.home-view__section-heading h2 {
-  margin-bottom: 0;
-  color: var(--text);
-  font-size: 1.375rem;
-  letter-spacing: -0.025em;
 }
 
 .home-view__tool-list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2rem;
+  border-top: 1px solid var(--border);
 }
 
-.tool-card {
+.home-tool {
   display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 1rem;
-  min-height: 12rem;
-  padding: 1.5rem;
-  overflow: hidden;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.875rem;
+  min-height: 6.25rem;
+  padding: 1rem 0.5rem;
+  color: var(--mint-800);
   text-decoration: none;
-  border: 1px solid var(--border);
-  border-radius: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 160ms ease;
 }
 
-.tool-card__index {
-  color: var(--mint-700);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+.home-tool:hover {
+  background: var(--surface-soft);
 }
 
-.tool-card__content {
+.home-tool__content {
   display: grid;
-  align-content: start;
-  gap: 0.5rem;
+  gap: 0.25rem;
 }
 
-.tool-card__content strong {
+.home-tool__content strong {
   color: var(--text);
-  font-size: 1.25rem;
+  font-size: 1rem;
 }
 
-.tool-card__content span {
+.home-tool__content > span {
   color: var(--text-muted);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   line-height: 1.65;
 }
 
-.tool-card--available {
-  position: relative;
-  background:
-    linear-gradient(135deg, rgb(255 255 255 / 68%), transparent 52%),
-    var(--surface-soft);
-  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
-}
-
-.tool-card--available:hover {
-  border-color: var(--mint-700);
-  box-shadow: 0 0.75rem 1.75rem rgb(37 54 48 / 9%);
-  transform: translateY(-0.125rem);
-}
-
-.tool-card__action {
-  align-self: end;
-  grid-column: 2;
-  color: var(--mint-700);
-  font-size: 0.875rem;
-  font-weight: 700;
-}
-
-@media (max-width: 56rem) {
-  .home-view__tool-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 40rem) {
+@media (max-width: 48rem) {
   .home-view {
-    padding-inline: 1rem;
+    padding-block-start: 2rem;
   }
 
-  .home-view__welcome {
-    max-width: 31rem;
+  .home-view__header h1 {
+    font-size: 1.875rem;
   }
 
   .home-view__tool-list {
     grid-template-columns: 1fr;
-  }
-
-  .tool-card {
-    min-height: 10.5rem;
-    padding: 1.25rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .tool-card--available:hover {
-    transform: none;
   }
 }
 </style>
