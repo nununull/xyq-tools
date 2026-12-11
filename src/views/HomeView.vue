@@ -40,9 +40,8 @@ import { TOOL_CATALOG } from '@/config/toolCatalog'
 
 <style scoped>
 .home-view {
-  width: min(100%, 62rem);
-  margin-inline: auto;
-  padding: 3.5rem clamp(1rem, 4.4vw, 3.75rem) 4rem;
+  max-width: 68rem;
+  padding: 3.5rem clamp(1.25rem, 3.5vw, 2.5rem) 4rem;
 }
 
 .home-view__header {
@@ -62,7 +61,7 @@ import { TOOL_CATALOG } from '@/config/toolCatalog'
 
 .home-view__tool-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
   gap: 0 2rem;
   border-top: 1px solid var(--border);
 }
@@ -107,10 +106,6 @@ import { TOOL_CATALOG } from '@/config/toolCatalog'
 
   .home-view__header h1 {
     font-size: 1.875rem;
-  }
-
-  .home-view__tool-list {
-    grid-template-columns: 1fr;
   }
 }
 </style>
