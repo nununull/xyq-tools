@@ -414,6 +414,7 @@ export const ARTIFACT_TASKS = [
     suggestedStars: '低于 3 星建议跳过',
     sources: [
       source('2026 离焰明火珠攻略', '2026-06-01', 'https://m.ali213.net/news/gl2606/1777997.html'),
+      source('离焰明火珠分支与决战打法', '2026-09-14', 'https://ol.3dmgame.com/gl/352262.html'),
       COMMUNITY_OVERVIEW,
     ],
   },
