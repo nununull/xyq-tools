@@ -64,7 +64,7 @@ watch(() => props.section, () => {
 <template>
   <div
     :key="section"
-    class="knowledge-view"
+    class="page-content page-content--compact knowledge-view"
   >
     <header class="knowledge-hero">
       <p class="knowledge-eyebrow">

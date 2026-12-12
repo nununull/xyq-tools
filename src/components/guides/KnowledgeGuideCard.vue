@@ -55,7 +55,7 @@ function logExpansion(event: { target: unknown }): void {
           </ol>
         </section>
         <section
-          class="knowledge-card__cautions"
+          class="knowledge-card__cautions notice--warning"
           :aria-labelledby="`${guide.id}-cautions`"
         >
           <h3 :id="`${guide.id}-cautions`">

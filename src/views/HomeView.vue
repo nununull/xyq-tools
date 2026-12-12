@@ -4,7 +4,7 @@ import { TOOL_CATALOG } from '@/config/toolCatalog'
 </script>
 
 <template>
-  <div class="home-view">
+  <div class="page-content home-view">
     <header class="home-view__header">
       <h1>梦幻西游工具箱</h1>
       <p>查攻略、算花费、记师门。</p>
@@ -40,7 +40,6 @@ import { TOOL_CATALOG } from '@/config/toolCatalog'
 
 <style scoped>
 .home-view {
-  max-width: 63rem;
   padding-block: 3.5rem 4rem;
 }
 
@@ -61,7 +60,7 @@ import { TOOL_CATALOG } from '@/config/toolCatalog'
 
 .home-view__tool-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 0 2rem;
   border-top: 1px solid var(--border);
 }
@@ -97,6 +96,18 @@ import { TOOL_CATALOG } from '@/config/toolCatalog'
   color: var(--text-muted);
   font-size: 0.875rem;
   line-height: 1.65;
+}
+
+@container page-content (min-width: 42rem) {
+  .home-view__tool-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@container page-content (min-width: 66rem) {
+  .home-view__tool-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 48rem) {

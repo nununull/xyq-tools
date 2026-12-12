@@ -39,7 +39,7 @@ function resetFilters(): void {
 </script>
 
 <template>
-  <div class="guide-page artifact-helper">
+  <div class="page-content guide-page artifact-helper">
     <header class="guide-header">
       <h1>神器任务攻略</h1>
       <p>查材料、任务路线、机关解法和关键战斗。</p>

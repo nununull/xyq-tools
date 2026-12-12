@@ -57,23 +57,26 @@ function dismissToast(id: string): void {
   padding: 1rem;
   color: var(--text);
   pointer-events: auto;
-  background: var(--surface);
+  background: var(--surface-raised);
   border: 1px solid var(--border);
-  border-left: 0.375rem solid var(--mint-700);
   border-radius: 0.625rem;
   box-shadow: 0 0.75rem 1.75rem rgb(37 54 48 / 15%);
 }
 
 .toast-host__item--success {
-  border-left-color: var(--mint-500);
+  background: var(--mint-50);
+  border-color: var(--mint-700);
 }
 
 .toast-host__item--warning {
-  border-left-color: #b9823a;
+  color: var(--warning);
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
 }
 
 .toast-host__item--danger {
-  border-left-color: var(--danger);
+  color: var(--danger);
+  border-color: var(--danger);
 }
 
 .toast-host__item p {

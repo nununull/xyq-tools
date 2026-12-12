@@ -103,7 +103,7 @@ watch(() => props.open, (open) => { if (!open) token.value = '' })
 <style scoped>
 .auth-form { display: grid; gap: 1rem; }
 .auth-form label { display: grid; gap: .4rem; font-weight: 700; }
-.auth-form input { min-height: 2.75rem; padding: .65rem .75rem; border: 1px solid var(--border); border-radius: .5rem; }
+.auth-form input { min-height: 2.75rem; padding: .65rem .75rem; color: var(--text); background: var(--surface-raised); border: 1px solid var(--border-control); border-radius: .5rem; }
 .auth-form p { margin: 0; color: var(--danger); }
 .auth-form__actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; }
 </style>

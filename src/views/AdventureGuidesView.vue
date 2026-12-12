@@ -18,15 +18,19 @@ const introduction = computed(() => {
   const guide = activeGuide.value
   return guide?.introduction.map((stage, index) => ({ ...stage, id: guide.id + '-stage-' + (index + 1) })) ?? []
 })
-/** 把公共流程和结局合并为篇内目录。 */
+/** 流程和结局各自从正文数据派生目录。 */
 const contents = computed(() => [
-  ...introduction.value,
-  ...(activeGuide.value?.endings.map((ending) => ({ id: 'ending-' + ending.id, title: ending.title })) ?? []),
+  { label: '流程步骤', entries: introduction.value },
+  {
+    label: '结局分支',
+    unordered: true,
+    entries: activeGuide.value?.endings.map(({ id, title }) => ({ id: 'ending-' + id, title })) ?? [],
+  },
 ])
 </script>
 
 <template>
-  <div class="guide-page adventure-guides-view">
+  <div class="page-content guide-page">
     <header class="guide-header">
       <h1>奇遇攻略</h1>
       <p>先看入口和路线，再按目标结局选对话。</p>
@@ -63,7 +67,7 @@ const contents = computed(() => [
         </header>
 
         <GuideContents
-          :entries="contents"
+          :groups="contents"
           label="流程与结局"
         />
         <GuideImageGallery
@@ -118,8 +122,4 @@ const contents = computed(() => [
 
 .adventure-picker > * { grid-column: 1 / -1; }
 .guide-source { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
-
-@media (min-width: 56.001rem) {
-  .adventure-guides-view .guide-layout { margin-top: 1.875rem; }
-}
 </style>

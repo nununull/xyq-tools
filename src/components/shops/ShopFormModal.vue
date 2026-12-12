@@ -261,8 +261,8 @@ watch(name, (value) => {
   width: 100%;
   padding: 0.75rem 0.875rem;
   color: var(--text);
-  background: color-mix(in srgb, var(--surface) 82%, white);
-  border: 1px solid var(--border);
+  background: var(--surface-raised);
+  border: 1px solid var(--border-control);
   border-radius: 0.5rem;
   font: inherit;
   font-weight: 400;

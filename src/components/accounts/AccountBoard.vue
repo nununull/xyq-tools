@@ -223,9 +223,9 @@ watch(
   align-items: baseline;
   gap: 0.625rem;
   padding: 0.5rem 0.75rem;
-  color: #684515;
-  background: #fff4d9;
-  border: 1px solid #d9b878;
+  color: var(--mint-800);
+  background: var(--mint-100);
+  border: 1px solid var(--mint-300);
   border-radius: 0.5rem;
   font-size: 0.8125rem;
 }
@@ -243,7 +243,7 @@ watch(
 
 .account-board__recommendation small {
   margin-left: auto;
-  color: #81591f;
+  color: var(--mint-800);
 }
 
 .account-board__list {

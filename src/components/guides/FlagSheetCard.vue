@@ -21,9 +21,9 @@ const hasCoordinates = computed(() => props.sheet.plans.length > 0)
 
     <p
       v-if="sheet.notice"
-      class="flag-sheet__notice"
+      class="flag-sheet__notice notice--warning"
     >
-      {{ sheet.notice }}
+      <strong>注意</strong>{{ sheet.notice }}
     </p>
 
     <div
@@ -56,7 +56,7 @@ const hasCoordinates = computed(() => props.sheet.plans.length > 0)
         </button>
         <p
           v-else
-          class="flag-sheet__image-error"
+          class="flag-sheet__image-error notice--warning"
           role="status"
         >
           {{ hasCoordinates ? '示例图未能加载，可先查看坐标表，也可打开页尾的原攻略看图。' : '示例图未能加载，请打开页尾的原攻略查看点位图。' }}
@@ -76,45 +76,47 @@ const hasCoordinates = computed(() => props.sheet.plans.length > 0)
           class="flag-sheet__plan"
         >
           <h4>{{ plan.title }} <small>{{ plan.points.length }} 个点</small></h4>
-          <table>
-            <caption class="flag-sheet__table-caption">
-              {{ sheet.title }}{{ plan.title }}实际插旗坐标
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">
-                  点位
-                </th>
-                <th scope="col">
-                  插旗坐标
-                </th>
-                <th scope="col">
-                  说明
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr
-                v-for="(point, index) in plan.points"
-                :key="index"
-              >
-                <th scope="row">
-                  <span class="flag-sheet__point-index">{{ index + 1 }}</span>
-                  {{ point.name }}
-                </th>
-                <td class="flag-sheet__coordinates">
-                  {{ point.coordinates[0] }}, {{ point.coordinates[1] }}
-                </td>
-                <td>
-                  <span
-                    v-if="point.directClick"
-                    class="flag-sheet__direct"
-                  >原文连点</span>
-                  <span v-else>{{ point.note ?? '常规定点' }}</span>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+          <div class="flag-sheet__table-scroll">
+            <table>
+              <caption class="flag-sheet__table-caption">
+                {{ sheet.title }}{{ plan.title }}实际插旗坐标
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">
+                    点位
+                  </th>
+                  <th scope="col">
+                    插旗坐标
+                  </th>
+                  <th scope="col">
+                    说明
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr
+                  v-for="(point, index) in plan.points"
+                  :key="index"
+                >
+                  <th scope="row">
+                    <span class="flag-sheet__point-index">{{ index + 1 }}</span>
+                    {{ point.name }}
+                  </th>
+                  <td class="flag-sheet__coordinates">
+                    {{ point.coordinates[0] }}, {{ point.coordinates[1] }}
+                  </td>
+                  <td>
+                    <span
+                      v-if="point.directClick"
+                      class="flag-sheet__direct"
+                    >原文连点</span>
+                    <span v-else>{{ point.note ?? '常规定点' }}</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </section>
       </div>
     </div>
@@ -158,13 +160,9 @@ figcaption {
 
 .flag-sheet__body {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  align-items: start;
-  gap: 1.5rem;
-}
-
-.flag-sheet__body--image-only {
   grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
 }
 
 .flag-sheet__figure {
@@ -199,7 +197,7 @@ figcaption {
   padding: 0.375rem 0.625rem;
   color: var(--surface-raised);
   font-size: 0.75rem;
-  background: rgb(34 52 46 / 90%);
+  background: var(--mint-800);
   border-radius: 0.375rem;
 }
 
@@ -219,8 +217,13 @@ figcaption {
   font-size: 0.875rem;
 }
 
+.flag-sheet__table-scroll {
+  overflow-x: auto;
+}
+
 table {
   width: 100%;
+  min-inline-size: 15rem;
   border-collapse: collapse;
   font-size: 0.8125rem;
   text-align: left;
@@ -256,20 +259,21 @@ tbody th {
 }
 
 .flag-sheet__direct {
-  color: var(--mint-700);
+  padding: 0.125rem 0.3125rem;
+  color: var(--warning);
+  background: var(--warning-soft);
+  border-radius: 0.25rem;
   white-space: nowrap;
 }
 
 .flag-sheet__notice,
 .flag-sheet__image-error {
   margin: 0 0 1rem;
-  padding: 0.75rem 1rem;
-  color: var(--warning);
   font-size: 0.8125rem;
   line-height: 1.7;
-  background: var(--guide-accent-soft);
-  border-left: 3px solid var(--guide-accent);
 }
+
+.flag-sheet__notice strong { margin-inline-end: 0.5rem; }
 
 .flag-sheet__table-caption {
   position: absolute;
@@ -279,10 +283,10 @@ tbody th {
   clip-path: inset(50%);
 }
 
-@media (max-width: 68rem) {
-  .flag-sheet__body {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 1rem;
+@container page-content (min-width: 54rem) {
+  .flag-sheet__body:not(.flag-sheet__body--image-only) {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 1.5rem;
   }
 }
 

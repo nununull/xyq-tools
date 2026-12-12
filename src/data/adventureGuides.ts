@@ -16,7 +16,8 @@ export const ADVENTURE_GUIDES = [
       },
       {
         title: '森林与河边，先确认目标结局',
-        detail: '壁画战后进森林，找九色鹿并把布帛交给它。河边会出现救人相关选项。想走救调达后揭榜或不揭榜的路线，要继续说服；想走潜入皇宫的路线，要阻止九色鹿救人。具体选项顺序见下方各结局。',
+        detail: '壁画战后进森林，找九色鹿并把布帛交给它。具体选项顺序见下方各结局。',
+        warning: '河边选项会改变后续路线。想走救调达后揭榜或不揭榜的路线，要继续说服；想走潜入皇宫的路线，要阻止九色鹿救人。',
         figures: {
           'originals/952dddfffe504bb7e4f2.jpg': '森林初遇九色鹿的两种选项',
           'originals/83f02214e2c78c7dff58.jpg': '河边选择一起救人后的剧情节点',
@@ -38,8 +39,9 @@ export const ADVENTURE_GUIDES = [
         title: '妖女？佳人？',
         paths: [{
           id: 'default',
-          steps: ['离开河边', '一起救人', '离开森林，寻找妖魔的轨迹', '杀死调达', '离开森林，前往皇宫', '立刻擒住女子'],
-          note: '揭榜后找王妃，选擒住便立即开战。低抗队可先打阴阳伞和盘丝主怪。打完跟国王对话领取结局。',
+          steps: ['离开河边', '一起救人', '离开森林，寻找妖魔的轨迹', '杀死调达', '离开森林，前往皇宫', { choice: '立刻擒住女子' }],
+          note: '揭榜后找王妃。低抗队可先打阴阳伞和盘丝主怪。打完跟国王对话领取结局。',
+          warning: '擒住王妃后立即开战。',
           figures: {
             'originals/95d846326f2df7029a60.jpg': '王妃处决定擒住或调查',
             'originals/3bd8ef5ed2a766ff6610.jpg': '擒住王妃后触发的战斗',
@@ -51,7 +53,7 @@ export const ADVENTURE_GUIDES = [
         title: '斩妖除魔',
         paths: [{
           id: 'default',
-          steps: ['离开河边', '一起救人', '离开森林，寻找妖魔的轨迹', '杀死调达', '离开森林，前往皇宫', '暗中调查'],
+          steps: ['离开河边', '一起救人', '离开森林，寻找妖魔的轨迹', '杀死调达', '离开森林，前往皇宫', { choice: '暗中调查' }],
           note: '暗中调查后依次找卫兵和侍女，再由卫兵进后花园。先打魔气源头，再点三处魔草。把封印魔草和护身符交国王，完成最后一战。',
           figures: {
             'originals/386dcf298986383631ea.jpg': '后花园的魔草与魔气源头',
@@ -64,8 +66,9 @@ export const ADVENTURE_GUIDES = [
         title: '怒发冲冠',
         paths: [{
           id: 'default',
-          steps: ['告知有危险', '阻止九色鹿救人', '离开森林，前往皇宫', '刺杀妖魔女子'],
-          note: '点城中的老人和卫兵，潜入皇宫。选刺杀后会开战，胜利再找国王收尾。',
+          steps: ['告知有危险', { choice: '阻止九色鹿救人' }, '离开森林，前往皇宫', { choice: '刺杀妖魔女子' }],
+          note: '点城中的老人和卫兵，潜入皇宫。战斗胜利后找国王收尾。',
+          warning: '选择刺杀后会开战。',
           figures: {
             'originals/63308f701c2561cdd26e.jpg': '潜入皇宫后刺杀与和平解决的分支',
             'originals/5b6e79190dcda5f3eeb3.jpg': '选择刺杀后触发的战斗',
@@ -77,7 +80,7 @@ export const ADVENTURE_GUIDES = [
         title: '神鹿有难',
         paths: [{
           id: 'default',
-          steps: ['离开河边', '阻止九色鹿救人', '离开森林，前往皇宫', '和平解决'],
+          steps: ['离开河边', { choice: '阻止九色鹿救人' }, '离开森林，前往皇宫', { choice: '和平解决' }],
           note: '潜入皇宫后对王妃选和平解决，跟完后续对话即可拿到结局。',
           figures: {
             'originals/dd83d0df3599758ddc2b.jpg': '选择和平解决后的剧情',
@@ -89,7 +92,7 @@ export const ADVENTURE_GUIDES = [
         title: '人心不古',
         paths: [{
           id: 'default',
-          steps: ['告知有危险', '一起救人', '继续说服', '离开森林，前往皇宫', '调达会揭榜'],
+          steps: ['告知有危险', '一起救人', { choice: '继续说服' }, '离开森林，前往皇宫', { choice: '调达会揭榜' }],
           note: '到都城先点皇榜再找调达，选择他会揭榜。与调达一战结束后点卫兵结算。',
           figures: {
             'originals/c344cda813702bb0ca4c.jpg': '调达面前的皇榜选项',
@@ -102,8 +105,9 @@ export const ADVENTURE_GUIDES = [
         title: '魔源现身',
         paths: [{
           id: 'default',
-          steps: ['离开河边', '一起救人', '继续说服', '离开森林，前往皇宫', '调达不会揭榜'],
-          note: '选择不揭榜后仍要打调达。战后找卫兵，从神秘洞口进后花园，处理魔气和三处魔草，把任务道具带回皇宫。',
+          steps: ['离开河边', '一起救人', { choice: '继续说服' }, '离开森林，前往皇宫', { choice: '调达不会揭榜' }],
+          note: '战后找卫兵，从神秘洞口进后花园，处理魔气和三处魔草，把任务道具带回皇宫。',
+          warning: '选择不揭榜后仍要打调达。',
           figures: {
             'originals/98c7ff817b7c8de014ef.jpg': '调达不揭榜分支的战斗',
             'originals/f9086f159481052de3d5.jpg': '从神秘洞口进入后花园',
@@ -154,7 +158,8 @@ export const ADVENTURE_GUIDES = [
         paths: [{
           id: 'lost-way-home',
           label: '迷途归路',
-          steps: ['九色鹿·上完成「神鹿有难」或「怒发冲冠」', '找到调达', '选择「救调达」'],
+          condition: '九色鹿·上完成「神鹿有难」或「怒发冲冠」',
+          steps: ['找到调达', { choice: '选择「救调达」' }],
           note: '先在第一个主线房间看死去的士兵，再触发调达战。第三个房间与九色鹿交谈，第四个房间打王妃，可先点掉利刃、封诡法。',
           figures: {
             'originals/94ad3723c0c5e77ce64a.jpg': '迷途归路中的调达战',
@@ -169,7 +174,8 @@ export const ADVENTURE_GUIDES = [
           {
             id: 'deer-entrustment',
             label: '神鹿之托',
-            steps: ['九色鹿·上完成「妖女？佳人？」或「斩妖除魔」', '找到九色鹿', '选择「收下九色鹿的角」'],
+            condition: '九色鹿·上完成「妖女？佳人？」或「斩妖除魔」',
+            steps: ['找到九色鹿', { choice: '选择「收下九色鹿的角」' }],
             note: '第三个房间找九色鹿并收下鹿角，再到第四个房间挑战王妃。输出不足的队伍可先集火主怪。',
             figures: {
               'originals/ed72432f8b398d7900e1.jpg': '第三个房间的鹿角选项',
@@ -179,7 +185,8 @@ export const ADVENTURE_GUIDES = [
           {
             id: 'mutual-destruction-with-horn',
             label: '同类相残·持有鹿角',
-            steps: ['九色鹿·上完成「神鹿有难」或「怒发冲冠」', '找到调达', '选择「不救调达」', '持有九色鹿的角'],
+            condition: '九色鹿·上完成「神鹿有难」或「怒发冲冠」',
+            steps: ['找到调达', { choice: '选择「不救调达」' }, '持有九色鹿的角'],
             note: '选择不救后要完成调达战，再到第三个主线房间找九色鹿。按持有鹿角的路线走，最后到第四个主线房间收尾。',
             figures: {
               'originals/5663db2a507d8144d3c2.jpg': '同类相残分支触发的调达战',
@@ -194,8 +201,10 @@ export const ADVENTURE_GUIDES = [
           {
             id: 'stubborn-path',
             label: '执迷不返',
-            steps: ['九色鹿·上完成「人心不古」', '找到国王和调达', '任意选择一个对话选项'],
-            note: '在第二个房间找国王和调达开战，低防单位注意开场横扫。到第三个房间找九色鹿，第四个房间连续处理王妃，最后找国王结算。',
+            condition: '九色鹿·上完成「人心不古」',
+            steps: ['找到国王和调达', '任意选择一个对话选项'],
+            note: '在第二个房间找国王和调达开战。到第三个房间找九色鹿，第四个房间连续处理王妃，最后找国王结算。',
+            warning: '低防单位注意开场横扫。',
             figures: {
               'originals/f5b04909c30aa5cc453f.jpg': '执迷不返分支的国王战',
               'originals/8f28d24131420afc562b.jpg': '灵鹿献身路线的后续王妃战',
@@ -204,7 +213,8 @@ export const ADVENTURE_GUIDES = [
           {
             id: 'lone-army',
             label: '孤军深入',
-            steps: ['九色鹿·上完成「妖女？佳人？」或「斩妖除魔」', '找到九色鹿', '选择「不收九色鹿的角」'],
+            condition: '九色鹿·上完成「妖女？佳人？」或「斩妖除魔」',
+            steps: ['找到九色鹿', { choice: '选择「不收九色鹿的角」' }],
             note: '拒收后到第四个房间找王妃，打完第一场继续点王妃开第二场。第二场可先封莽力，再集火主怪。',
             figures: {
               'originals/45057f37ccec0db32f0d.jpg': '孤军深入路线的王妃战',
@@ -213,7 +223,8 @@ export const ADVENTURE_GUIDES = [
           {
             id: 'mutual-destruction-without-horn',
             label: '同类相残·没有鹿角',
-            steps: ['九色鹿·上完成「神鹿有难」或「怒发冲冠」', '找到调达', '选择「不救调达」', '没有九色鹿的角'],
+            condition: '九色鹿·上完成「神鹿有难」或「怒发冲冠」',
+            steps: ['找到调达', { choice: '选择「不救调达」' }, '没有九色鹿的角'],
             note: '不救调达后在第三个房间找九色鹿，确认背包没有鹿角，再推进最后一个房间的剧情。',
             figures: {
               'originals/5663db2a507d8144d3c2.jpg': '先完成同类相残的调达战',
@@ -227,7 +238,8 @@ export const ADVENTURE_GUIDES = [
         paths: [{
           id: 'fated-beauty',
           label: '红颜薄命',
-          steps: ['九色鹿·上完成「魔源现身」', '找到神志不清的王妃', '选择「阻止王妃」'],
+          condition: '九色鹿·上完成「魔源现身」',
+          steps: ['找到神志不清的王妃', { choice: '选择「阻止王妃」' }],
           note: '第三个房间先看九色鹿剧情，第四个房间选择阻止王妃。当场打完第一场后再点妖魔，低抗队可封急先锋、集中打主怪。',
           figures: {
             'originals/1cc22ec617fee8530f5c.jpg': '阻止王妃后的第一场战斗',
@@ -241,8 +253,10 @@ export const ADVENTURE_GUIDES = [
         paths: [{
           id: 'courageous-red-lips',
           label: '义胆红唇',
-          steps: ['九色鹿·上完成「魔源现身」', '找到神志不清的王妃', '选择「唤醒王妃」'],
-          note: '唤醒王妃后第一场先清光小怪，让主怪走完剧情。战后再点妖魔，先限制牛头马面，再集火主怪。',
+          condition: '九色鹿·上完成「魔源现身」',
+          steps: ['找到神志不清的王妃', { choice: '选择「唤醒王妃」' }],
+          note: '战后再点妖魔，先限制牛头马面，再集火主怪。',
+          warning: '唤醒王妃后的第一场战斗，先清光小怪，让主怪走完剧情。',
           figures: {
             'originals/d5929f0f8fcef58a7943.jpg': '义胆红唇分支的首场战斗',
             'originals/c9da5a9ebf0086ba4578.jpg': '爱别离分支最后一战',

@@ -182,7 +182,6 @@ function handleSortKey(event: KeyboardEvent): void {
       <div class="account-card__primary-actions">
         <button
           v-if="account.status === 'idle'"
-          class="account-card__start"
           :class="{ 'account-card__secondary': !recommended }"
           type="button"
           :aria-label="`开始账号 ${account.name} 的计时`"
@@ -192,7 +191,6 @@ function handleSortKey(event: KeyboardEvent): void {
         </button>
         <button
           v-if="account.status === 'paused' || account.status === 'ready'"
-          class="account-card__resume"
           :class="{ 'account-card__secondary': !recommended }"
           type="button"
           :aria-label="`${recommended ? '继续' : '手动继续'}账号 ${account.name} 的计时`"
@@ -262,77 +260,39 @@ function handleSortKey(event: KeyboardEvent): void {
 
 <style scoped>
 .account-card {
-  position: relative;
   display: grid;
   grid-template-rows: auto 1fr auto;
   gap: 0.75rem;
   min-width: 0;
   padding: 0.75rem;
-  background: var(--surface);
+  background: var(--surface-raised);
   border: 1px solid var(--border);
   border-radius: 0.75rem;
-  transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+  transition: background-color 160ms ease, border-color 160ms ease;
 }
 
 .account-card--running {
-  background: #e6f5eb;
-  border-color: #65a788;
-  box-shadow: inset 0 0 0 1px rgb(67 143 118 / 28%);
+  background: var(--mint-50);
+  border-color: var(--mint-700);
 }
 
-/* 流光仅绘制在边框内，不遮挡内容，也不拦截拖拽和按钮点击。 */
-.account-card--running::before {
-  position: absolute;
-  inset: -1px;
-  padding: 3px;
-  pointer-events: none;
-  content: '';
-  background: conic-gradient(
-    from var(--account-card-flow-angle),
-    transparent 0deg 150deg,
-    rgb(53 155 114 / 25%) 210deg,
-    #61dba0 270deg,
-    #13794c 315deg,
-    transparent 360deg
-  );
-  border-radius: inherit;
-  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  mask-composite: exclude;
-  animation: account-card-flow 2.8s linear infinite;
-}
-
-.account-card--paused {
-  background: #f5f7fa;
-  border-color: #c7d0de;
+.account-card--paused,
+.account-card--completed {
+  background: var(--surface-soft);
 }
 
 .account-card--waiting {
-  background: #fdfaf3;
-  border-color: #dfd1b4;
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
 }
 
 .account-card--ready {
-  background: var(--surface);
-  border-color: #b9cbbb;
+  border-color: var(--mint-300);
 }
 
 .account-card--recommended {
-  background: #fff6df;
-  border-color: #bb8528;
-  box-shadow: 0 0 0 1px rgb(187 133 40 / 20%), 0 0.25rem 0.875rem rgb(187 133 40 / 10%);
-  animation: account-card-recommendation 1.4s ease-in-out 3;
-}
-
-.account-card--completed {
-  --text: #565c62;
-  --text-muted: #5e646a;
-  --border: #b7bdc3;
-  --surface-soft: #d3d7db;
-  --danger: var(--text-muted);
-  color: var(--text-muted);
-  background: #dfe3e7;
-  border-color: var(--border);
-  filter: grayscale(1);
+  background: var(--mint-100);
+  border-color: var(--mint-700);
 }
 
 .account-card--completed h3,
@@ -410,8 +370,8 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__recommendation {
-  color: #684515;
-  background: #f6dfaa;
+  color: var(--mint-800);
+  background: var(--surface-raised);
 }
 
 .account-card__status {
@@ -420,37 +380,27 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card--running .account-card__status {
-  color: #fff;
-  background: #2f6d4f;
+  color: var(--surface-raised);
+  background: var(--mint-700);
 }
 
 .account-card--running .account-card__status svg {
   animation: account-card-tick 1.8s ease-in-out infinite;
 }
 
-.account-card--paused .account-card__status {
-  color: #4f607a;
-  background: #e6ecf4;
+.account-card--paused .account-card__status,
+.account-card--completed .account-card__status {
+  background: var(--surface-raised);
 }
 
 .account-card--waiting .account-card__status {
-  color: #8b5c20;
-  background: #f5e8cf;
+  color: var(--warning);
+  background: var(--surface-raised);
 }
 
 .account-card--ready .account-card__status {
-  color: var(--mint-700);
+  color: var(--mint-800);
   background: var(--mint-100);
-}
-
-.account-card--ready.account-card--recommended .account-card__status {
-  color: #704811;
-  background: #f4d88f;
-}
-
-.account-card--completed .account-card__status {
-  color: #fff;
-  background: #626970;
 }
 
 .account-card__timing {
@@ -480,19 +430,19 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__waiting strong {
-  color: #8b5c20;
+  color: var(--warning);
   font-size: 1.25rem;
 }
 
 .account-card--running .account-card__timing > div:first-child strong {
-  color: #20563d;
+  color: var(--mint-800);
   font-size: 1.375rem;
   font-weight: 800;
   line-height: 1.6875rem;
 }
 
 .account-card__high-value-count strong {
-  color: #81591f;
+  color: var(--warning);
   font-size: 1rem;
   white-space: nowrap;
 }
@@ -538,27 +488,14 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__accent {
-  color: #684515;
-  background: #f5e8cf;
-  border-color: #d9b878;
+  color: var(--warning);
+  background: var(--warning-soft);
+  border-color: var(--warning-border);
 }
 
 .account-card__accent:hover {
-  background: #ecd5a7;
-  border-color: #cba65e;
-}
-
-.account-card--recommended .account-card__start,
-.account-card--recommended .account-card__resume {
-  color: #fff;
-  background: #875b13;
-  border-color: #875b13;
-}
-
-.account-card--recommended .account-card__start:hover,
-.account-card--recommended .account-card__resume:hover {
-  background: #704811;
-  border-color: #704811;
+  background: var(--surface-raised);
+  border-color: var(--warning);
 }
 
 .account-card--completed .account-card__secondary {
@@ -573,18 +510,6 @@ function handleSortKey(event: KeyboardEvent): void {
   color: var(--danger);
 }
 
-@keyframes account-card-flow {
-  to {
-    --account-card-flow-angle: 360deg;
-  }
-}
-
-@keyframes account-card-recommendation {
-  50% {
-    box-shadow: 0 0 0 0.25rem rgb(187 133 40 / 16%), 0 0.25rem 1.25rem rgb(187 133 40 / 20%);
-  }
-}
-
 @keyframes account-card-tick {
   50% {
     opacity: 0.45;
@@ -593,14 +518,9 @@ function handleSortKey(event: KeyboardEvent): void {
 
 @media (prefers-reduced-motion: reduce) {
   .account-card,
-  .account-card--running::before,
   .account-card--running .account-card__status svg {
     animation: none;
     transition: none;
-  }
-
-  .account-card--running::before {
-    background: none;
   }
 }
 

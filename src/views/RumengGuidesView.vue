@@ -43,7 +43,7 @@ function resetFilters(): void {
 </script>
 
 <template>
-  <div class="guide-page">
+  <div class="page-content guide-page">
     <header class="guide-header">
       <h1>如梦奇谭</h1>
       <p>查剧目流程、谜题解法和战斗打法。</p>
@@ -177,7 +177,7 @@ function resetFilters(): void {
           </ul>
         </section>
 
-        <GuideContents :entries="articleStages" />
+        <GuideContents :groups="[{ entries: articleStages }]" />
 
         <GuideImageGallery
           scope="rumeng"

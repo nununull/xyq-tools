@@ -46,7 +46,7 @@ function resetFilters(): void {
 </script>
 
 <template>
-  <div class="guide-page dungeon-guides-view">
+  <div class="page-content guide-page dungeon-guides-view">
     <header class="guide-header">
       <h1>副本攻略</h1>
       <p>查副本入口、通关流程和关键战斗。</p>
@@ -189,7 +189,7 @@ function resetFilters(): void {
           </ul>
         </section>
 
-        <GuideContents :entries="articleStages" />
+        <GuideContents :groups="[{ entries: articleStages }]" />
         <GuideImageGallery
           scope="dungeons"
           :guide-id="activeGuide.id"
@@ -206,7 +206,7 @@ function resetFilters(): void {
         </GuideImageGallery>
 
         <section
-          class="guide-preparation"
+          class="guide-cautions notice--warning"
           aria-labelledby="dungeon-cautions-heading"
         >
           <h3 id="dungeon-cautions-heading">

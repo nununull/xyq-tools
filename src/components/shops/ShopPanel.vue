@@ -300,7 +300,7 @@ function clearSearch(): void {
   padding: 0.6875rem 0.75rem;
   color: var(--text);
   background: var(--surface);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-control);
   border-radius: 0.5rem 0 0 0.5rem;
 }
 
@@ -308,7 +308,7 @@ function clearSearch(): void {
   padding: 0.6875rem 0.75rem;
   color: var(--text-muted);
   background: var(--surface-soft);
-  border-color: var(--border);
+  border-color: var(--border-control);
   border-left: 0;
   border-radius: 0 0.5rem 0.5rem 0;
 }

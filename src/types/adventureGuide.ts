@@ -4,8 +4,10 @@ import type { GuideFigures } from '@/types/guideImage'
 export interface AdventurePath {
   id: string
   label?: string
-  steps: readonly string[]
+  condition?: string
+  steps: readonly (string | { choice: string })[]
   note?: string
+  warning?: string
   figures?: GuideFigures
 }
 

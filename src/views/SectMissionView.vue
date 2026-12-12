@@ -273,7 +273,7 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 </script>
 
 <template>
-  <div class="sect-mission-view">
+  <div class="page-content page-content--wide sect-mission-view">
     <p
       v-if="editingDisabled"
       class="sect-mission-view__gate"
@@ -391,7 +391,6 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
                   <div>
                     <button
                       v-if="recommendedAccount?.id === account.id"
-                      class="sect-mission-view__recommended-action"
                       type="button"
                       :aria-label="`继续账号 ${account.name} 的计时`"
                       @click="startAccount(account.id)"
@@ -480,7 +479,6 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
   grid-template-columns: minmax(0, 1fr);
   row-gap: 1rem;
   align-items: start;
-  max-width: 92rem;
   padding-block: clamp(1rem, 2vw, 1.75rem) 2rem;
 }
 .sect-mission-view__workspace { display: contents; min-width: 0; margin: 0; padding: 0; border: 0; }
@@ -584,9 +582,7 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 
 .sect-mission-view__attention {
   padding: 0.75rem;
-  background:
-    linear-gradient(135deg, rgb(255 255 255 / 55%), transparent 62%),
-    var(--surface-soft);
+  background: var(--surface-soft);
   border: 1px solid var(--border);
   border-radius: 0.75rem;
 }
@@ -620,7 +616,7 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 
 .sect-mission-view__attention-groups {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
   gap: 0.625rem;
   margin-top: 0.625rem;
 }
@@ -628,7 +624,7 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 .sect-mission-view__attention-groups section {
   min-width: 0;
   padding: 0.625rem;
-  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  background: var(--surface-raised);
   border: 1px solid var(--border);
   border-radius: 0.625rem;
 }
@@ -686,23 +682,12 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 }
 
 .sect-mission-view__ready-status {
-  color: var(--text-muted);
+  color: var(--mint-800);
   font-size: 0.8125rem;
   white-space: nowrap;
 }
 
-.sect-mission-view__recommended-action {
-  color: #fff;
-  background: #875b13;
-  border-color: #875b13;
-}
-
-.sect-mission-view__recommended-action:hover {
-  background: #704811;
-  border-color: #704811;
-}
-
-@media (max-width: 68.749rem) {
+@container page-content (width < 56rem) {
   .sect-mission-view__header {
     display: grid;
     align-items: start;
@@ -720,16 +705,8 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
     padding-block-start: 1rem;
   }
 
-  .sect-mission-view__attention-groups {
-    grid-template-columns: 1fr;
-  }
-
   .sect-mission-view__header-actions button {
     flex: 1 1 12rem;
-  }
-
-  .sect-mission-view :deep(.account-board__list) {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
 

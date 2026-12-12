@@ -61,8 +61,7 @@ defineEmits<{
 .guide-selector__item--active,
 .guide-selector__item--active:hover {
   color: var(--mint-700);
-  background: var(--guide-accent-soft, #fbf4eb);
-  border-color: color-mix(in srgb, var(--guide-accent, #b67832) 58%, var(--border));
-  box-shadow: inset 0 0 0 1px var(--guide-accent, #b67832);
+  background: var(--mint-100);
+  border-color: var(--mint-700);
 }
 </style>

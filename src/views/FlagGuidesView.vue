@@ -39,7 +39,7 @@ function openPreview(sheet: FlagSheet): void {
 </script>
 
 <template>
-  <div class="flag-guides-view">
+  <div class="page-content flag-guides-view">
     <header class="flag-guides-view__header">
       <p class="flag-guides-view__eyebrow">
         活动定旗攻略
@@ -127,7 +127,7 @@ function openPreview(sheet: FlagSheet): void {
 
       <p
         v-if="hasCoordinateTables"
-        class="flag-guides-view__legend"
+        class="flag-guides-view__legend flag-guides-view__legend--coordinates"
       >
         <strong>原文连点</strong>：作者标注传送后鼠标可直接落在目标上。原攻略未注明分辨率，请先试点；坐标为资料整理，尚未在游戏内实测。
       </p>

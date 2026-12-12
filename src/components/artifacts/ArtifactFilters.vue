@@ -77,7 +77,7 @@ const verdict = defineModel<'all' | ArtifactVerdict>('verdict', { required: true
 <style scoped>
 .artifact-filters { display: grid; gap: 0.625rem; }
 
-@media (max-width: 56rem) {
+@container page-content (width < 48rem) {
   .artifact-filters {
     grid-column: 1 / -1;
     grid-template-columns: repeat(2, minmax(0, 1fr));

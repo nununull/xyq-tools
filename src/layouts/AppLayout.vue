@@ -9,12 +9,17 @@ import type { Component } from 'vue'
 import { useRoute } from 'vue-router'
 import { inject, ref } from 'vue'
 import AccountControl from '@/components/auth/AccountControl.vue'
-import { TOOL_CATALOG, type ToolRouteName } from '@/config/toolCatalog'
+import { TOOL_GROUPS, type ToolRouteName } from '@/config/toolCatalog'
 
 interface NavigationItem {
   name: 'home' | ToolRouteName
   label: string
   icon: Component
+}
+
+interface NavigationGroup {
+  label?: string
+  items: readonly NavigationItem[]
 }
 
 const route = useRoute()
@@ -42,14 +47,20 @@ function toggleSidebar(): void {
   }
 }
 
-const navigationItems: readonly NavigationItem[] = [
-  { name: 'home', label: '首页', icon: Home },
-  ...TOOL_CATALOG.map(({ routeName, label, icon }) => ({
-    name: routeName,
-    label,
-    icon,
+/** 首页独立置顶，工具入口的顺序和名称由分组目录派生。 */
+const navigationGroups: readonly NavigationGroup[] = [
+  { items: [{ name: 'home', label: '首页', icon: Home }] },
+  ...TOOL_GROUPS.map(({ label: groupLabel, tools }) => ({
+    label: groupLabel,
+    items: tools.map(({ routeName, label, icon, navigationHint }) => ({
+      name: routeName,
+      label: navigationHint ? `${label}（${navigationHint}）` : label,
+      icon,
+    })),
   })),
 ]
+
+const navigationItems = navigationGroups.flatMap(({ items }) => items)
 </script>
 
 <template>
@@ -103,22 +114,37 @@ const navigationItems: readonly NavigationItem[] = [
         class="app-layout__navigation"
         aria-label="主导航"
       >
-        <RouterLink
-          v-for="item in navigationItems"
-          :key="item.name"
-          class="app-layout__navigation-link"
-          active-class="app-layout__navigation-link--active"
-          :to="{ name: item.name }"
-          :aria-current="route.name === item.name ? 'page' : undefined"
-          :title="sidebarCollapsed ? item.label : undefined"
+        <div
+          v-for="group in navigationGroups"
+          :key="group.label ?? 'home'"
+          class="app-layout__navigation-group"
+          :role="group.label ? 'group' : undefined"
+          :aria-label="group.label"
         >
-          <component
-            :is="item.icon"
-            :size="19"
-            aria-hidden="true"
-          />
-          <span>{{ item.label }}</span>
-        </RouterLink>
+          <p
+            v-if="group.label && !sidebarCollapsed"
+            class="app-layout__navigation-group-label"
+          >
+            {{ group.label }}
+          </p>
+          <RouterLink
+            v-for="item in group.items"
+            :key="item.name"
+            class="app-layout__navigation-link"
+            active-class="app-layout__navigation-link--active"
+            :to="{ name: item.name }"
+            :aria-current="route.name === item.name ? 'page' : undefined"
+            :aria-label="sidebarCollapsed ? item.label : undefined"
+            :title="sidebarCollapsed ? item.label : undefined"
+          >
+            <component
+              :is="item.icon"
+              :size="19"
+              aria-hidden="true"
+            />
+            <span>{{ item.label }}</span>
+          </RouterLink>
+        </div>
       </nav>
 
       <AccountControl
@@ -210,7 +236,7 @@ const navigationItems: readonly NavigationItem[] = [
   flex-direction: column;
   width: 15rem;
   padding: 1.5rem;
-  background: var(--surface-soft);
+  background: var(--surface-sidebar);
   border-right: 1px solid var(--border);
   transition: width 180ms ease, padding 180ms ease;
 }
@@ -275,25 +301,45 @@ const navigationItems: readonly NavigationItem[] = [
   color: var(--mint-700);
 }
 
-.app-layout__navigation {
-  display: grid;
-  gap: 0.375rem;
-  margin-top: 3rem;
-}
-
 .app-layout__sidebar .app-layout__navigation {
+  display: grid;
+  align-content: start;
+  gap: 0.625rem;
   min-height: 0;
-  margin-inline: -0.25rem;
+  margin: 2rem -0.25rem 0;
   padding: 0.25rem;
   overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+.app-layout__navigation-group {
+  display: grid;
+  min-width: 0;
+}
+
+.app-layout__navigation-group-label {
+  margin: 0 0 0.125rem;
+  padding-inline: 0.8125rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.app-layout__sidebar--collapsed .app-layout__navigation-group + .app-layout__navigation-group::before {
+  width: 1.5rem;
+  height: 1px;
+  margin: 0 auto 0.375rem;
+  background: var(--border);
+  content: '';
 }
 
 .app-layout__navigation-link {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  min-height: 2.75rem;
-  padding: 0.625rem 0.75rem;
+  min-height: 2.5rem;
+  padding: 0.5rem 0.75rem;
   color: var(--text-muted);
   font-size: 0.9375rem;
   font-weight: 700;
@@ -305,7 +351,6 @@ const navigationItems: readonly NavigationItem[] = [
 
 .app-layout__sidebar--collapsed .app-layout__navigation-link {
   justify-content: center;
-  width: 3rem;
   padding-inline: 0;
 }
 
@@ -349,6 +394,7 @@ const navigationItems: readonly NavigationItem[] = [
 }
 
 .app-layout__content {
+  container: page-content / inline-size;
   min-width: 0;
   margin-left: 15rem;
   padding-inline: clamp(1.75rem, 3.5vw, 2.5rem);
@@ -375,7 +421,7 @@ const navigationItems: readonly NavigationItem[] = [
     gap: 1rem;
     min-height: 4.25rem;
     padding: 0.75rem 1rem;
-    background: var(--surface-soft);
+    background: var(--surface-sidebar);
     border-bottom: 1px solid var(--border);
   }
 
@@ -384,7 +430,6 @@ const navigationItems: readonly NavigationItem[] = [
     flex-wrap: nowrap;
     gap: 0.25rem;
     min-width: 0;
-    margin-top: 0;
   }
 
   .app-layout__topbar > .app-layout__navigation {
@@ -400,7 +445,6 @@ const navigationItems: readonly NavigationItem[] = [
 
   .app-layout__navigation-link {
     gap: 0.375rem;
-    min-height: 2.5rem;
     padding: 0.5rem 0.625rem;
     font-size: 0.8125rem;
     white-space: nowrap;

@@ -63,7 +63,7 @@ function changeMaterial(kind: MaterialKind): void {
 </script>
 
 <template>
-  <div class="calculator-page">
+  <div class="page-content page-content--compact calculator-page">
     <header class="calculator-header">
       <div>
         <p class="calculator-eyebrow">

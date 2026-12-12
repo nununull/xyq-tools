@@ -35,12 +35,13 @@ defineEmits<{ preview: [file: string] }>()
       </p>
       <p
         v-if="stage.warning"
-        class="guide-warning"
+        class="guide-warning notice--warning"
       >
         <CircleAlert
           :size="17"
           aria-hidden="true"
-        />{{ stage.warning }}
+        />
+        <span><strong>注意</strong>{{ stage.warning }}</span>
       </p>
       <GuideFigures
         :figures="stage.figures"

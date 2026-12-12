@@ -63,7 +63,7 @@ function resetDraft(): void {
 </script>
 
 <template>
-  <div class="calculator-page growth-page">
+  <div class="page-content page-content--wide calculator-page growth-page">
     <header class="calculator-header">
       <div>
         <p class="calculator-eyebrow">
