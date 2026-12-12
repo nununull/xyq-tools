@@ -106,10 +106,7 @@ function handleSortKey(event: KeyboardEvent): void {
 <template>
   <article
     class="account-card"
-    :class="[
-      `account-card--${account.status}`,
-      { 'account-card--recommended': recommended },
-    ]"
+    :class="`account-card--${account.status}`"
     :aria-label="`账号 ${account.name}`"
   >
     <header class="account-card__header">
@@ -260,39 +257,44 @@ function handleSortKey(event: KeyboardEvent): void {
 
 <style scoped>
 .account-card {
+  --status-accent: #726653;
+  --status-surface: var(--surface-raised);
+
   display: grid;
   grid-template-rows: auto 1fr auto;
   gap: 0.75rem;
   min-width: 0;
   padding: 0.75rem;
-  background: var(--surface-raised);
+  background: var(--status-surface);
   border: 1px solid var(--border);
+  border-inline-start: 0.25rem solid var(--status-accent);
   border-radius: 0.75rem;
   transition: background-color 160ms ease, border-color 160ms ease;
 }
 
 .account-card--running {
-  background: var(--mint-50);
-  border-color: var(--mint-700);
+  --status-accent: #235da0;
+  --status-surface: #eaf3ff;
 }
 
-.account-card--paused,
-.account-card--completed {
-  background: var(--surface-soft);
+.account-card--paused {
+  --status-accent: #6d468a;
+  --status-surface: #f4edf9;
 }
 
 .account-card--waiting {
-  background: var(--warning-soft);
-  border-color: var(--warning-border);
+  --status-accent: var(--warning);
+  --status-surface: var(--warning-soft);
 }
 
 .account-card--ready {
-  border-color: var(--mint-300);
+  --status-accent: #236347;
+  --status-surface: #e3f3e8;
 }
 
-.account-card--recommended {
-  background: var(--mint-100);
-  border-color: var(--mint-700);
+.account-card--completed {
+  --status-accent: #54616b;
+  --status-surface: #eaedf0;
 }
 
 .account-card--completed h3,
@@ -372,35 +374,21 @@ function handleSortKey(event: KeyboardEvent): void {
 .account-card__recommendation {
   color: var(--mint-800);
   background: var(--surface-raised);
+  box-shadow: inset 0 0 0 1px var(--mint-300);
 }
 
 .account-card__status {
-  color: var(--text-muted);
-  background: var(--surface-soft);
+  color: var(--status-accent);
+  background: color-mix(in srgb, var(--status-accent) 12%, var(--status-surface));
 }
 
-.account-card--running .account-card__status {
+.account-card--ready .account-card__status {
   color: var(--surface-raised);
-  background: var(--mint-700);
+  background: var(--status-accent);
 }
 
 .account-card--running .account-card__status svg {
   animation: account-card-tick 1.8s ease-in-out infinite;
-}
-
-.account-card--paused .account-card__status,
-.account-card--completed .account-card__status {
-  background: var(--surface-raised);
-}
-
-.account-card--waiting .account-card__status {
-  color: var(--warning);
-  background: var(--surface-raised);
-}
-
-.account-card--ready .account-card__status {
-  color: var(--mint-800);
-  background: var(--mint-100);
 }
 
 .account-card__timing {
@@ -430,12 +418,12 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__waiting strong {
-  color: var(--warning);
+  color: var(--status-accent);
   font-size: 1.25rem;
 }
 
 .account-card--running .account-card__timing > div:first-child strong {
-  color: var(--mint-800);
+  color: var(--status-accent);
   font-size: 1.375rem;
   font-weight: 800;
   line-height: 1.6875rem;
