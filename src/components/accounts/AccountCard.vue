@@ -257,8 +257,11 @@ function handleSortKey(event: KeyboardEvent): void {
 
 <style scoped>
 .account-card {
-  --status-accent: #726653;
+  --status-accent: #655847;
   --status-surface: var(--surface-raised);
+  --text-muted: #444d49;
+  --warning: #673c0d;
+  --danger: #7f242a;
 
   display: grid;
   grid-template-rows: auto 1fr auto;
@@ -273,28 +276,28 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card--running {
-  --status-accent: #235da0;
-  --status-surface: #eaf3ff;
+  --status-accent: #164579;
+  --status-surface: #acd4ff;
 }
 
 .account-card--paused {
-  --status-accent: #6d468a;
-  --status-surface: #f4edf9;
+  --status-accent: #5c2777;
+  --status-surface: #ddbcf1;
 }
 
 .account-card--waiting {
   --status-accent: var(--warning);
-  --status-surface: var(--warning-soft);
+  --status-surface: #ffd277;
 }
 
 .account-card--ready {
-  --status-accent: #236347;
-  --status-surface: #e3f3e8;
+  --status-accent: #145438;
+  --status-surface: #a9e6be;
 }
 
 .account-card--completed {
-  --status-accent: #54616b;
-  --status-surface: #eaedf0;
+  --status-accent: #415463;
+  --status-surface: #d6dde4;
 }
 
 .account-card--completed h3,
@@ -378,11 +381,6 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__status {
-  color: var(--status-accent);
-  background: color-mix(in srgb, var(--status-accent) 12%, var(--status-surface));
-}
-
-.account-card--ready .account-card__status {
   color: var(--surface-raised);
   background: var(--status-accent);
 }
@@ -465,7 +463,7 @@ function handleSortKey(event: KeyboardEvent): void {
 .account-card__secondary,
 .account-card__text-action {
   color: var(--text);
-  background: transparent;
+  background: var(--surface-raised);
   border-color: var(--border);
 }
 
@@ -491,6 +489,7 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__text-action {
+  background: transparent;
   border-color: transparent;
 }
 
