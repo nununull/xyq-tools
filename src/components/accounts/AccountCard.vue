@@ -260,7 +260,7 @@ function handleSortKey(event: KeyboardEvent): void {
 
 <style scoped>
 .account-card {
-  --status-accent: #655847;
+  --status-accent: #60584b;
   --status-surface: var(--surface-raised);
   --text-muted: #444d49;
   --warning: #673c0d;
@@ -272,41 +272,49 @@ function handleSortKey(event: KeyboardEvent): void {
   min-width: 0;
   padding: 0.75rem;
   background: var(--status-surface);
-  border: 1px solid var(--border);
-  border-inline-start: 0.25rem solid var(--status-accent);
+  border: 1px solid color-mix(in srgb, var(--status-accent) 27%, var(--status-surface));
   border-radius: 0.75rem;
   transition: background-color 160ms ease, border-color 160ms ease;
 }
 
 .account-card--running {
-  --status-accent: #164579;
-  --status-surface: #acd4ff;
+  --status-accent: #244c77;
+  --status-surface: #dcecff;
 }
 
 .account-card--paused {
-  --status-accent: #5c2777;
-  --status-surface: #ddbcf1;
+  --status-accent: #603878;
+  --status-surface: #ebdff5;
 }
 
 .account-card--waiting {
   --status-accent: var(--warning);
-  --status-surface: #ffd277;
+  --status-surface: #f8e2bb;
 }
 
 .account-card--ready {
-  --status-accent: #145438;
-  --status-surface: #a9e6be;
+  --status-accent: #24593e;
+  --status-surface: #d5eddd;
 }
 
 .account-card--completed {
-  --status-accent: #415463;
-  --status-surface: #d6dde4;
+  --status-accent: #475366;
+  --status-surface: #e5e7ed;
 }
 
 .account-card--recommended {
-  outline: 2px solid var(--recommendation-border);
-  outline-offset: 1px;
+  --text-muted: #c5d8d0;
+  --warning: var(--recommendation-action);
+  --danger: #ffc4bb;
+
+  color: var(--recommendation-on-dark);
+  background: var(--recommendation-card);
+  border-color: var(--recommendation-card);
   animation: account-card-recommendation 1.4s ease-in-out 3;
+}
+
+.account-card--recommended :focus-visible {
+  outline-color: var(--recommendation-action);
 }
 
 .account-card--completed h3,
@@ -384,14 +392,13 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__recommendation {
-  color: var(--recommendation-ink);
-  background: var(--recommendation-surface);
-  box-shadow: inset 0 0 0 1px var(--recommendation-border);
+  color: var(--recommendation-action);
+  background: color-mix(in srgb, var(--recommendation-action) 13%, var(--recommendation-card));
 }
 
 .account-card__status {
-  color: var(--surface-raised);
-  background: var(--status-accent);
+  color: var(--status-accent);
+  background: color-mix(in srgb, var(--status-accent) 13%, var(--status-surface));
 }
 
 .account-card--running .account-card__status svg {
@@ -469,15 +476,13 @@ function handleSortKey(event: KeyboardEvent): void {
   font-size: 0.8125rem;
 }
 
-.account-card__secondary,
-.account-card__text-action {
+.account-card__secondary {
   color: var(--text);
   background: var(--surface-raised);
   border-color: var(--border);
 }
 
-.account-card__secondary:hover,
-.account-card__text-action:hover {
+.account-card__secondary:hover {
   background: var(--surface-soft);
   border-color: var(--border);
 }
@@ -498,7 +503,13 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__text-action {
+  color: inherit;
   background: transparent;
+  border-color: transparent;
+}
+
+.account-card__text-action:hover {
+  background: color-mix(in srgb, currentColor 12%, transparent);
   border-color: transparent;
 }
 
@@ -514,7 +525,7 @@ function handleSortKey(event: KeyboardEvent): void {
 
 @keyframes account-card-recommendation {
   50% {
-    box-shadow: 0 0 0 0.3125rem rgb(153 102 24 / 24%);
+    box-shadow: 0 0.25rem 0.75rem rgb(23 58 54 / 24%);
   }
 }
 

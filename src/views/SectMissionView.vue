@@ -476,7 +476,9 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
   --recommendation-ink: #684515;
   --recommendation-surface: #fff4d9;
   --recommendation-border: #996618;
-  --recommendation-action: #875b13;
+  --recommendation-card: #173a36;
+  --recommendation-on-dark: #fffaf0;
+  --recommendation-action: #f7d486;
 
   display: grid;
   grid-template-areas:
@@ -695,14 +697,14 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 }
 
 .sect-mission-view :deep(.account-recommendation-action) {
-  color: var(--surface-raised);
+  color: #35270f;
   background: var(--recommendation-action);
-  border-color: var(--recommendation-action);
+  border-color: var(--recommendation-border);
 }
 
 .sect-mission-view :deep(.account-recommendation-action:hover) {
-  background: var(--recommendation-ink);
-  border-color: var(--recommendation-ink);
+  background: var(--recommendation-surface);
+  border-color: var(--recommendation-border);
 }
 
 @container page-content (width < 56rem) {
