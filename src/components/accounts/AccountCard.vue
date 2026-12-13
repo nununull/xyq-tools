@@ -106,7 +106,10 @@ function handleSortKey(event: KeyboardEvent): void {
 <template>
   <article
     class="account-card"
-    :class="`account-card--${account.status}`"
+    :class="[
+      `account-card--${account.status}`,
+      { 'account-card--recommended': recommended },
+    ]"
     :aria-label="`账号 ${account.name}`"
   >
     <header class="account-card__header">
@@ -179,21 +182,21 @@ function handleSortKey(event: KeyboardEvent): void {
       <div class="account-card__primary-actions">
         <button
           v-if="account.status === 'idle'"
-          :class="{ 'account-card__secondary': !recommended }"
+          :class="recommended ? 'account-recommendation-action' : 'account-card__secondary'"
           type="button"
-          :aria-label="`开始账号 ${account.name} 的计时`"
+          :aria-label="`${recommended ? '推荐开始' : '开始'}账号 ${account.name} 的计时`"
           @click="startAccount"
         >
-          开始
+          {{ recommended ? '推荐开始' : '开始' }}
         </button>
         <button
           v-if="account.status === 'paused' || account.status === 'ready'"
-          :class="{ 'account-card__secondary': !recommended }"
+          :class="recommended ? 'account-recommendation-action' : 'account-card__secondary'"
           type="button"
-          :aria-label="`${recommended ? '继续' : '手动继续'}账号 ${account.name} 的计时`"
+          :aria-label="`${recommended ? '推荐继续' : '手动继续'}账号 ${account.name} 的计时`"
           @click="startAccount"
         >
-          {{ recommended ? '继续计时' : '手动继续' }}
+          {{ recommended ? '推荐继续' : '手动继续' }}
         </button>
         <button
           v-if="account.status === 'running'"
@@ -300,6 +303,12 @@ function handleSortKey(event: KeyboardEvent): void {
   --status-surface: #d6dde4;
 }
 
+.account-card--recommended {
+  outline: 2px solid var(--recommendation-border);
+  outline-offset: 1px;
+  animation: account-card-recommendation 1.4s ease-in-out 3;
+}
+
 .account-card--completed h3,
 .account-card--completed .account-card__timing strong {
   color: var(--text-muted);
@@ -375,9 +384,9 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__recommendation {
-  color: var(--mint-800);
-  background: var(--surface-raised);
-  box-shadow: inset 0 0 0 1px var(--mint-300);
+  color: var(--recommendation-ink);
+  background: var(--recommendation-surface);
+  box-shadow: inset 0 0 0 1px var(--recommendation-border);
 }
 
 .account-card__status {
@@ -500,6 +509,12 @@ function handleSortKey(event: KeyboardEvent): void {
 @keyframes account-card-tick {
   50% {
     opacity: 0.45;
+  }
+}
+
+@keyframes account-card-recommendation {
+  50% {
+    box-shadow: 0 0 0 0.3125rem rgb(153 102 24 / 24%);
   }
 }
 

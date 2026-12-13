@@ -8,6 +8,7 @@ import type { Account } from '@/types/domain'
 
 defineProps<{
   now: number
+  recommendedAccount: Account | null
 }>()
 
 const emit = defineEmits<{
@@ -31,7 +32,6 @@ const runningCount = computed(
 const waitingCount = computed(
   () => toolStore.accounts.filter(({ status }) => status === 'waiting').length,
 )
-const recommendedAccount = computed(() => toolStore.getRecommendedAccount())
 
 /** 从领域状态创建仅供视图排序的浅拷贝，禁止拖拽过程直接改写 store 数组。 */
 function syncSortableAccounts(): void {
@@ -121,7 +121,7 @@ watch(
           :size="14"
           aria-hidden="true"
         />
-        下一账号
+        推荐下一账号
       </span>
       <strong>{{ recommendedAccount?.name ?? '暂无可推荐账号' }}</strong>
       <small>按有效耗时实时更新</small>
@@ -223,9 +223,9 @@ watch(
   align-items: baseline;
   gap: 0.625rem;
   padding: 0.5rem 0.75rem;
-  color: var(--mint-800);
-  background: var(--mint-100);
-  border: 1px solid var(--mint-300);
+  color: var(--recommendation-ink);
+  background: var(--recommendation-surface);
+  border: 1px solid var(--recommendation-border);
   border-radius: 0.5rem;
   font-size: 0.8125rem;
 }
@@ -243,7 +243,6 @@ watch(
 
 .account-board__recommendation small {
   margin-left: auto;
-  color: var(--mint-800);
 }
 
 .account-board__list {

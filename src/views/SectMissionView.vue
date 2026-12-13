@@ -391,8 +391,9 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
                   <div>
                     <button
                       v-if="recommendedAccount?.id === account.id"
+                      class="account-recommendation-action"
                       type="button"
-                      :aria-label="`继续账号 ${account.name} 的计时`"
+                      :aria-label="`推荐继续账号 ${account.name} 的计时`"
                       @click="startAccount(account.id)"
                     >
                       推荐继续
@@ -441,6 +442,7 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
         <AccountBoard
           class="sect-mission-view__accounts"
           :now="now"
+          :recommended-account="recommendedAccount"
           @add="openAddAccountForm"
           @start="startAccount"
           @pause="pauseAccount"
@@ -471,6 +473,11 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 
 <style scoped>
 .sect-mission-view {
+  --recommendation-ink: #684515;
+  --recommendation-surface: #fff4d9;
+  --recommendation-border: #996618;
+  --recommendation-action: #875b13;
+
   display: grid;
   grid-template-areas:
     "header"
@@ -685,6 +692,17 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
   color: var(--mint-800);
   font-size: 0.8125rem;
   white-space: nowrap;
+}
+
+.sect-mission-view :deep(.account-recommendation-action) {
+  color: var(--surface-raised);
+  background: var(--recommendation-action);
+  border-color: var(--recommendation-action);
+}
+
+.sect-mission-view :deep(.account-recommendation-action:hover) {
+  background: var(--recommendation-ink);
+  border-color: var(--recommendation-ink);
 }
 
 @container page-content (width < 56rem) {
