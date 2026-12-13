@@ -473,12 +473,11 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 
 <style scoped>
 .sect-mission-view {
-  --recommendation-ink: #684515;
-  --recommendation-surface: #fff4d9;
-  --recommendation-border: #996618;
-  --recommendation-card: #173a36;
-  --recommendation-on-dark: #fffaf0;
-  --recommendation-action: #f7d486;
+  --recommendation-ink: #8d3926;
+  --recommendation-card: #ffd6c4;
+  --recommendation-surface: color-mix(in srgb, var(--recommendation-card) 56%, var(--surface-raised));
+  --recommendation-border: color-mix(in srgb, var(--recommendation-ink) 55%, var(--recommendation-card));
+  --recommendation-action: #963e29;
 
   display: grid;
   grid-template-areas:
@@ -697,14 +696,14 @@ watch(() => toolStore.lastSaveResult, showSaveFailure, { immediate: true })
 }
 
 .sect-mission-view :deep(.account-recommendation-action) {
-  color: #35270f;
+  color: var(--surface-raised);
   background: var(--recommendation-action);
-  border-color: var(--recommendation-border);
+  border-color: var(--recommendation-action);
 }
 
 .sect-mission-view :deep(.account-recommendation-action:hover) {
-  background: var(--recommendation-surface);
-  border-color: var(--recommendation-border);
+  background: #78301f;
+  border-color: #78301f;
 }
 
 @container page-content (width < 56rem) {

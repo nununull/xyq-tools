@@ -158,25 +158,26 @@ function handleSortKey(event: KeyboardEvent): void {
       </span>
     </header>
 
-    <div class="account-card__timing">
-      <div>
-        <span>有效耗时</span>
-        <strong :aria-label="`${account.name} 有效耗时 ${formatDuration(effectiveElapsedMs)}`">
-          {{ formatDuration(effectiveElapsedMs) }}
-        </strong>
-      </div>
-      <div class="account-card__high-value-count">
-        <span>今日高价值</span>
-        <strong>{{ account.highValueCount ?? 0 }} 次</strong>
-      </div>
+    <dl class="account-card__timing">
       <div
         v-if="account.status === 'waiting'"
-        class="account-card__waiting"
       >
-        <span>剩余等待</span>
-        <strong>{{ formatDuration(waitingRemainingMs) }}</strong>
+        <dt>剩余等待</dt>
+        <dd class="account-card__time-value">
+          {{ formatDuration(waitingRemainingMs) }}
+        </dd>
       </div>
-    </div>
+      <div>
+        <dt>有效耗时</dt>
+        <dd class="account-card__time-value">
+          {{ formatDuration(effectiveElapsedMs) }}
+        </dd>
+      </div>
+      <div class="account-card__high-value-count">
+        <dt>今日高价值</dt>
+        <dd>{{ account.highValueCount ?? 0 }} 次</dd>
+      </div>
+    </dl>
 
     <footer class="account-card__footer">
       <div class="account-card__primary-actions">
@@ -260,8 +261,10 @@ function handleSortKey(event: KeyboardEvent): void {
 
 <style scoped>
 .account-card {
-  --status-accent: #60584b;
-  --status-surface: var(--surface-raised);
+  --status-accent: #61533d;
+  --status-surface: #fff7e6;
+  --card-surface: var(--status-surface);
+  --timing-ink: var(--status-accent);
   --text-muted: #444d49;
   --warning: #673c0d;
   --danger: #7f242a;
@@ -271,45 +274,48 @@ function handleSortKey(event: KeyboardEvent): void {
   gap: 0.75rem;
   min-width: 0;
   padding: 0.75rem;
-  background: var(--status-surface);
+  background: var(--card-surface);
   border: 1px solid color-mix(in srgb, var(--status-accent) 27%, var(--status-surface));
   border-radius: 0.75rem;
   transition: background-color 160ms ease, border-color 160ms ease;
 }
 
 .account-card--running {
-  --status-accent: #244c77;
-  --status-surface: #dcecff;
+  --status-accent: #284e70;
+  --status-surface: #deebf5;
 }
 
 .account-card--paused {
-  --status-accent: #603878;
-  --status-surface: #ebdff5;
+  --status-accent: #62456f;
+  --status-surface: #ebe1f1;
 }
 
 .account-card--waiting {
-  --status-accent: var(--warning);
-  --status-surface: #f8e2bb;
+  --status-accent: #6a4a19;
+  --status-surface: #f7e8bd;
 }
 
 .account-card--ready {
-  --status-accent: #24593e;
-  --status-surface: #d5eddd;
+  --status-accent: #34563d;
+  --status-surface: #e0ecdf;
 }
 
 .account-card--completed {
-  --status-accent: #475366;
-  --status-surface: #e5e7ed;
+  --status-accent: #4b5d69;
+  --status-surface: #f0f3f5;
+  --text-muted: #52616b;
+
+  border-style: dashed;
+  border-color: #a0afb9;
 }
 
 .account-card--recommended {
-  --text-muted: #c5d8d0;
-  --warning: var(--recommendation-action);
-  --danger: #ffc4bb;
+  --card-surface: var(--recommendation-card);
+  --timing-ink: var(--recommendation-ink);
+  --text-muted: #65473d;
+  --warning: var(--recommendation-ink);
 
-  color: var(--recommendation-on-dark);
-  background: var(--recommendation-card);
-  border-color: var(--recommendation-card);
+  border-color: var(--recommendation-action);
   animation: account-card-recommendation 1.4s ease-in-out 3;
 }
 
@@ -317,8 +323,7 @@ function handleSortKey(event: KeyboardEvent): void {
   outline-color: var(--recommendation-action);
 }
 
-.account-card--completed h3,
-.account-card--completed .account-card__timing strong {
+.account-card--completed h3 {
   color: var(--text-muted);
 }
 
@@ -392,8 +397,8 @@ function handleSortKey(event: KeyboardEvent): void {
 }
 
 .account-card__recommendation {
-  color: var(--recommendation-action);
-  background: color-mix(in srgb, var(--recommendation-action) 13%, var(--recommendation-card));
+  color: var(--recommendation-ink);
+  background: var(--recommendation-surface);
 }
 
 .account-card__status {
@@ -407,45 +412,51 @@ function handleSortKey(event: KeyboardEvent): void {
 
 .account-card__timing {
   display: flex;
+  align-self: start;
   flex-wrap: wrap;
-  align-items: flex-start;
-  align-content: flex-start;
-  gap: 0.75rem;
+  align-items: baseline;
+  gap: 0.5rem 0.875rem;
+  min-width: 0;
+  margin: 0;
+  padding: 0.5rem 0.625rem;
+  background: color-mix(in srgb, var(--surface-raised) 68%, var(--card-surface));
+  border: 1px solid color-mix(in srgb, var(--timing-ink) 22%, var(--card-surface));
+  border-radius: 0.4rem;
 }
 
 .account-card__timing > div {
   display: grid;
-  gap: 0.25rem;
+  gap: 0.125rem;
+  min-width: 0;
 }
 
-.account-card__timing span {
+.account-card__timing dt {
   color: var(--text-muted);
   font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.06em;
 }
 
-.account-card__timing strong {
-  font-size: 1.125rem;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.02em;
-}
-
-.account-card__waiting strong {
-  color: var(--status-accent);
-  font-size: 1.25rem;
-}
-
-.account-card--running .account-card__timing > div:first-child strong {
-  color: var(--status-accent);
-  font-size: 1.375rem;
-  font-weight: 800;
-  line-height: 1.6875rem;
-}
-
-.account-card__high-value-count strong {
-  color: var(--warning);
+.account-card__timing dd {
+  margin: 0;
+  color: var(--timing-ink);
   font-size: 1rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+}
+
+.account-card__timing .account-card__time-value {
+  font-family: "IBM Plex Mono", "Cascadia Mono", ui-monospace, Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+
+.account-card__timing > :first-child .account-card__time-value {
+  font-size: 1.375rem;
+  letter-spacing: -0.025em;
+}
+
+.account-card__timing .account-card__high-value-count dd {
+  color: var(--warning);
   white-space: nowrap;
 }
 
@@ -525,7 +536,7 @@ function handleSortKey(event: KeyboardEvent): void {
 
 @keyframes account-card-recommendation {
   50% {
-    box-shadow: 0 0.25rem 0.75rem rgb(23 58 54 / 24%);
+    box-shadow: 0 0.25rem 0.75rem color-mix(in srgb, var(--recommendation-action) 24%, transparent);
   }
 }
 
