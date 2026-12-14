@@ -282,7 +282,7 @@ function handleSortKey(event: KeyboardEvent): void {
 
 .account-card--running {
   --status-accent: #284e70;
-  --status-surface: #deebf5;
+  --status-surface: #accbea;
 }
 
 .account-card--paused {
@@ -404,6 +404,11 @@ function handleSortKey(event: KeyboardEvent): void {
 .account-card__status {
   color: var(--status-accent);
   background: color-mix(in srgb, var(--status-accent) 13%, var(--status-surface));
+}
+
+.account-card--running .account-card__status {
+  color: var(--surface-raised);
+  background: var(--status-accent);
 }
 
 .account-card--running .account-card__status svg {
