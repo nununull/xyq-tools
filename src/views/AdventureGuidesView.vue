@@ -5,14 +5,22 @@ import GuideSelector from '@/components/guides/GuideSelector.vue'
 import GuideContents from '@/components/guides/GuideContents.vue'
 import GuideStageList from '@/components/guides/GuideStageList.vue'
 import GuideImageGallery from '@/components/guides/GuideImageGallery.vue'
+import GuideOriginalLink from '@/components/guides/GuideOriginalLink.vue'
 import RouteCard from '@/components/guides/RouteCard.vue'
 import { ADVENTURE_GUIDES } from '@/data/adventureGuides'
+import { getDashiArticleUrl, XIAOJINJIN_ADVENTURE_ARTICLES } from '@/data/xiaojinjinGuides'
 import '@/styles/guide-article.css'
 
 const activeGuideId = ref(ADVENTURE_GUIDES[0]?.id ?? '')
 
 /** 从当前篇目选择读取正文与结局。 */
 const activeGuide = computed(() => ADVENTURE_GUIDES.find(({ id }) => id === activeGuideId.value) ?? null)
+/** 原帖跟随当前篇目，避免上下篇切换后指向旧链接。 */
+const originalUrl = computed(() => {
+  const articleId = activeGuide.value && XIAOJINJIN_ADVENTURE_ARTICLES[activeGuide.value.id]
+  return articleId ? getDashiArticleUrl(articleId) : null
+})
+
 /** 为奇遇的公共流程生成可定位的小节标识。 */
 const introduction = computed(() => {
   const guide = activeGuide.value
@@ -64,6 +72,10 @@ const contents = computed(() => [
           </h2>
           <span>{{ activeGuide.endings.length }} 个结局</span>
           <p>{{ activeGuide.summary }}</p>
+          <GuideOriginalLink
+            v-if="originalUrl"
+            :href="originalUrl"
+          />
         </header>
 
         <GuideContents
@@ -74,7 +86,7 @@ const contents = computed(() => [
           scope="adventures"
           :guide-id="activeGuide.id"
           :title="activeGuide.title"
-          gallery-label="完整配图"
+          gallery-label="小金金攻略配图"
         >
           <template #article="{ images, openPreview }">
             <GuideStageList
@@ -103,7 +115,7 @@ const contents = computed(() => [
             target="_blank"
             rel="noopener noreferrer"
           >
-            {{ activeGuide.title }}原始图文 <ExternalLink
+            {{ activeGuide.title }}速查参考 <ExternalLink
               :size="13"
               aria-hidden="true"
             />

@@ -72,3 +72,17 @@
 @container page-content (min-width: 48rem) {
   .dungeon-guides-view .guide-finder { position: sticky; top: 1.5rem; }
 }
+.dungeon-hour-guides ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 0.25rem 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.dungeon-hour-guides a {
+  min-block-size: 2.5rem;
+  margin: 0;
+}
+
+.dungeon-hour-guides a svg { flex: none; }

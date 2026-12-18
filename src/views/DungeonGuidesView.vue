@@ -3,8 +3,10 @@ import { computed, ref } from 'vue'
 import { ChevronDown, CircleAlert, ExternalLink, Search, ShieldCheck } from 'lucide-vue-next'
 import GuideContents from '@/components/guides/GuideContents.vue'
 import GuideImageGallery from '@/components/guides/GuideImageGallery.vue'
+import GuideOriginalLink from '@/components/guides/GuideOriginalLink.vue'
 import GuideStageList from '@/components/guides/GuideStageList.vue'
 import { DUNGEON_CATEGORIES, DUNGEON_GUIDE_EDITION, DUNGEON_GUIDES } from '@/data/dungeonGuides'
+import { getDashiArticleUrl, TWELVE_HOUR_ARTICLES, XIAOJINJIN_DUNGEON_ARTICLES } from '@/data/xiaojinjinGuides'
 import type { DungeonCategory } from '@/types/dungeonGuide'
 import '@/styles/guide-article.css'
 import '@/styles/dungeon-guides.css'
@@ -14,8 +16,9 @@ const category = ref<'all' | DungeonCategory>('all')
 const destinyOnly = ref(false)
 const selectedId = ref(DUNGEON_GUIDES[0]?.id ?? '')
 const categoryOptions = [{ id: 'all', label: '全部' }, ...Object.entries(DUNGEON_CATEGORIES).map(([id, label]) => ({ id, label }))]
+const hourKeywords = TWELVE_HOUR_ARTICLES.flatMap(({ hour, treasure }) => [hour, treasure])
 
-/** 搜索同时匹配副本名称、流程、机制和图注。 */
+/** 搜索同时匹配副本名称、流程、机制、图注和寻宝支线。 */
 const filteredGuides = computed(() => {
   const keyword = query.value.trim().toLocaleLowerCase('zh-CN')
   return DUNGEON_GUIDES.filter((guide) =>
@@ -23,12 +26,19 @@ const filteredGuides = computed(() => {
     && (!destinyOnly.value || guide.destiny)
     && [guide.title, guide.summary, guide.entrance, ...guide.preparation, ...guide.cautions,
       ...guide.stages.flatMap((stage) => [stage.title, stage.detail, stage.warning, ...Object.values(stage.figures ?? {})]),
+      ...(guide.id === 'twelve-hours' ? hourKeywords : []),
     ].join(' ').toLocaleLowerCase('zh-CN').includes(keyword),
   )
 })
 
 /** 被筛掉的选项暂时回退到首个匹配副本，无结果时清空文章。 */
 const activeGuide = computed(() => filteredGuides.value.find(({ id }) => id === selectedId.value) ?? filteredGuides.value[0] ?? null)
+
+/** 原帖随当前篇目更新，作者目录中缺少对应文章时只展示本站资料。 */
+const originalUrl = computed(() => {
+  const articleId = activeGuide.value && XIAOJINJIN_DUNGEON_ARTICLES[activeGuide.value.id]
+  return articleId ? getDashiArticleUrl(articleId) : null
+})
 
 /** 篇内目录与流程共用同一组锚点。 */
 const articleStages = computed(() => {
@@ -165,7 +175,41 @@ function resetFilters(): void {
               aria-hidden="true"
             /> {{ activeGuide.availability }}
           </p>
+          <GuideOriginalLink
+            v-if="originalUrl"
+            :href="originalUrl"
+          />
         </header>
+
+        <details
+          v-if="activeGuide.id === 'twelve-hours'"
+          class="guide-rules dungeon-hour-guides"
+        >
+          <summary>
+            <span>按时辰看小金金攻略</span>
+            <ChevronDown
+              :size="16"
+              aria-hidden="true"
+            />
+          </summary>
+          <ul>
+            <li
+              v-for="{ hour, treasure, articleId } in TWELVE_HOUR_ARTICLES"
+              :key="articleId"
+            >
+              <a
+                :href="getDashiArticleUrl(articleId)"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {{ hour }} · {{ treasure }} <ExternalLink
+                  :size="13"
+                  aria-hidden="true"
+                />
+              </a>
+            </li>
+          </ul>
+        </details>
 
         <dl class="dungeon-facts">
           <div><dt>参与等级</dt><dd>≥ {{ activeGuide.minimumLevel }} 级</dd></div>
@@ -189,12 +233,15 @@ function resetFilters(): void {
           </ul>
         </section>
 
-        <GuideContents :groups="[{ entries: articleStages }]" />
+        <GuideContents
+          :groups="[{ entries: articleStages }]"
+          label="通关流程"
+        />
         <GuideImageGallery
           scope="dungeons"
           :guide-id="activeGuide.id"
           :title="activeGuide.title"
-          gallery-label="完整配图"
+          :gallery-label="originalUrl ? '小金金攻略配图' : '副本配图'"
         >
           <template #article="{ images, openPreview }">
             <GuideStageList

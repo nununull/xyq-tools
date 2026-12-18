@@ -3,14 +3,22 @@ import { computed } from 'vue'
 import { ExternalLink, PackageOpen } from 'lucide-vue-next'
 import GuideContents from '@/components/guides/GuideContents.vue'
 import GuideImageGallery from '@/components/guides/GuideImageGallery.vue'
+import GuideOriginalLink from '@/components/guides/GuideOriginalLink.vue'
 import GuideStageList from '@/components/guides/GuideStageList.vue'
 import { getGuideImageCollection } from '@/data/guideImages'
+import { getDashiArticleUrl, XIAOJINJIN_ARTIFACT_ARTICLES } from '@/data/xiaojinjinGuides'
 import type { ArtifactTask } from '@/types/artifactGuide'
 import type { DungeonStage } from '@/types/dungeonGuide'
 
 const props = defineProps<{ task: ArtifactTask; stages: readonly DungeonStage[] }>()
 const verdictLabels = { recommended: '建议接', conditional: '看条件', skip: '建议跳过' }
 const costLabels = { none: '无固定材料', low: '材料轻', medium: '材料中等', high: '材料重' }
+
+/** 按任务查找小金金的网易大神原帖。 */
+const originalUrl = computed(() => {
+  const articleId = XIAOJINJIN_ARTIFACT_ARTICLES[props.task.id]
+  return articleId ? getDashiArticleUrl(articleId) : null
+})
 
 /** 目录和正文共用同一组小节定位。 */
 const articleStages = computed(() => props.stages.map((stage, index) => ({
@@ -35,6 +43,10 @@ const sources = computed(() => {
         {{ task.name }}
       </h2>
       <span>{{ task.series === 'start' ? '神器·起' : '神器·转' }}</span>
+      <GuideOriginalLink
+        v-if="originalUrl"
+        :href="originalUrl"
+      />
     </header>
 
     <section
@@ -83,12 +95,15 @@ const sources = computed(() => {
       </p>
     </div>
 
-    <GuideContents :groups="[{ entries: articleStages }]" />
+    <GuideContents
+      :groups="[{ entries: articleStages }]"
+      label="任务流程"
+    />
     <GuideImageGallery
       scope="artifacts"
       :guide-id="task.id"
       :title="task.name"
-      gallery-label="完整配图"
+      :gallery-label="originalUrl ? '小金金攻略配图' : '任务配图'"
     >
       <template #article="{ images, openPreview }">
         <GuideStageList

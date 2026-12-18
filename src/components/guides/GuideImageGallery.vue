@@ -70,7 +70,7 @@ watch(() => [props.scope, props.guideId], () => {
       class="guide-image-gallery__content"
     >
       <p class="guide-image-gallery__note">
-        图片已随本站保存，按来源页顺序排列。点击放大查看原图。
+        点击图片可放大查看。
       </p>
       <div class="guide-image-gallery__grid">
         <figure
@@ -99,7 +99,7 @@ watch(() => [props.scope, props.guideId], () => {
         </figure>
       </div>
       <p class="guide-image-gallery__note">
-        配图保留原作者水印与标识，图中版本及奖励说明请结合当前游戏核对。
+        画面为攻略发布时的记录，当前玩法以游戏内显示为准。
       </p>
     </div>
   </details>
@@ -113,7 +113,7 @@ watch(() => [props.scope, props.guideId], () => {
   <BaseModal
     :open="preview !== null"
     :title="`${title} · 配图 ${(previewIndex ?? 0) + 1} / ${images.length}`"
-    description="原图保存在本站。可左右切换，或滚动查看完整图片。"
+    description="可左右切换，或滚动查看图片。"
     size="wide"
     @close="closePreview"
   >

@@ -4,6 +4,7 @@ import { ChevronDown, ExternalLink, Search, Ticket } from 'lucide-vue-next'
 import GuideSelector from '@/components/guides/GuideSelector.vue'
 import GuideImageGallery from '@/components/guides/GuideImageGallery.vue'
 import GuideContents from '@/components/guides/GuideContents.vue'
+import GuideOriginalLink from '@/components/guides/GuideOriginalLink.vue'
 import GuideStageList from '@/components/guides/GuideStageList.vue'
 import { RUMENG_GUIDES, RUMENG_RULES, RUMENG_SOURCE_URL } from '@/data/rumengGuides'
 import '@/styles/guide-article.css'
@@ -158,6 +159,7 @@ function resetFilters(): void {
           </h2>
           <span>{{ activeGuide.series }}</span>
           <p>{{ activeGuide.summary }}</p>
+          <GuideOriginalLink :href="activeGuide.sourceUrl" />
         </header>
 
         <section
@@ -177,13 +179,16 @@ function resetFilters(): void {
           </ul>
         </section>
 
-        <GuideContents :groups="[{ entries: articleStages }]" />
+        <GuideContents
+          :groups="[{ entries: articleStages }]"
+          label="剧目流程"
+        />
 
         <GuideImageGallery
           scope="rumeng"
           :guide-id="activeGuide.id"
           :title="activeGuide.title"
-          gallery-label="完整配图"
+          gallery-label="小金金攻略配图"
         >
           <template #article="{ images, openPreview }">
             <GuideStageList
@@ -195,16 +200,6 @@ function resetFilters(): void {
         </GuideImageGallery>
 
         <footer class="guide-source">
-          <a
-            :href="activeGuide.sourceUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            叫我小金金吧 · {{ activeGuide.title }} <ExternalLink
-              :size="13"
-              aria-hidden="true"
-            />
-          </a>
           <p>图中阵容与奖励为当时记录，以游戏内实际情况为准。</p>
         </footer>
       </article>
